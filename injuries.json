@@ -53081,5 +53081,26 @@
     "injury": "Concussion",
     "date": "2026-11-27",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Zach Edey",
+    "status": "Doubtful",
+    "injury": "Left Ankle Soreness",
+    "date": "2026-11-28",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Isaiah Stewart",
+    "status": "Questionable",
+    "injury": "Right Hip Soreness",
+    "date": "2026-11-28",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Keldon Johnson",
+    "status": "Questionable",
+    "injury": "Left Knee Soreness",
+    "date": "2026-11-28",
+    "prevStatus": "Available"
   }
 ]
