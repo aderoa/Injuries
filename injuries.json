@@ -52996,5 +52996,34 @@
     "injury": "Illness",
     "date": "2026-11-28",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Duncan Robinson",
+    "status": "Doubtful",
+    "injury": "Left Quadriceps Strain",
+    "date": "2026-11-28",
+    "prevStatus": "Out",
+    "eta": "1-2 weeks"
+  },
+  {
+    "player": "Collin Murray-Boyles",
+    "status": "Questionable",
+    "injury": "Left Knee Contusion / Bone Bruise",
+    "date": "2026-11-28",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Immanuel Quickley",
+    "status": "Questionable",
+    "injury": "Right Foot Inflammation / Soreness",
+    "date": "2026-11-28",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Ja'Kobe Walter",
+    "status": "Questionable",
+    "injury": "Right Quadriceps Contusion",
+    "date": "2026-11-28",
+    "prevStatus": "Available"
   }
 ]
