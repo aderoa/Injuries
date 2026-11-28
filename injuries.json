@@ -53102,5 +53102,26 @@
     "injury": "Left Knee Soreness",
     "date": "2026-11-28",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Noa Essengue",
+    "status": "Available",
+    "injury": "Right Thumb Sprain",
+    "date": "2026-11-28",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Josh Giddey",
+    "status": "Out",
+    "injury": "Right Ankle Soreness",
+    "date": "2026-11-28",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jalen Smith",
+    "status": "Available",
+    "injury": "Gastrointestinal Illness",
+    "date": "2026-11-28",
+    "prevStatus": "Probable"
   }
 ]
