@@ -53123,5 +53123,12 @@
     "injury": "Gastrointestinal Illness",
     "date": "2026-11-28",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Moussa Diabate",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-11-28",
+    "prevStatus": "Questionable"
   }
 ]
