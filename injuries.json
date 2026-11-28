@@ -53025,5 +53025,33 @@
     "injury": "Left Hip External Rotator Strain",
     "date": "2026-11-27",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "OG Anunoby",
+    "status": "Questionable",
+    "injury": "Left Calf Strain",
+    "date": "2026-11-28",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Jordan Clarkson",
+    "status": "Questionable",
+    "injury": "Right Plantar Fasciitis",
+    "date": "2026-11-28",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Josh Hart",
+    "status": "Questionable",
+    "injury": "Left Calf Tightness",
+    "date": "2026-11-28",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Miles McBride",
+    "status": "Questionable",
+    "injury": "Left Athletic Pubalgia",
+    "date": "2026-11-28",
+    "prevStatus": "Out"
   }
 ]
