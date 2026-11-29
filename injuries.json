@@ -53399,5 +53399,12 @@
     "injury": "Illness",
     "date": "2026-11-29",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Giannis Antetokounmpo",
+    "status": "Available",
+    "injury": "Left Achilles Discomfort",
+    "date": "2026-11-29",
+    "prevStatus": "Questionable"
   }
 ]
