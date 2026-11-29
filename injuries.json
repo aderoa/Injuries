@@ -53308,5 +53308,19 @@
     "injury": "Left Achilles Discomfort",
     "date": "2026-11-29",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Mo Bamba",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-11-29",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Sviatoslav Mykhailiuk",
+    "status": "Out",
+    "injury": "Left Calf Strain",
+    "date": "2026-11-29",
+    "prevStatus": "Questionable"
   }
 ]
