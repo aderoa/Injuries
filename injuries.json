@@ -53364,5 +53364,26 @@
     "injury": "Left Athletic Pubalgia",
     "date": "2026-11-29",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Collin Murray-Boyles",
+    "status": "Available",
+    "injury": "Left Knee Contusion / Bone Bruise",
+    "date": "2026-11-29",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Immanuel Quickley",
+    "status": "Available",
+    "injury": "Right Foot Inflammation / Soreness",
+    "date": "2026-11-29",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Ja'Kobe Walter",
+    "status": "Available",
+    "injury": "Right Quadriceps Contusion",
+    "date": "2026-11-29",
+    "prevStatus": "Questionable"
   }
 ]
