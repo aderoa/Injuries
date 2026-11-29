@@ -53343,5 +53343,26 @@
     "injury": "Left Calf Strain",
     "date": "2026-11-29",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jordan Clarkson",
+    "status": "Available",
+    "injury": "Right Plantar Fasciitis",
+    "date": "2026-11-29",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Josh Hart",
+    "status": "Out",
+    "injury": "Left Calf Tightness",
+    "date": "2026-11-29",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Miles McBride",
+    "status": "Available",
+    "injury": "Left Athletic Pubalgia",
+    "date": "2026-11-29",
+    "prevStatus": "Probable"
   }
 ]
