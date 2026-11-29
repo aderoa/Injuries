@@ -53406,5 +53406,12 @@
     "injury": "Left Achilles Discomfort",
     "date": "2026-11-29",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Anthony Black",
+    "status": "Available",
+    "injury": "Back Soreness",
+    "date": "2026-11-29",
+    "prevStatus": "Questionable"
   }
 ]
