@@ -53427,5 +53427,12 @@
     "injury": "Left Thigh Contusion Injury Management",
     "date": "2026-11-29",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Anthony Davis",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-11-29",
+    "prevStatus": "Out"
   }
 ]
