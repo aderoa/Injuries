@@ -53301,5 +53301,12 @@
     "injury": "Right Groin Tendinitis",
     "date": "2026-11-29",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Giannis Antetokounmpo",
+    "status": "Questionable",
+    "injury": "Left Achilles Discomfort",
+    "date": "2026-11-29",
+    "prevStatus": "Questionable"
   }
 ]
