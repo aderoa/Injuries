@@ -53151,5 +53151,12 @@
     "injury": "Left Calf Strain",
     "date": "2026-11-28",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Kentavious Caldwell-Pope",
+    "status": "Available",
+    "injury": "Left Hand Sprain",
+    "date": "2026-11-28",
+    "prevStatus": "Questionable"
   }
 ]
