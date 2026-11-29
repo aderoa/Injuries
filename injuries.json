@@ -53201,5 +53201,12 @@
     "injury": "Right Knee Soreness",
     "date": "2026-11-28",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Felix Okpara",
+    "status": "Left Game",
+    "injury": "Illness",
+    "date": "2026-11-28",
+    "prevStatus": "Available"
   }
 ]
