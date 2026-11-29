@@ -53448,5 +53448,47 @@
     "injury": "Left Knee Injury Management",
     "date": "2026-11-29",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Caleb Martin",
+    "status": "Doubtful",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-11-29",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Tyler Herro",
+    "status": "Available",
+    "injury": "Right Foot Inflammation / Soreness",
+    "date": "2026-11-29",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Kasparas Jakucionis",
+    "status": "Available",
+    "injury": "Left Ankle Tenosynovitis",
+    "date": "2026-11-29",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Jaime Jaquez",
+    "status": "Available",
+    "injury": "Right Ankle Impingement",
+    "date": "2026-11-29",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Kyle Kuzma",
+    "status": "Available",
+    "injury": "Left Foot Inflammation / Soreness",
+    "date": "2026-11-29",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Myles Turner",
+    "status": "Out",
+    "injury": "Right Knee Sprain",
+    "date": "2026-11-29",
+    "prevStatus": "Available"
   }
 ]
