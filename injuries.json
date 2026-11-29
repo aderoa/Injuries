@@ -53208,5 +53208,12 @@
     "injury": "Illness",
     "date": "2026-11-28",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Felix Okpara",
+    "status": "Out",
+    "injury": "League Suspension",
+    "date": "2026-11-28",
+    "prevStatus": "Available"
   }
 ]
