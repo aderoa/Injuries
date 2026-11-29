@@ -53385,5 +53385,12 @@
     "injury": "Right Quadriceps Contusion",
     "date": "2026-11-29",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Ja Morant",
+    "status": "Available",
+    "injury": "Left Hamstring Strain",
+    "date": "2026-11-29",
+    "prevStatus": "Questionable"
   }
 ]
