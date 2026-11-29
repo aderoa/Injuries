@@ -53222,5 +53222,12 @@
     "injury": "Left Ankle Soreness",
     "date": "2026-11-29",
     "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Bennedict Mathurin",
+    "status": "Out",
+    "injury": "Left Plantar Fasciitis",
+    "date": "2026-11-29",
+    "prevStatus": "Questionable"
   }
 ]
