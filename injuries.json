@@ -53215,5 +53215,12 @@
     "injury": "League Suspension",
     "date": "2026-11-28",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Zach Edey",
+    "status": "Out",
+    "injury": "Left Ankle Soreness",
+    "date": "2026-11-29",
+    "prevStatus": "Doubtful"
   }
 ]
