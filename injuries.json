@@ -53266,5 +53266,12 @@
     "date": "2026-11-15",
     "prevStatus": "Out",
     "eta": "10-15 days"
+  },
+  {
+    "player": "Mitchell Robinson",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-11-29",
+    "prevStatus": "Questionable"
   }
 ]
