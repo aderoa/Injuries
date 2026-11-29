@@ -53434,5 +53434,19 @@
     "injury": "Illness",
     "date": "2026-11-29",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Daniel Gafford",
+    "status": "Questionable",
+    "injury": "Right Shoulder Stinger",
+    "date": "2026-11-29",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Kyrie Irving",
+    "status": "Available",
+    "injury": "Left Knee Injury Management",
+    "date": "2026-11-29",
+    "prevStatus": "Out"
   }
 ]
