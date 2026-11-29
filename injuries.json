@@ -53280,5 +53280,12 @@
     "injury": "Right Knee Soreness",
     "date": "2026-11-29",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Keldon Johnson",
+    "status": "Available",
+    "injury": "Left Knee Soreness",
+    "date": "2026-11-29",
+    "prevStatus": "Questionable"
   }
 ]
