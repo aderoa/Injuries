@@ -53329,5 +53329,12 @@
     "injury": "Right Toe Soreness",
     "date": "2026-11-29",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Zion Williamson",
+    "status": "Questionable",
+    "injury": "Left Thigh Contusion Injury Management",
+    "date": "2026-11-29",
+    "prevStatus": "Available"
   }
 ]
