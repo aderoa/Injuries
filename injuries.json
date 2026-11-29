@@ -53158,5 +53158,12 @@
     "injury": "Left Hand Sprain",
     "date": "2026-11-28",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Gui Santos",
+    "status": "Questionable",
+    "injury": "Left Knee Soreness",
+    "date": "2026-11-28",
+    "prevStatus": "Available"
   }
 ]
