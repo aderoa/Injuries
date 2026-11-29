@@ -53336,5 +53336,12 @@
     "injury": "Left Thigh Contusion Injury Management",
     "date": "2026-11-29",
     "prevStatus": "Available"
+  },
+  {
+    "player": "OG Anunoby",
+    "status": "Available",
+    "injury": "Left Calf Strain",
+    "date": "2026-11-29",
+    "prevStatus": "Questionable"
   }
 ]
