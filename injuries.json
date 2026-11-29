@@ -53229,5 +53229,34 @@
     "injury": "Left Plantar Fasciitis",
     "date": "2026-11-29",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Duncan Robinson",
+    "status": "Out",
+    "injury": "Left Quadriceps Strain",
+    "date": "2026-11-29",
+    "prevStatus": "Doubtful",
+    "eta": "1-2 weeks"
+  },
+  {
+    "player": "Jordan Clarkson",
+    "status": "Probable",
+    "injury": "Right Plantar Fasciitis",
+    "date": "2026-11-29",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Miles McBride",
+    "status": "Probable",
+    "injury": "Left Athletic Pubalgia",
+    "date": "2026-11-29",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Anthony Black",
+    "status": "Questionable",
+    "injury": "Back Soreness",
+    "date": "2026-11-29",
+    "prevStatus": "Out"
   }
 ]
