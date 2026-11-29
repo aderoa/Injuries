@@ -53413,5 +53413,12 @@
     "injury": "Back Soreness",
     "date": "2026-11-29",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Robert Williams",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-11-29",
+    "prevStatus": "Questionable"
   }
 ]
