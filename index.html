@@ -499,7 +499,7 @@ if (isAdmin) {
   document.body.innerHTML = `
     <div class="admin-container">
       <div class="admin-header">
-        <h1>🏥 Injury Report — Admin <span style="font-size:11px;color:#888;font-weight:400;">v2.6.2</span></h1>
+        <h1>🏥 Injury Report — Admin <span style="font-size:11px;color:#888;font-weight:400;">v2.6.3</span></h1>
         <span class="subtitle" id="lastUpdate"></span>
       </div>
       <div class="admin-toolbar" id="toolbar">
@@ -534,7 +534,7 @@ if (isAdmin) {
   document.body.innerHTML = `
     <div class="report-container">
       <div class="admin-header">
-        <h1>🏥 NBA Injury Report <span style="font-size:11px;color:#888;font-weight:400;">v2.6.2</span></h1>
+        <h1>🏥 NBA Injury Report <span style="font-size:11px;color:#888;font-weight:400;">v2.6.3</span></h1>
       </div>
       <div class="report-toolbar" id="reportToolbar">
         <button onclick="copyAll(this)">📋 Copy Full Report</button>
@@ -1269,6 +1269,29 @@ function broadcastInjuries() {
     // device) showed yesterday's statuses for good. With the time beside it,
     // a reader can let the newer of the two win.
     localStorage.setItem('injuries_latest_at', String(Date.now()));
+    // WHAT WAS JUST CHANGED HERE, AND WHEN (v2.6.3). A reader takes the
+    // published injuries.json as the truth, but GitHub Pages republishes a
+    // minute or more after a push, and pushes queue: an edit must not vanish
+    // from Depth Charts for that long, or reappear late. So every player
+    // edited in this browser is listed with the time, for readers to lay
+    // over the file for a few minutes. An entry follows the player's current
+    // state here: an edit taken back is listed as taken back.
+    try {
+      const now = Date.now();
+      let recent = {};
+      try { recent = JSON.parse(localStorage.getItem('injuries_recent')) || {}; } catch(e3) {}
+      for (const name of new Set([...Object.keys(modifications), ...Object.keys(recent)])) {
+        const cur = latest[name] || { status: 'Available', injury: '' };
+        const old = recent[name];
+        if (!old || old.status !== cur.status || (old.injury || '') !== (cur.injury || '')) {
+          recent[name] = { status: cur.status, injury: cur.injury || '', at: now };
+        }
+      }
+      for (const name of Object.keys(recent)) {
+        if (now - (recent[name].at || 0) > 3600000) delete recent[name];
+      }
+      localStorage.setItem('injuries_recent', JSON.stringify(recent));
+    } catch(e3) { try { localStorage.removeItem('injuries_recent'); } catch(e4) {} }
   } catch(e) {
     // A copy that could not be rewritten is a stale one: take it away, so
     // readers fall back to injuries.json instead of believing it.
