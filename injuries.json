@@ -53187,5 +53187,19 @@
     "date": "2026-11-28",
     "prevStatus": "Out",
     "eta": "4-6 weeks"
+  },
+  {
+    "player": "Rudy Gobert",
+    "status": "Questionable",
+    "injury": "Right Foot Inflammation / Soreness",
+    "date": "2026-11-28",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Zach LaVine",
+    "status": "Questionable",
+    "injury": "Right Knee Soreness",
+    "date": "2026-11-28",
+    "prevStatus": "Out"
   }
 ]
