@@ -53273,5 +53273,12 @@
     "injury": "Illness",
     "date": "2026-11-29",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Zach LaVine",
+    "status": "Out",
+    "injury": "Right Knee Soreness",
+    "date": "2026-11-29",
+    "prevStatus": "Questionable"
   }
 ]
