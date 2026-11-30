@@ -53654,5 +53654,13 @@
     "injury": "Low Back Management",
     "date": "2026-11-30",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Myles Turner",
+    "status": "Out",
+    "injury": "Right MCL Sprain",
+    "date": "2026-11-29",
+    "prevStatus": "Out",
+    "eta": "6-8 weeks"
   }
 ]
