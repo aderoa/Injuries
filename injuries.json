@@ -53511,5 +53511,12 @@
     "injury": "Left Foot Inflammation / Soreness",
     "date": "2026-11-29",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Deni Avdija",
+    "status": "Left Game",
+    "injury": "Right Quadriceps Contusion",
+    "date": "2026-11-29",
+    "prevStatus": "Left Game"
   }
 ]
