@@ -53518,5 +53518,12 @@
     "injury": "Right Quadriceps Contusion",
     "date": "2026-11-29",
     "prevStatus": "Left Game"
+  },
+  {
+    "player": "Spencer Jones",
+    "status": "Left Game",
+    "injury": "Left Thumb Sprain",
+    "date": "2026-11-29",
+    "prevStatus": "Available"
   }
 ]
