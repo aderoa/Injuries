@@ -53271,5 +53271,12 @@
     "injury": "Right Toe Soreness",
     "date": "2026-11-29",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Zach Edey",
+    "status": "Out",
+    "injury": "Left Ankle Soreness",
+    "date": "2026-11-29",
+    "prevStatus": "Out"
   }
 ]
