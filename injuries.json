@@ -53222,5 +53222,19 @@
     "injury": "Right Thumb Sprain",
     "date": "2026-11-29",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Josh Giddey",
+    "status": "Out",
+    "injury": "Right Ankle Soreness",
+    "date": "2026-11-29",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Jalen Smith",
+    "status": "Available",
+    "injury": "Gastrointestinal Illness",
+    "date": "2026-11-29",
+    "prevStatus": "Available"
   }
 ]
