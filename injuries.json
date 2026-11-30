@@ -53243,5 +53243,12 @@
     "injury": "Left Knee Injury Management",
     "date": "2026-11-29",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Caleb Martin",
+    "status": "Doubtful",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-11-29",
+    "prevStatus": "Doubtful"
   }
 ]
