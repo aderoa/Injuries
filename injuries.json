@@ -53341,5 +53341,12 @@
     "injury": "Left Calf Strain",
     "date": "2026-11-29",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Mo Bamba",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-11-29",
+    "prevStatus": "Available"
   }
 ]
