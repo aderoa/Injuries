@@ -53250,5 +53250,19 @@
     "injury": "Left Ankle Sprain",
     "date": "2026-11-29",
     "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Quenton Jackson",
+    "status": "Out",
+    "injury": "Personal Reasons",
+    "date": "2026-11-29",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "TJ McConnell",
+    "status": "Available",
+    "injury": "Left Hamstring Injury Management",
+    "date": "2026-11-29",
+    "prevStatus": "Available"
   }
 ]
