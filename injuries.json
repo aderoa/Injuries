@@ -53397,5 +53397,13 @@
     "injury": "Right Hamstring Tightness / Soreness",
     "date": "2026-11-30",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Dylan Harper",
+    "status": "Out",
+    "injury": "Left Hip External Rotator Strain",
+    "date": "2026-11-29",
+    "prevStatus": "Out",
+    "eta": "1-3 weeks"
   }
 ]
