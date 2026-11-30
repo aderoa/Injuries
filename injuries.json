@@ -53355,5 +53355,12 @@
     "injury": "Right MCL Sprain",
     "date": "2026-11-29",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Anthony Black",
+    "status": "Available",
+    "injury": "Back Soreness",
+    "date": "2026-11-29",
+    "prevStatus": "Available"
   }
 ]
