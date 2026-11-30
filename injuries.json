@@ -53497,5 +53497,12 @@
     "injury": "Left Knee Soreness",
     "date": "2026-11-29",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Rudy Gobert",
+    "status": "Available",
+    "injury": "Right Foot Inflammation / Soreness",
+    "date": "2026-11-29",
+    "prevStatus": "Questionable"
   }
 ]
