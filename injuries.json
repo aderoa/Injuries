@@ -53362,5 +53362,12 @@
     "injury": "Back Soreness",
     "date": "2026-11-29",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Dominick Barlow",
+    "status": "Out",
+    "injury": "Low Back Injury Management",
+    "date": "2026-11-29",
+    "prevStatus": "Out"
   }
 ]
