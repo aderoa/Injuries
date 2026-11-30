@@ -53662,5 +53662,26 @@
     "date": "2026-11-29",
     "prevStatus": "Out",
     "eta": "6-8 weeks"
+  },
+  {
+    "player": "Paul George",
+    "status": "Out",
+    "injury": "Rest",
+    "date": "2026-11-30",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Dylan Harper",
+    "status": "Out",
+    "injury": "Left Hip External Rotator Injury Management",
+    "date": "2026-11-30",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Victor Wembanyama",
+    "status": "Out",
+    "injury": "Low Back Injury Management",
+    "date": "2026-11-30",
+    "prevStatus": "Out"
   }
 ]
