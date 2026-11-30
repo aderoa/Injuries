@@ -53532,5 +53532,40 @@
     "injury": "Right Shoulder Stinger",
     "date": "2026-11-30",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Christian Braun",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-11-30",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "DeMar DeRozan",
+    "status": "Questionable",
+    "injury": "Low Back Spasms",
+    "date": "2026-11-30",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Aaron Gordon",
+    "status": "Questionable",
+    "injury": "Left Knee Injury Management",
+    "date": "2026-11-30",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Spencer Jones",
+    "status": "Out",
+    "injury": "Left Thumb Sprain",
+    "date": "2026-11-30",
+    "prevStatus": "Left Game"
+  },
+  {
+    "player": "Jamal Murray",
+    "status": "Questionable",
+    "injury": "Left Knee Injury Management",
+    "date": "2026-11-30",
+    "prevStatus": "Available"
   }
 ]
