@@ -53426,5 +53426,34 @@
     "injury": "Left Hip Pointer",
     "date": "2026-11-30",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Tyrese Haliburton",
+    "status": "Probable",
+    "injury": "Left Hamstring Strain",
+    "date": "2026-11-30",
+    "prevStatus": "Out",
+    "eta": "4-5 weeks"
+  },
+  {
+    "player": "Quenton Jackson",
+    "status": "Available",
+    "injury": "Personal Reasons",
+    "date": "2026-11-30",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "TJ McConnell",
+    "status": "Questionable",
+    "injury": "Left Hamstring Injury Management",
+    "date": "2026-11-30",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Isaiah Stewart",
+    "status": "Questionable",
+    "injury": "Right Hip Impingement",
+    "date": "2026-11-30",
+    "prevStatus": "Available"
   }
 ]
