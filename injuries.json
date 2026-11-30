@@ -53278,5 +53278,12 @@
     "injury": "Left Ankle Soreness",
     "date": "2026-11-29",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Isaiah Stewart",
+    "status": "Available",
+    "injury": "Right Hip Soreness",
+    "date": "2026-11-29",
+    "prevStatus": "Available"
   }
 ]
