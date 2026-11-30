@@ -53490,5 +53490,26 @@
     "injury": "Left Hip Inflammation",
     "date": "2026-11-30",
     "prevStatus": "Available"
+  },
+  {
+    "player": "De'Anthony Melton",
+    "status": "Questionable",
+    "injury": "Right Ankle Soreness",
+    "date": "2026-11-30",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Brandin Podziemski",
+    "status": "Questionable",
+    "injury": "Left Knee Contusion / Bone Bruise",
+    "date": "2026-11-30",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Gui Santos",
+    "status": "Questionable",
+    "injury": "Left Knee Soreness",
+    "date": "2026-11-30",
+    "prevStatus": "Available"
   }
 ]
