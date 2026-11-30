@@ -53334,5 +53334,12 @@
     "injury": "Right Shin Contusion",
     "date": "2026-11-29",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Sviatoslav Mykhailiuk",
+    "status": "Out",
+    "injury": "Left Calf Strain",
+    "date": "2026-11-29",
+    "prevStatus": "Out"
   }
 ]
