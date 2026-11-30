@@ -53215,5 +53215,12 @@
     "injury": "Concussion Protocol",
     "date": "2026-11-29",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Noa Essengue",
+    "status": "Available",
+    "injury": "Right Thumb Sprain",
+    "date": "2026-11-29",
+    "prevStatus": "Available"
   }
 ]
