@@ -53383,5 +53383,19 @@
     "injury": "Low Back / Sciatica Management",
     "date": "2026-11-29",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Josh Giddey",
+    "status": "Probable",
+    "injury": "Right Ankle Soreness",
+    "date": "2026-11-30",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Leonard Miller",
+    "status": "Questionable",
+    "injury": "Right Hamstring Tightness / Soreness",
+    "date": "2026-11-30",
+    "prevStatus": "Available"
   }
 ]
