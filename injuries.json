@@ -53626,5 +53626,33 @@
     "injury": "Left Ankle Tenosynovitis",
     "date": "2026-11-30",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Jaime Jaquez",
+    "status": "Questionable",
+    "injury": "Right Ankle Impingement",
+    "date": "2026-11-30",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Dylan Harper",
+    "status": "Out",
+    "injury": "Left Hip External Rotator Management",
+    "date": "2026-11-30",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Keldon Johnson",
+    "status": "Questionable",
+    "injury": "Left Knee Soreness",
+    "date": "2026-11-30",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Victor Wembanyama",
+    "status": "Out",
+    "injury": "Low Back Management",
+    "date": "2026-11-30",
+    "prevStatus": "Available"
   }
 ]
