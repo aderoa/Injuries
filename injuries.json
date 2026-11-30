@@ -53525,5 +53525,12 @@
     "injury": "Left Thumb Sprain",
     "date": "2026-11-29",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Daniel Gafford",
+    "status": "Probable",
+    "injury": "Right Shoulder Stinger",
+    "date": "2026-11-30",
+    "prevStatus": "Questionable"
   }
 ]
