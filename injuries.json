@@ -53405,5 +53405,26 @@
     "date": "2026-11-29",
     "prevStatus": "Out",
     "eta": "1-3 weeks"
+  },
+  {
+    "player": "Josh Hart",
+    "status": "Questionable",
+    "injury": "Left Calf Tightness",
+    "date": "2026-11-30",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Nate Bittle",
+    "status": "Available",
+    "injury": "Right Foot Avulsion Fracture",
+    "date": "2026-11-30",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Allen Graves",
+    "status": "Questionable",
+    "injury": "Left Hip Pointer",
+    "date": "2026-11-30",
+    "prevStatus": "Available"
   }
 ]
