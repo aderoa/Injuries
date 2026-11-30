@@ -53264,5 +53264,12 @@
     "injury": "Left Hamstring Injury Management",
     "date": "2026-11-29",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Yanic Konan Niederhauser",
+    "status": "Out",
+    "injury": "Right Toe Soreness",
+    "date": "2026-11-29",
+    "prevStatus": "Out"
   }
 ]
