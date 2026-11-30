@@ -53567,5 +53567,27 @@
     "injury": "Left Knee Injury Management",
     "date": "2026-11-30",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Kevin Huerter",
+    "status": "Questionable",
+    "injury": "Left Calf Contusion",
+    "date": "2026-11-30",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Paul Reed",
+    "status": "Questionable",
+    "injury": "Right Wrist Sprain",
+    "date": "2026-11-30",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Duncan Robinson",
+    "status": "Questionable",
+    "injury": "Left Quadriceps Strain",
+    "date": "2026-11-30",
+    "prevStatus": "Out",
+    "eta": "1-2 weeks"
   }
 ]
