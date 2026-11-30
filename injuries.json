@@ -53313,5 +53313,19 @@
     "injury": "Left Athletic Pubalgia",
     "date": "2026-11-29",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Ja Morant",
+    "status": "Available",
+    "injury": "Left Hamstring Strain",
+    "date": "2026-11-29",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Robert Williams",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-11-29",
+    "prevStatus": "Out"
   }
 ]
