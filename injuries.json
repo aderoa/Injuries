@@ -53605,5 +53605,19 @@
     "date": "2026-11-29",
     "prevStatus": null,
     "eta": "6-8 weeks"
+  },
+  {
+    "player": "Steven Adams",
+    "status": "Available",
+    "injury": "Right Patellofemoral Pain",
+    "date": "2026-11-30",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Isaiah Crawford",
+    "status": "Out",
+    "injury": "Left Knee Hyperextension",
+    "date": "2026-11-30",
+    "prevStatus": "Available"
   }
 ]
