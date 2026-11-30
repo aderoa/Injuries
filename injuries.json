@@ -53597,5 +53597,13 @@
     "date": "2026-11-29",
     "prevStatus": "Out",
     "eta": "6-8 weeks"
+  },
+  {
+    "player": "Myles Turner",
+    "status": "Out",
+    "injury": "Right Knee Sprain",
+    "date": "2026-11-29",
+    "prevStatus": null,
+    "eta": "6-8 weeks"
   }
 ]
