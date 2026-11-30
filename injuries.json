@@ -53560,5 +53560,12 @@
     "injury": "Left Quadriceps Strain",
     "date": "2026-11-30",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Felix Okpara",
+    "status": "Out",
+    "injury": "League Suspension",
+    "date": "2026-11-30",
+    "prevStatus": "Available"
   }
 ]
