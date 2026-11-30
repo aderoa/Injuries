@@ -53327,5 +53327,12 @@
     "injury": "Illness",
     "date": "2026-11-29",
     "prevStatus": "Out"
+  },
+  {
+    "player": "De'Aaron Fox",
+    "status": "Available",
+    "injury": "Right Shin Contusion",
+    "date": "2026-11-29",
+    "prevStatus": "Available"
   }
 ]
