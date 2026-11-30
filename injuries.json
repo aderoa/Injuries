@@ -53476,5 +53476,19 @@
     "injury": "Low Back / Sciatica Management",
     "date": "2026-11-30",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Giannis Antetokounmpo",
+    "status": "Questionable",
+    "injury": "Left Posterior Tibialis Tightness",
+    "date": "2026-11-30",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Pelle Larsson",
+    "status": "Questionable",
+    "injury": "Left Hip Inflammation",
+    "date": "2026-11-30",
+    "prevStatus": "Available"
   }
 ]
