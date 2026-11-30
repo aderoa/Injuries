@@ -53455,5 +53455,26 @@
     "injury": "Right Hip Impingement",
     "date": "2026-11-30",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Dominick Barlow",
+    "status": "Probable",
+    "injury": "Low Back Injury Management",
+    "date": "2026-11-30",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Joel Embiid",
+    "status": "Available",
+    "injury": "Right Foot Plantar Fascia Injury Management",
+    "date": "2026-11-30",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "LeBron James",
+    "status": "Available",
+    "injury": "Low Back / Sciatica Management",
+    "date": "2026-11-30",
+    "prevStatus": "Out"
   }
 ]
