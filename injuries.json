@@ -53630,5 +53630,12 @@
     "injury": "Right Heel Contusion / Bone Bruise",
     "date": "2026-11-30",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Mitchell Robinson",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-11-30",
+    "prevStatus": "Questionable"
   }
 ]
