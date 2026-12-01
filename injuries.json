@@ -53925,5 +53925,12 @@
     "injury": "Low Back Injury Management",
     "date": "2026-12-01",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Kasparas Jakucionis",
+    "status": "Available",
+    "injury": "Left Ankle Tenosynovitis",
+    "date": "2026-12-01",
+    "prevStatus": "Out"
   }
 ]
