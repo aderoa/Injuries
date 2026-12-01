@@ -53813,5 +53813,117 @@
     "injury": "Illness",
     "date": "2026-12-01",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Caleb Martin",
+    "status": "Doubtful",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-01",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Marcus Sasser",
+    "status": "Out",
+    "injury": "Left Tibialis Posterior Tendinopathy",
+    "date": "2026-12-01",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Tyrese Haliburton",
+    "status": "Available",
+    "injury": "Left Hamstring Strain",
+    "date": "2026-12-01",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "TJ McConnell",
+    "status": "Available",
+    "injury": "Left Hamstring Injury Management",
+    "date": "2026-12-01",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Matisse Thybulle",
+    "status": "Questionable",
+    "injury": "Back Spasm",
+    "date": "2026-12-01",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Giannis Antetokounmpo",
+    "status": "Available",
+    "injury": "Left Posterior Tibialis Tightness",
+    "date": "2026-12-01",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Pelle Larsson",
+    "status": "Available",
+    "injury": "Left Hip Inflammation",
+    "date": "2026-12-01",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Herb Jones",
+    "status": "Questionable",
+    "injury": "Right Knee Tendinitis",
+    "date": "2026-12-01",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Bennedict Mathurin",
+    "status": "Questionable",
+    "injury": "Left Plantar Fasciitis",
+    "date": "2026-12-01",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Yves Missi",
+    "status": "Questionable",
+    "injury": "Left Knee Soreness",
+    "date": "2026-12-01",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Trey Murphy",
+    "status": "Probable",
+    "injury": "Bilateral Patellar Tendinopathy",
+    "date": "2026-12-01",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Dominick Barlow",
+    "status": "Available",
+    "injury": "Low Back Injury Management",
+    "date": "2026-12-01",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Stephon Castle",
+    "status": "Out",
+    "injury": "Right Hip Injury Management",
+    "date": "2026-12-01",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Julian Champagnie",
+    "status": "Questionable",
+    "injury": "Left Hamstring Tightness",
+    "date": "2026-12-01",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Dylan Harper",
+    "status": "Available",
+    "injury": "Left Hip External Rotator Strain",
+    "date": "2026-12-01",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Victor Wembanyama",
+    "status": "Available",
+    "injury": "Low Back Injury Management",
+    "date": "2026-12-01",
+    "prevStatus": "Out"
   }
 ]
