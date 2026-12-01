@@ -53953,5 +53953,12 @@
     "injury": "Left Hip Strain",
     "date": "2026-12-01",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Isaiah Stewart",
+    "status": "Available",
+    "injury": "Right Hip Impingement",
+    "date": "2026-12-01",
+    "prevStatus": "Questionable"
   }
 ]
