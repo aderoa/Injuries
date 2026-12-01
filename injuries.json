@@ -53799,5 +53799,19 @@
     "injury": "Right Wrist Sprain",
     "date": "2026-12-01",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Nickeil Alexander-Walker",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-01",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "James Harden",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-12-01",
+    "prevStatus": "Questionable"
   }
 ]
