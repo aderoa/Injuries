@@ -53700,5 +53700,13 @@
     "injury": "Left Foot Torn Plantar Fascia",
     "date": "2026-12-01",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Norchad Omier",
+    "status": "Out",
+    "injury": "Left Foot Torn Plantar Fascia",
+    "date": "2026-12-01",
+    "prevStatus": "Out",
+    "eta": "3-6 weeks"
   }
 ]
