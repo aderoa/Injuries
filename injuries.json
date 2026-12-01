@@ -53708,5 +53708,19 @@
     "date": "2026-12-01",
     "prevStatus": "Out",
     "eta": "3-6 weeks"
+  },
+  {
+    "player": "Fred VanVleet",
+    "status": "Out",
+    "injury": "Right Knee Injury Management",
+    "date": "2026-12-01",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Yanic Konan Niederhauser",
+    "status": "Out",
+    "injury": "Right Toe Soreness",
+    "date": "2026-12-01",
+    "prevStatus": "Questionable"
   }
 ]
