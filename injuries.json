@@ -53644,5 +53644,12 @@
     "injury": "Right Plantar Fasciitis",
     "date": "2026-11-30",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Bennedict Mathurin",
+    "status": "Available",
+    "injury": "Left Plantar Fasciitis",
+    "date": "2026-11-30",
+    "prevStatus": "Probable"
   }
 ]
