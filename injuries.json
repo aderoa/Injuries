@@ -53595,5 +53595,19 @@
     "injury": "Right Ankle Impingement",
     "date": "2026-11-30",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Daniel Gafford",
+    "status": "Available",
+    "injury": "Right Shoulder Stinger",
+    "date": "2026-11-30",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Caleb Martin",
+    "status": "Out",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-11-30",
+    "prevStatus": "Doubtful"
   }
 ]
