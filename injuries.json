@@ -53736,5 +53736,47 @@
     "injury": "Returnto Competition Reconditioning",
     "date": "2026-12-01",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Paul George",
+    "status": "Available",
+    "injury": "Rest",
+    "date": "2026-12-01",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "James Harden",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-01",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Christian Braun",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-01",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "DeMar DeRozan",
+    "status": "Available",
+    "injury": "Low Back Spasms",
+    "date": "2026-12-01",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Aaron Gordon",
+    "status": "Available",
+    "injury": "Left Knee Injury Management",
+    "date": "2026-12-01",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Jamal Murray",
+    "status": "Available",
+    "injury": "Left Knee Injury Management",
+    "date": "2026-12-01",
+    "prevStatus": "Out"
   }
 ]
