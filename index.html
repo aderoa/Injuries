@@ -402,19 +402,63 @@ let _ghSyncing = false;
 let _ghLastSha = null; // cached SHA to avoid extra GET
 
 // ===== DATA LOADING =====
+// THE FILE AS IT IS IN THE REPOSITORY, NOT AS PAGES LAST BUILT IT (v2.7.0).
+//
+// A reload used to bring back statuses that had already been changed and
+// pushed, so they had to be applied again. Two things did it. The page read
+// injuries.json from GitHub Pages, which trails every push by a build -- a
+// minute, several on a busy night. And to cover that gap it preferred a copy
+// of the whole file kept in this browser ("injuries_committed") -- but the
+// file passed 1 MB in November, the copy stopped fitting in the browser's
+// storage, the write failed without a word, and the copy from the last time
+// it DID fit was still there and still preferred: every reload went back to it.
+//
+// With the admin's token the file is now read straight from the repository
+// through the API, which has a push the moment it lands (raw media type: over
+// 1 MB the ordinary answer carries no content). That is the truth, and the
+// local copy is not consulted at all. Without a token, or if the API fails,
+// Pages as before -- and then the local copy only if it was written in the
+// last 15 minutes, the gap it exists to cover.
+const COMMITTED_KEY = 'injuries_committed', COMMITTED_AT_KEY = 'injuries_committed_at';
+const COMMITTED_MAX_AGE_MS = 15 * 60 * 1000;
+let _loadedFromRepo = false;
+async function fetchInjuriesFile() {
+  _loadedFromRepo = false;
+  if (_ghToken) {
+    try {
+      const r = await fetch(GH_API + '?ref=' + GH_BRANCH + '&t=' + Date.now(), {
+        headers: { 'Authorization': 'token ' + _ghToken, 'Accept': 'application/vnd.github.raw' },
+        cache: 'no-store'
+      });
+      if (r.ok) {
+        const data = JSON.parse(await r.text());
+        if (Array.isArray(data) && data.length) { _loadedFromRepo = true; return data; }
+      } else {
+        console.warn('[Injuries] repository read failed (' + r.status + '); using the published page copy');
+      }
+    } catch (e) {
+      console.warn('[Injuries] repository read failed; using the published page copy', e);
+    }
+  }
+  const jsonR = await fetch(JSON_URL + '?t=' + Date.now());
+  if (!jsonR.ok) throw new Error('injuries.json fetch failed: ' + jsonR.status);
+  return await jsonR.json();
+}
+function forgetCommitted() {
+  try { localStorage.removeItem(COMMITTED_KEY); localStorage.removeItem(COMMITTED_AT_KEY); } catch (e) {}
+}
+
 async function loadData() {
-  const [csvR, rosterR, jsonR] = await Promise.all([
+  const [csvR, rosterR, injuries] = await Promise.all([
     fetchSheets(CSV_URL),
     fetchSheets(ROSTER_CSV_URL),
-    fetch(JSON_URL + '?t=' + Date.now())
+    fetchInjuriesFile()
   ]);
   if (!csvR.ok) throw new Error('Injuries CSV fetch failed: ' + csvR.status);
   if (!rosterR.ok) throw new Error('Roster CSV fetch failed: ' + rosterR.status);
-  if (!jsonR.ok) throw new Error('injuries.json fetch failed: ' + jsonR.status);
 
   const csvText = await csvR.text();
   const rosterText = await rosterR.text();
-  const injuries = await jsonR.json();
   const injRows = parseCSV(csvText);
   const rosterRows = parseCSV(rosterText);
 
@@ -469,13 +513,19 @@ async function loadData() {
   // Process JSON entries — use local committed cache if it exists
   // This handles the race condition where auto-sync pushes to GitHub but CDN is still stale
   let localCommitted = null;
-  try {
-    const cached = localStorage.getItem('injuries_committed');
-    if (cached) localCommitted = JSON.parse(cached);
-  } catch(e) {}
+  if (_loadedFromRepo) {
+    forgetCommitted();              // the repository was read: nothing local outranks it
+  } else {
+    try {
+      const at = parseInt(localStorage.getItem(COMMITTED_AT_KEY) || '0', 10);
+      const cached = localStorage.getItem(COMMITTED_KEY);
+      if (cached && at && Date.now() - at < COMMITTED_MAX_AGE_MS) localCommitted = JSON.parse(cached);
+      else if (cached) forgetCommitted();     // undated or old: the copy that kept coming back
+    } catch(e) {}
+  }
 
-  // Always prefer local committed cache — it was saved after a successful GitHub push
-  // and is authoritative over potentially stale CDN data
+  // Only when the repository could not be read: a copy saved after a push in
+  // the last 15 minutes outranks a Pages build that may not have caught up.
   if (localCommitted && localCommitted.length >= 1) {
     jsonEntries = localCommitted;
   } else {
@@ -499,7 +549,7 @@ if (isAdmin) {
   document.body.innerHTML = `
     <div class="admin-container">
       <div class="admin-header">
-        <h1>🏥 Injury Report — Admin <span style="font-size:11px;color:#888;font-weight:400;">v2.6.3</span></h1>
+        <h1>🏥 Injury Report — Admin <span style="font-size:11px;color:#888;font-weight:400;">v2.7.0</span></h1>
         <span class="subtitle" id="lastUpdate"></span>
       </div>
       <div class="admin-toolbar" id="toolbar">
@@ -534,7 +584,7 @@ if (isAdmin) {
   document.body.innerHTML = `
     <div class="report-container">
       <div class="admin-header">
-        <h1>🏥 NBA Injury Report <span style="font-size:11px;color:#888;font-weight:400;">v2.6.3</span></h1>
+        <h1>🏥 NBA Injury Report <span style="font-size:11px;color:#888;font-weight:400;">v2.7.0</span></h1>
       </div>
       <div class="report-toolbar" id="reportToolbar">
         <button onclick="copyAll(this)">📋 Copy Full Report</button>
@@ -1514,7 +1564,12 @@ async function pushToGitHub() {
     }
     try { localStorage.setItem('injuries_modifications', JSON.stringify(modifications)); } catch(e) {}
     // Cache committed JSON locally so page refresh uses it even if GitHub CDN is stale
-    try { localStorage.setItem('injuries_committed', JSON.stringify(jsonEntries)); } catch(e) {}
+    // ALL OR NOTHING (v2.7.0): if it does not fit, no older copy is left behind
+    // to be mistaken for this one at the next reload.
+    try {
+      localStorage.setItem(COMMITTED_KEY, JSON.stringify(jsonEntries));
+      localStorage.setItem(COMMITTED_AT_KEY, String(Date.now()));
+    } catch(e) { forgetCommitted(); }
 
     // Broadcast updated data to other apps immediately
     broadcastInjuries();
@@ -1644,7 +1699,7 @@ function resetAll() {
   prePurgeSnapshot = null;
   document.getElementById('undoBtn').style.display = 'none';
   try { localStorage.removeItem('injuries_modifications'); } catch(e) {}
-  try { localStorage.removeItem('injuries_committed'); } catch(e) {}
+  forgetCommitted();
   renderRoster();
   updateBadge();
 }
