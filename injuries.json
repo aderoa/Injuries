@@ -53722,5 +53722,12 @@
     "injury": "Right Toe Soreness",
     "date": "2026-12-01",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Robert Williams",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-12-01",
+    "prevStatus": "Questionable"
   }
 ]
