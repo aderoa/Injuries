@@ -53574,5 +53574,19 @@
     "injury": "League Suspension",
     "date": "2026-11-29",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Yanic Konan Niederhauser",
+    "status": "Questionable",
+    "injury": "Right Toe Soreness",
+    "date": "2026-11-30",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Keldon Johnson",
+    "status": "Available",
+    "injury": "Left Knee Soreness",
+    "date": "2026-11-30",
+    "prevStatus": "Questionable"
   }
 ]
