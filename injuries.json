@@ -53729,5 +53729,12 @@
     "injury": "Illness",
     "date": "2026-12-01",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Kevin Porter",
+    "status": "Available",
+    "injury": "Returnto Competition Reconditioning",
+    "date": "2026-12-01",
+    "prevStatus": "Out"
   }
 ]
