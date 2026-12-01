@@ -53686,5 +53686,12 @@
     "injury": "Left Calf Tightness",
     "date": "2026-12-01",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Norchad Omier",
+    "status": "Out",
+    "injury": "",
+    "date": "2026-12-01",
+    "prevStatus": "Available"
   }
 ]
