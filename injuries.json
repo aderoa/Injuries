@@ -53932,5 +53932,26 @@
     "injury": "Left Ankle Tenosynovitis",
     "date": "2026-12-01",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Leonard Miller",
+    "status": "Out",
+    "injury": "Right Hamstring Tightness / Soreness",
+    "date": "2026-12-01",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Aday Mara",
+    "status": "Available",
+    "injury": "Right Shin Contusion",
+    "date": "2026-12-01",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Nikola Topic",
+    "status": "Available",
+    "injury": "Left Hip Strain",
+    "date": "2026-12-01",
+    "prevStatus": "Out"
   }
 ]
