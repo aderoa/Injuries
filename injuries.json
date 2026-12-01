@@ -53609,5 +53609,26 @@
     "injury": "Left Ankle Sprain",
     "date": "2026-11-30",
     "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Deni Avdija",
+    "status": "Questionable",
+    "injury": "Right Quadriceps Contusion",
+    "date": "2026-11-30",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Robert Williams",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-11-30",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Chris Youngblood",
+    "status": "Questionable",
+    "injury": "Right Heel Contusion / Bone Bruise",
+    "date": "2026-11-30",
+    "prevStatus": "Out"
   }
 ]
