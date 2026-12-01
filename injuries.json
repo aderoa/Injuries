@@ -53778,5 +53778,26 @@
     "injury": "Left Knee Injury Management",
     "date": "2026-12-01",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Cade Cunningham",
+    "status": "Questionable",
+    "injury": "Right Knee Tendinopathy",
+    "date": "2026-12-01",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Kevin Huerter",
+    "status": "Questionable",
+    "injury": "Left Calf Contusion",
+    "date": "2026-12-01",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Paul Reed",
+    "status": "Questionable",
+    "injury": "Right Wrist Sprain",
+    "date": "2026-12-01",
+    "prevStatus": "Out"
   }
 ]
