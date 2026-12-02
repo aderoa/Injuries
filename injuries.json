@@ -53995,5 +53995,19 @@
     "injury": "Right Patella Subluxation",
     "date": "2026-12-01",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Deni Avdija",
+    "status": "Available",
+    "injury": "Right Quadriceps Contusion",
+    "date": "2026-12-01",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Chris Youngblood",
+    "status": "Out",
+    "injury": "Right Heel Contusion / Bone Bruise",
+    "date": "2026-12-01",
+    "prevStatus": "Questionable"
   }
 ]
