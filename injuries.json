@@ -54093,5 +54093,40 @@
     "injury": "Right Plantar Fasciitis - Injury Management",
     "date": "2026-12-02",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Matisse Thybulle",
+    "status": "Available",
+    "injury": "Back Spasm",
+    "date": "2026-12-02",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Herb Jones",
+    "status": "Out",
+    "injury": "Right Knee Tendinitis",
+    "date": "2026-12-02",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Bennedict Mathurin",
+    "status": "Out",
+    "injury": "Left Plantar Fasciitis",
+    "date": "2026-12-02",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Yves Missi",
+    "status": "Probable",
+    "injury": "Left Knee Soreness",
+    "date": "2026-12-02",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Josh Hart",
+    "status": "Questionable",
+    "injury": "Left Calf Tightness",
+    "date": "2026-12-02",
+    "prevStatus": "Out"
   }
 ]
