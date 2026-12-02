@@ -54086,5 +54086,12 @@
     "injury": "Left Shin / Tibia Contusion",
     "date": "2026-12-02",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Immanuel Quickley",
+    "status": "Out",
+    "injury": "Right Plantar Fasciitis - Injury Management",
+    "date": "2026-12-02",
+    "prevStatus": "Available"
   }
 ]
