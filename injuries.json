@@ -53967,5 +53967,33 @@
     "injury": "Left Hip Pointer",
     "date": "2026-12-01",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "De'Anthony Melton",
+    "status": "Available",
+    "injury": "Right Ankle Soreness",
+    "date": "2026-12-01",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Brandin Podziemski",
+    "status": "Available",
+    "injury": "Left Knee Contusion / Bone Bruise",
+    "date": "2026-12-01",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Gui Santos",
+    "status": "Available",
+    "injury": "Left Knee Soreness",
+    "date": "2026-12-01",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Maxime Raynaud",
+    "status": "Available",
+    "injury": "Right Patella Subluxation",
+    "date": "2026-12-01",
+    "prevStatus": "Out"
   }
 ]
