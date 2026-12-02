@@ -54065,5 +54065,26 @@
     "injury": "Left Hamstring Injury Management",
     "date": "2026-12-02",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Zach Edey",
+    "status": "Available",
+    "injury": "Left Ankle Soreness",
+    "date": "2026-12-02",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Scottie Barnes",
+    "status": "Questionable",
+    "injury": "Right Knee Soreness",
+    "date": "2026-12-02",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Collin Murray-Boyles",
+    "status": "Out",
+    "injury": "Left Shin / Tibia Contusion",
+    "date": "2026-12-02",
+    "prevStatus": "Available"
   }
 ]
