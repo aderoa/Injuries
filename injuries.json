@@ -54184,5 +54184,26 @@
     "injury": "Left Calf Tightness",
     "date": "2026-12-02",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jock Landale",
+    "status": "Available",
+    "injury": "Right Great Toe Sprain",
+    "date": "2026-12-02",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Kevin Huerter",
+    "status": "Available",
+    "injury": "Left Calf Contusion",
+    "date": "2026-12-02",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Paul Reed",
+    "status": "Available",
+    "injury": "Right Wrist Sprain",
+    "date": "2026-12-02",
+    "prevStatus": "Questionable"
   }
 ]
