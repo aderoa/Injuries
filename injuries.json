@@ -54163,5 +54163,12 @@
     "injury": "Illness",
     "date": "2026-12-02",
     "prevStatus": "Available"
+  },
+  {
+    "player": "LeBron James",
+    "status": "Out",
+    "injury": "Low Back / Sciatica Management",
+    "date": "2026-12-02",
+    "prevStatus": "Doubtful"
   }
 ]
