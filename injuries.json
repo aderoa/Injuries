@@ -54128,5 +54128,40 @@
     "injury": "Left Calf Tightness",
     "date": "2026-12-02",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Leonard Miller",
+    "status": "Probable",
+    "injury": "Right Hamstring Tightness / Soreness",
+    "date": "2026-12-02",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Rui Hachimura",
+    "status": "Questionable",
+    "injury": "Right Hamstring Tightness / Soreness",
+    "date": "2026-12-02",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Brandon Ingram",
+    "status": "Out",
+    "injury": "Right Heel Injury Management",
+    "date": "2026-12-02",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Rudy Gobert",
+    "status": "Questionable",
+    "injury": "Right Foot Inflammation / Soreness",
+    "date": "2026-12-02",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Jalen Green",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-02",
+    "prevStatus": "Available"
   }
 ]
