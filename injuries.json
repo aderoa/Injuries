@@ -53960,5 +53960,12 @@
     "injury": "Right Hip Impingement",
     "date": "2026-12-01",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Allen Graves",
+    "status": "Available",
+    "injury": "Left Hip Pointer",
+    "date": "2026-12-01",
+    "prevStatus": "Questionable"
   }
 ]
