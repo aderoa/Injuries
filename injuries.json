@@ -54205,5 +54205,12 @@
     "injury": "Right Wrist Sprain",
     "date": "2026-12-02",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Christian Braun",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-02",
+    "prevStatus": "Questionable"
   }
 ]
