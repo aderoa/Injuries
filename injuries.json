@@ -54170,5 +54170,19 @@
     "injury": "Low Back / Sciatica Management",
     "date": "2026-12-02",
     "prevStatus": "Doubtful"
+  },
+  {
+    "player": "James Harden",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-02",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Josh Hart",
+    "status": "Probable",
+    "injury": "Left Calf Tightness",
+    "date": "2026-12-02",
+    "prevStatus": "Questionable"
   }
 ]
