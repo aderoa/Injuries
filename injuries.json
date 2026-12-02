@@ -54051,5 +54051,19 @@
     "injury": "Low Back / Sciatica Management",
     "date": "2026-12-02",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Tyrese Haliburton",
+    "status": "Out",
+    "injury": "Left Hamstring Injury Management",
+    "date": "2026-12-02",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "TJ McConnell",
+    "status": "Out",
+    "injury": "Left Hamstring Injury Management",
+    "date": "2026-12-02",
+    "prevStatus": "Available"
   }
 ]
