@@ -54016,5 +54016,40 @@
     "injury": "Right Ankle Sprain",
     "date": "2026-12-01",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Jock Landale",
+    "status": "Questionable",
+    "injury": "Right Great Toe Sprain",
+    "date": "2026-12-02",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Cade Cunningham",
+    "status": "Out",
+    "injury": "Right Knee Tendinopathy",
+    "date": "2026-12-02",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Dominick Barlow",
+    "status": "Out",
+    "injury": "Low Back Injury Management",
+    "date": "2026-12-02",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Joel Embiid",
+    "status": "Out",
+    "injury": "Right Foot Plantar Fascia Injury Management",
+    "date": "2026-12-02",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "LeBron James",
+    "status": "Doubtful",
+    "injury": "Low Back / Sciatica Management",
+    "date": "2026-12-02",
+    "prevStatus": "Available"
   }
 ]
