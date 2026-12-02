@@ -54009,5 +54009,12 @@
     "injury": "Right Heel Contusion / Bone Bruise",
     "date": "2026-12-01",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Josh Green",
+    "status": "Left Game",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-01",
+    "prevStatus": "Available"
   }
 ]
