@@ -54235,5 +54235,47 @@
     "injury": "Right Achilles Soreness",
     "date": "2026-12-02",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Caleb Martin",
+    "status": "Out",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-02",
+    "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Jaime Jaquez",
+    "status": "Available",
+    "injury": "Right Ankle Impingement",
+    "date": "2026-12-02",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Yves Missi",
+    "status": "Available",
+    "injury": "Left Knee Soreness",
+    "date": "2026-12-02",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Trey Murphy",
+    "status": "Available",
+    "injury": "Bilateral Patellar Tendinopathy",
+    "date": "2026-12-02",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Julian Champagnie",
+    "status": "Available",
+    "injury": "Left Hamstring Tightness",
+    "date": "2026-12-02",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Scottie Barnes",
+    "status": "Out",
+    "injury": "Right Knee Soreness",
+    "date": "2026-12-02",
+    "prevStatus": "Questionable"
   }
 ]
