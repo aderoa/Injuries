@@ -54277,5 +54277,12 @@
     "injury": "Right Knee Soreness",
     "date": "2026-12-02",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Josh Hart",
+    "status": "Available",
+    "injury": "Left Calf Tightness",
+    "date": "2026-12-02",
+    "prevStatus": "Probable"
   }
 ]
