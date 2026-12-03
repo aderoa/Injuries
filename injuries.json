@@ -54354,5 +54354,26 @@
     "injury": "Right Heel Contusion / Bone Bruise",
     "date": "2026-12-03",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Dominick Barlow",
+    "status": "Available",
+    "injury": "Low Back Injury Management",
+    "date": "2026-12-03",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Joel Embiid",
+    "status": "Available",
+    "injury": "Right Foot Plantar Fascia Injury Management",
+    "date": "2026-12-03",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "LeBron James",
+    "status": "Available",
+    "injury": "Low Back / Sciatica Management",
+    "date": "2026-12-03",
+    "prevStatus": "Out"
   }
 ]
