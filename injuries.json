@@ -54340,5 +54340,19 @@
     "injury": "Right Hamstring Tightness / Soreness",
     "date": "2026-12-03",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Robert Williams",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-12-03",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Chris Youngblood",
+    "status": "Available",
+    "injury": "Right Heel Contusion / Bone Bruise",
+    "date": "2026-12-03",
+    "prevStatus": "Questionable"
   }
 ]
