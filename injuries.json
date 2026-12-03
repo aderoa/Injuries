@@ -54284,5 +54284,47 @@
     "injury": "Left Calf Tightness",
     "date": "2026-12-02",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Rui Hachimura",
+    "status": "Out",
+    "injury": "Right Hamstring Tightness / Soreness",
+    "date": "2026-12-02",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Rudy Gobert",
+    "status": "Out",
+    "injury": "Right Foot Inflammation / Soreness",
+    "date": "2026-12-02",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jalen Green",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-12-02",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Robert Williams",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-02",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Chris Youngblood",
+    "status": "Questionable",
+    "injury": "Right Heel Contusion / Bone Bruise",
+    "date": "2026-12-02",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Josh Green",
+    "status": "Out",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-02",
+    "prevStatus": "Left Game"
   }
 ]
