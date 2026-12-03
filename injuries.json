@@ -54333,5 +54333,12 @@
     "injury": "Right Rib Injury",
     "date": "2026-12-02",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Leonard Miller",
+    "status": "Available",
+    "injury": "Right Hamstring Tightness / Soreness",
+    "date": "2026-12-03",
+    "prevStatus": "Probable"
   }
 ]
