@@ -54470,5 +54470,27 @@
     "date": "2026-12-04",
     "prevStatus": "Out",
     "eta": "10-12 weeks"
+  },
+  {
+    "player": "Ben Sheppard",
+    "status": "Out",
+    "injury": "Left Meniscus Tear",
+    "date": "2026-10-23",
+    "prevStatus": "Out",
+    "eta": "3-6 months"
+  },
+  {
+    "player": "Yanic Konan Niederhauser",
+    "status": "Out",
+    "injury": "Right Toe Injury Management",
+    "date": "2026-12-01",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Andre Drummond",
+    "status": "Out",
+    "injury": "Concussion",
+    "date": "2026-11-27",
+    "prevStatus": "Out"
   }
 ]
