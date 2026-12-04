@@ -54492,5 +54492,34 @@
     "injury": "Concussion",
     "date": "2026-11-27",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Damian Lillard",
+    "status": "Out",
+    "injury": "Right Calf Injury Management",
+    "date": "2026-11-27",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Robert Williams",
+    "status": "Out",
+    "injury": "Gastrointestinal Illness",
+    "date": "2026-12-03",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Zach LaVine",
+    "status": "Out",
+    "injury": "Right Patellofemoral Pain Syndrome",
+    "date": "2026-11-25",
+    "prevStatus": "Out",
+    "eta": "3-4 weeks"
+  },
+  {
+    "player": "Scottie Barnes",
+    "status": "Out",
+    "injury": "Right Elbow Contusion",
+    "date": "2026-12-02",
+    "prevStatus": "Out"
   }
 ]
