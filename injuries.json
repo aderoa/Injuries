@@ -54417,5 +54417,12 @@
     "injury": "Left Hip Inflammation",
     "date": "2026-12-03",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Pelle Larsson",
+    "status": "Left Game",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-03",
+    "prevStatus": "Left Game"
   }
 ]
