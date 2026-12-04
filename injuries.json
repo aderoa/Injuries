@@ -54438,5 +54438,13 @@
     "injury": "Jones Fracture",
     "date": "2026-12-04",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Quenton Jackson",
+    "status": "Out",
+    "injury": "Jones Fracture",
+    "date": "2026-12-04",
+    "prevStatus": "Out",
+    "eta": "10-12 weeks"
   }
 ]
