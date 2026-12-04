@@ -54410,5 +54410,12 @@
     "injury": "Illness",
     "date": "2026-12-03",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Pelle Larsson",
+    "status": "Left Game",
+    "injury": "Left Hip Inflammation",
+    "date": "2026-12-03",
+    "prevStatus": "Available"
   }
 ]
