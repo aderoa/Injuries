@@ -54403,5 +54403,12 @@
     "injury": "Right Hip Injury Management",
     "date": "2026-12-03",
     "prevStatus": "Out"
+  },
+  {
+    "player": "James Harden",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-03",
+    "prevStatus": "Questionable"
   }
 ]
