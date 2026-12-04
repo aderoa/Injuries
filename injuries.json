@@ -54424,5 +54424,12 @@
     "injury": "Right Ankle Sprain",
     "date": "2026-12-03",
     "prevStatus": "Left Game"
+  },
+  {
+    "player": "Quenton Jackson",
+    "status": "Out",
+    "injury": "Personal Reasons",
+    "date": "2026-12-04",
+    "prevStatus": "Available"
   }
 ]
