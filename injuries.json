@@ -54431,5 +54431,12 @@
     "injury": "Personal Reasons",
     "date": "2026-12-04",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Quenton Jackson",
+    "status": "Out",
+    "injury": "Jones Fracture",
+    "date": "2026-12-04",
+    "prevStatus": "Out"
   }
 ]
