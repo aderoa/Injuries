@@ -54375,5 +54375,33 @@
     "injury": "Low Back / Sciatica Management",
     "date": "2026-12-03",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Tobi Lawal",
+    "status": "Questionable",
+    "injury": "Right Groin Strain",
+    "date": "2026-12-03",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Caleb Martin",
+    "status": "Doubtful",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-03",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Marcus Sasser",
+    "status": "Doubtful",
+    "injury": "Left Tibialis Posterior Tendinopathy",
+    "date": "2026-12-03",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Stephon Castle",
+    "status": "Available",
+    "injury": "Right Hip Injury Management",
+    "date": "2026-12-03",
+    "prevStatus": "Out"
   }
 ]
