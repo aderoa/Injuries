@@ -54570,5 +54570,20 @@
     "injury": "Left Tibialis Posterior Tendinopathy",
     "date": "2026-12-04",
     "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Ebuka Okorie",
+    "status": "Available",
+    "injury": " Left Oblique Strain",
+    "date": "2026-12-05",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Paolo Banchero",
+    "status": "Out",
+    "injury": "Right High Ankle Spain",
+    "date": "2026-10-24",
+    "prevStatus": "Out",
+    "eta": "4-6 weeks"
   }
 ]
