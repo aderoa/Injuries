@@ -54549,5 +54549,26 @@
     "injury": "Gastrointestinal Illness",
     "date": "2026-12-04",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Tobi Lawal",
+    "status": "Available",
+    "injury": "Right Groin Strain",
+    "date": "2026-12-04",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Caleb Martin",
+    "status": "Out",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-04",
+    "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Marcus Sasser",
+    "status": "Out",
+    "injury": "Left Tibialis Posterior Tendinopathy",
+    "date": "2026-12-04",
+    "prevStatus": "Doubtful"
   }
 ]
