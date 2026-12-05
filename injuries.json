@@ -54521,5 +54521,12 @@
     "injury": "Right Elbow Contusion",
     "date": "2026-12-02",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Luguentz Dort",
+    "status": "Left Game",
+    "injury": "",
+    "date": "2026-12-04",
+    "prevStatus": "Available"
   }
 ]
