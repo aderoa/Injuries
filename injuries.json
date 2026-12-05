@@ -54615,5 +54615,12 @@
     "date": "2026-12-02",
     "prevStatus": "Out",
     "eta": "10-15 days"
+  },
+  {
+    "player": "Deandre Ayton",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-05",
+    "prevStatus": "Available"
   }
 ]
