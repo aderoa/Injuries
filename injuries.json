@@ -54535,5 +54535,19 @@
     "injury": "Left Shoulder Contusion",
     "date": "2026-12-04",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Jrue Holiday",
+    "status": "Questionable",
+    "injury": "Left Shoulder Inflammation / Soreness",
+    "date": "2026-12-04",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Robert Williams",
+    "status": "Questionable",
+    "injury": "Gastrointestinal Illness",
+    "date": "2026-12-04",
+    "prevStatus": "Out"
   }
 ]
