@@ -54657,5 +54657,40 @@
     "injury": "Right Foot Inflammation / Soreness",
     "date": "2026-12-05",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Isaiah Crawford",
+    "status": "Questionable",
+    "injury": "Left Knee Hyperextension",
+    "date": "2026-12-05",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Tari Eason",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-05",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Fred VanVleet",
+    "status": "Available",
+    "injury": "Right Knee Injury Management",
+    "date": "2026-12-05",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Rui Hachimura",
+    "status": "Available",
+    "injury": "Right Hamstring Tightness / Soreness",
+    "date": "2026-12-05",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Brandon Ingram",
+    "status": "Available",
+    "injury": "Right Heel Injury Management",
+    "date": "2026-12-05",
+    "prevStatus": "Out"
   }
 ]
