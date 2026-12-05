@@ -54720,5 +54720,12 @@
     "injury": "Return to Competition Reconditioning",
     "date": "2026-12-05",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Kasparas Jakucionis",
+    "status": "Probable",
+    "injury": "Left Ankle Tenosynovitis",
+    "date": "2026-12-05",
+    "prevStatus": "Available"
   }
 ]
