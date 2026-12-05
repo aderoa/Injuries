@@ -54607,5 +54607,13 @@
     "injury": "Gastrointestinal Illness",
     "date": "2026-12-05",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Josh Green",
+    "status": "Out",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-02",
+    "prevStatus": "Out",
+    "eta": "10-15 days"
   }
 ]
