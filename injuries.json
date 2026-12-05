@@ -54593,5 +54593,19 @@
     "date": "2026-10-24",
     "prevStatus": "Out",
     "eta": "4-6 weeks"
+  },
+  {
+    "player": "Jrue Holiday",
+    "status": "Out",
+    "injury": "Left Shoulder Inflammation / Soreness",
+    "date": "2026-12-05",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Robert Williams",
+    "status": "Available",
+    "injury": "Gastrointestinal Illness",
+    "date": "2026-12-05",
+    "prevStatus": "Questionable"
   }
 ]
