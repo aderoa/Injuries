@@ -54528,5 +54528,12 @@
     "injury": "",
     "date": "2026-12-04",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Luguentz Dort",
+    "status": "Left Game",
+    "injury": "Left Shoulder Contusion",
+    "date": "2026-12-04",
+    "prevStatus": "Available"
   }
 ]
