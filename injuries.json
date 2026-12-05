@@ -54706,5 +54706,12 @@
     "injury": "Left Ankle Sprain",
     "date": "2026-12-05",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Dejounte Murray",
+    "status": "Questionable",
+    "injury": "Returnto Competition Reconditioning",
+    "date": "2026-12-05",
+    "prevStatus": "Questionable"
   }
 ]
