@@ -54650,5 +54650,12 @@
     "injury": "Right Achilles Soreness",
     "date": "2026-12-05",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Rudy Gobert",
+    "status": "Available",
+    "injury": "Right Foot Inflammation / Soreness",
+    "date": "2026-12-05",
+    "prevStatus": "Out"
   }
 ]
