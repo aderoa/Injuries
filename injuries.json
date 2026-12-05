@@ -54692,5 +54692,12 @@
     "injury": "Right Heel Injury Management",
     "date": "2026-12-05",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Matisse Thybulle",
+    "status": "Available",
+    "injury": "Right Rib Injury",
+    "date": "2026-12-05",
+    "prevStatus": "Left Game"
   }
 ]
