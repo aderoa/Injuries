@@ -54919,5 +54919,33 @@
     "date": "2026-02-08",
     "prevStatus": "Out",
     "eta": "12 months"
+  },
+  {
+    "player": "Dennis Schroeder",
+    "status": "Available",
+    "injury": "Left Hamstring Strain",
+    "date": "2026-12-06",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Coby White",
+    "status": "Questionable",
+    "injury": "Low Back Soreness",
+    "date": "2026-12-06",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Jarrett Allen",
+    "status": "Available",
+    "injury": "Right Oblique Strain",
+    "date": "2026-12-06",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Meleek Thomas",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-12-06",
+    "prevStatus": "Questionable"
   }
 ]
