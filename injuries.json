@@ -54769,5 +54769,13 @@
     "injury": "Illness",
     "date": "2026-12-06",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Norman Powell",
+    "status": "Doubtful",
+    "injury": "Right Hamstring Strain",
+    "date": "2026-12-06",
+    "prevStatus": "Out",
+    "eta": "5-10 days"
   }
 ]
