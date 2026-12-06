@@ -54777,5 +54777,12 @@
     "date": "2026-12-06",
     "prevStatus": "Out",
     "eta": "5-10 days"
+  },
+  {
+    "player": "Dejounte Murray",
+    "status": "Out",
+    "injury": "Return to Competition Reconditioning",
+    "date": "2026-12-06",
+    "prevStatus": "Questionable"
   }
 ]
