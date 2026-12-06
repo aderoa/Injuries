@@ -54741,5 +54741,12 @@
     "injury": "Left Groin Tightness",
     "date": "2026-12-05",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Paul Reed",
+    "status": "Left Game",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-05",
+    "prevStatus": "Available"
   }
 ]
