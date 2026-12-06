@@ -54748,5 +54748,19 @@
     "injury": "Right Ankle Sprain",
     "date": "2026-12-05",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Jaden McDaniels",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-06",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Deandre Ayton",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-12-06",
+    "prevStatus": "Questionable"
   }
 ]
