@@ -54861,5 +54861,34 @@
     "injury": "Right Elbow Contusion",
     "date": "2026-12-06",
     "prevStatus": "Out"
+  },
+  {
+    "player": "RJ Barrett",
+    "status": "Questionable",
+    "injury": "Right Hamstring Strain",
+    "date": "2026-12-06",
+    "prevStatus": "Out",
+    "eta": "2-4 weeks"
+  },
+  {
+    "player": "Trayce Jackson-Davis",
+    "status": "Out",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-06",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Collin Murray-Boyles",
+    "status": "Available",
+    "injury": "Left Shin / Tibia Contusion",
+    "date": "2026-12-06",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Immanuel Quickley",
+    "status": "Available",
+    "injury": "Right Plantar Fasciitis - Injury Management",
+    "date": "2026-12-06",
+    "prevStatus": "Out"
   }
 ]
