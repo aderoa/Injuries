@@ -54897,5 +54897,19 @@
     "injury": "Right Hamstring Tightness",
     "date": "2026-12-06",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Tyrese Haliburton",
+    "status": "Available",
+    "injury": "Left Hamstring Injury Management",
+    "date": "2026-12-06",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "TJ McConnell",
+    "status": "Available",
+    "injury": "Left Hamstring Injury Management",
+    "date": "2026-12-06",
+    "prevStatus": "Out"
   }
 ]
