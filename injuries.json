@@ -54819,5 +54819,40 @@
     "injury": "Right Ankle Sprain",
     "date": "2026-12-06",
     "prevStatus": "Left Game"
+  },
+  {
+    "player": "Kasparas Jakucionis",
+    "status": "Available",
+    "injury": "Left Ankle Tenosynovitis",
+    "date": "2026-12-06",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Jalen Green",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-06",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Herb Jones",
+    "status": "Available",
+    "injury": "Right Knee Tendinitis",
+    "date": "2026-12-06",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Bennedict Mathurin",
+    "status": "Questionable",
+    "injury": "Left Plantar Fasciitis",
+    "date": "2026-12-06",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Karlo Matkovic",
+    "status": "Probable",
+    "injury": "Left Achilles Soreness",
+    "date": "2026-12-06",
+    "prevStatus": "Available"
   }
 ]
