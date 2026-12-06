@@ -54734,5 +54734,12 @@
     "injury": "",
     "date": "2026-12-05",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Javonte Green",
+    "status": "Left Game",
+    "injury": "Left Groin Tightness",
+    "date": "2026-12-05",
+    "prevStatus": "Available"
   }
 ]
