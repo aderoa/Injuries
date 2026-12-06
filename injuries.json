@@ -54762,5 +54762,12 @@
     "injury": "Illness",
     "date": "2026-12-06",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Meleek Thomas",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-06",
+    "prevStatus": "Available"
   }
 ]
