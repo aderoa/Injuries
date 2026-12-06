@@ -54954,5 +54954,20 @@
     "injury": "Illness",
     "date": "2026-12-06",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Stephen Curry",
+    "status": "Questionable",
+    "injury": "Right Oblique Tear",
+    "date": "2026-12-06",
+    "prevStatus": "Out",
+    "eta": "2-3 weeks"
+  },
+  {
+    "player": "Gary Payton II",
+    "status": "Out",
+    "injury": "Left Knee Effusion / Swelling",
+    "date": "2026-12-06",
+    "prevStatus": "Available"
   }
 ]
