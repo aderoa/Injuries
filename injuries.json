@@ -54784,5 +54784,40 @@
     "injury": "Return to Competition Reconditioning",
     "date": "2026-12-06",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Egor Demin",
+    "status": "Probable",
+    "injury": "Back Stiffness",
+    "date": "2026-12-06",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Isaiah Crawford",
+    "status": "Available",
+    "injury": "Left Knee Hyperextension",
+    "date": "2026-12-06",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Tari Eason",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-06",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Giannis Antetokounmpo",
+    "status": "Questionable",
+    "injury": "Left Toe Soreness",
+    "date": "2026-12-06",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Pelle Larsson",
+    "status": "Questionable",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-06",
+    "prevStatus": "Left Game"
   }
 ]
