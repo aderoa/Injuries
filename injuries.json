@@ -54911,5 +54911,13 @@
     "injury": "Left Hamstring Injury Management",
     "date": "2026-12-06",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Johnny Furphy",
+    "status": "Out",
+    "injury": "Return to Competition Reconditioning",
+    "date": "2026-02-08",
+    "prevStatus": "Out",
+    "eta": "12 months"
   }
 ]
