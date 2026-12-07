@@ -55057,5 +55057,27 @@
     "date": "2026-12-07",
     "prevStatus": "Questionable",
     "eta": "2-4 weeks"
+  },
+  {
+    "player": "Josh Giddey",
+    "status": "Questionable",
+    "injury": "Right Hamstring Tightness / Soreness",
+    "date": "2026-12-07",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Giannis Antetokounmpo",
+    "status": "Out",
+    "injury": "Left Toe Soreness",
+    "date": "2026-12-07",
+    "prevStatus": "Doubtful"
+  },
+  {
+    "player": "RJ Barrett",
+    "status": "Out",
+    "injury": "Return to Competition Reconditioning",
+    "date": "2026-12-07",
+    "prevStatus": "Doubtful",
+    "eta": "2-4 weeks"
   }
 ]
