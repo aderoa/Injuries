@@ -54969,5 +54969,13 @@
     "injury": "Left Knee Effusion / Swelling",
     "date": "2026-12-06",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Trayce Jackson-Davis",
+    "status": "Out",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-06",
+    "prevStatus": "Out",
+    "eta": "2-3 weeks"
   }
 ]
