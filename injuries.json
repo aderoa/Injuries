@@ -54991,5 +54991,13 @@
     "injury": "Left Shoulder AC Joint Sprain",
     "date": "2026-12-07",
     "prevStatus": "Left Game"
+  },
+  {
+    "player": "Luguentz Dort",
+    "status": "Out",
+    "injury": "Left Shoulder AC Joint Sprain",
+    "date": "2026-12-07",
+    "prevStatus": "Left Game",
+    "eta": "7-10 days"
   }
 ]
