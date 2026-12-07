@@ -55006,5 +55006,27 @@
     "injury": "Right Ankle Sprain",
     "date": "2026-12-07",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Norman Powell",
+    "status": "Out",
+    "injury": "Right Hamstring Strain",
+    "date": "2026-12-07",
+    "prevStatus": "Doubtful",
+    "eta": "5-10 days"
+  },
+  {
+    "player": "Bennedict Mathurin",
+    "status": "Out",
+    "injury": "Left Plantar Fasciitis",
+    "date": "2026-12-07",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Karlo Matkovic",
+    "status": "Out",
+    "injury": "Left Achilles Soreness",
+    "date": "2026-12-07",
+    "prevStatus": "Probable"
   }
 ]
