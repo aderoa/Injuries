@@ -55035,5 +55035,27 @@
     "injury": "Back Stiffness",
     "date": "2026-12-07",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Giannis Antetokounmpo",
+    "status": "Doubtful",
+    "injury": "Left Toe Soreness",
+    "date": "2026-12-07",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Pelle Larsson",
+    "status": "Available",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-07",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "RJ Barrett",
+    "status": "Doubtful",
+    "injury": "Return to Competition Reconditioning",
+    "date": "2026-12-07",
+    "prevStatus": "Questionable",
+    "eta": "2-4 weeks"
   }
 ]
