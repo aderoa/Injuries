@@ -55086,5 +55086,41 @@
     "injury": "Low Back Soreness",
     "date": "2026-12-07",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Josh Giddey",
+    "status": "Doubtful",
+    "injury": "Right Hamstring Tightness / Soreness",
+    "date": "2026-12-07",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Cedric Coward",
+    "status": "Questionable",
+    "injury": "Right Calf Soreness",
+    "date": "2026-12-07",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Jerami Grant",
+    "status": "Questionable",
+    "injury": "Left Calf Strain",
+    "date": "2026-12-07",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Ty Jerome",
+    "status": "Questionable",
+    "injury": "Right Hamstring Soreness",
+    "date": "2026-12-07",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Scotty Pippen Jr",
+    "status": "Questionable",
+    "injury": "Lumbar Disc Herniation",
+    "date": "2026-12-07",
+    "prevStatus": "Out",
+    "eta": "3-4 weeks"
   }
 ]
