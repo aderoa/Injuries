@@ -55136,5 +55136,12 @@
     "injury": "Right Hamstring Tightness / Soreness",
     "date": "2026-12-07",
     "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Klay Thompson",
+    "status": "Left Game",
+    "injury": "Left Ankle Soreness",
+    "date": "2026-12-07",
+    "prevStatus": "Available"
   }
 ]
