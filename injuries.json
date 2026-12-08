@@ -55157,5 +55157,12 @@
     "injury": "Right Hamstring Soreness",
     "date": "2026-12-08",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Ty Jerome",
+    "status": "Out",
+    "injury": "Right Hamstring Strain",
+    "date": "2026-12-08",
+    "prevStatus": "Out"
   }
 ]
