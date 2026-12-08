@@ -55122,5 +55122,19 @@
     "date": "2026-12-07",
     "prevStatus": "Out",
     "eta": "3-4 weeks"
+  },
+  {
+    "player": "Stephen Curry",
+    "status": "Available",
+    "injury": "Right Oblique Tear",
+    "date": "2026-12-07",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Josh Giddey",
+    "status": "Out",
+    "injury": "Right Hamstring Tightness / Soreness",
+    "date": "2026-12-07",
+    "prevStatus": "Doubtful"
   }
 ]
