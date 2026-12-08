@@ -55164,5 +55164,12 @@
     "injury": "Right Hamstring Strain",
     "date": "2026-12-08",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Luke Kornet",
+    "status": "Out",
+    "injury": "Personal Reasons",
+    "date": "2026-12-08",
+    "prevStatus": "Available"
   }
 ]
