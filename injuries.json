@@ -55371,5 +55371,19 @@
     "injury": "Right Thumb Splint",
     "date": "2026-12-09",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Marcus Sasser",
+    "status": "Available",
+    "injury": "Left Tibialis Posterior Tendinopathy",
+    "date": "2026-12-09",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "PJ Washington",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-09",
+    "prevStatus": "Available"
   }
 ]
