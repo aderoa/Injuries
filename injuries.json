@@ -55215,5 +55215,12 @@
     "injury": "Left Hip External Rotator Strain",
     "date": "2026-12-08",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Dylan Harper",
+    "status": "Left Game",
+    "injury": "Right Ankle Injury",
+    "date": "2026-12-08",
+    "prevStatus": "Left Game"
   }
 ]
