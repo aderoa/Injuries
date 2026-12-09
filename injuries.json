@@ -55329,5 +55329,12 @@
     "injury": "Right Hamstring Tightness",
     "date": "2026-12-09",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Adem Bona",
+    "status": "Probable",
+    "injury": "Cervical Spine Soreness",
+    "date": "2026-12-09",
+    "prevStatus": "Available"
   }
 ]
