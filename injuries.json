@@ -55244,5 +55244,34 @@
     "injury": "Right Hamstring Strain",
     "date": "2026-12-09",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Evan Mobley",
+    "status": "Probable",
+    "injury": "Left Great Toe Sprain",
+    "date": "2026-12-09",
+    "prevStatus": "Out",
+    "eta": "15-20 days"
+  },
+  {
+    "player": "Norchad Omier",
+    "status": "Available",
+    "injury": "Left Foot Torn Plantar Fascia",
+    "date": "2026-12-09",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Craig Porter",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-12-09",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Meleek Thomas",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-09",
+    "prevStatus": "Out"
   }
 ]
