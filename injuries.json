@@ -55208,5 +55208,12 @@
     "date": "2026-10-23",
     "prevStatus": "Out",
     "eta": "3-6 months"
+  },
+  {
+    "player": "Dylan Harper",
+    "status": "Left Game",
+    "injury": "Left Hip External Rotator Strain",
+    "date": "2026-12-08",
+    "prevStatus": "Available"
   }
 ]
