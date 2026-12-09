@@ -55273,5 +55273,19 @@
     "injury": "Illness",
     "date": "2026-12-09",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Javonte Green",
+    "status": "Out",
+    "injury": "Left Groin Tightness",
+    "date": "2026-12-09",
+    "prevStatus": "Left Game"
+  },
+  {
+    "player": "Paul Reed",
+    "status": "Out",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-09",
+    "prevStatus": "Left Game"
   }
 ]
