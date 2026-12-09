@@ -55301,5 +55301,12 @@
     "injury": "Left Toe Soreness",
     "date": "2026-12-09",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Klay Thompson",
+    "status": "Questionable",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-09",
+    "prevStatus": "Left Game"
   }
 ]
