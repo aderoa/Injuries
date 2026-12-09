@@ -55357,5 +55357,12 @@
     "injury": "Illness",
     "date": "2026-12-09",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Walter Clayton",
+    "status": "Questionable",
+    "injury": "Left Knee Sprain",
+    "date": "2026-12-09",
+    "prevStatus": "Available"
   }
 ]
