@@ -55171,5 +55171,12 @@
     "injury": "Personal Reasons",
     "date": "2026-12-08",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Jerami Grant",
+    "status": "Out",
+    "injury": "Left Calf Strain",
+    "date": "2026-12-08",
+    "prevStatus": "Questionable"
   }
 ]
