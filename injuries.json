@@ -55178,5 +55178,19 @@
     "injury": "Left Calf Strain",
     "date": "2026-12-08",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Cedric Coward",
+    "status": "Available",
+    "injury": "Right Calf Soreness",
+    "date": "2026-12-08",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Scotty Pippen Jr",
+    "status": "Available",
+    "injury": "Lumbar Disc Herniation",
+    "date": "2026-12-08",
+    "prevStatus": "Questionable"
   }
 ]
