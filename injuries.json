@@ -55364,5 +55364,12 @@
     "injury": "Left Knee Sprain",
     "date": "2026-12-09",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Caleb Martin",
+    "status": "Available",
+    "injury": "Right Thumb Splint",
+    "date": "2026-12-09",
+    "prevStatus": "Out"
   }
 ]
