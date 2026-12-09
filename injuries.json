@@ -55385,5 +55385,13 @@
     "injury": "Illness",
     "date": "2026-12-09",
     "prevStatus": "Available"
+  },
+  {
+    "player": "RJ Barrett",
+    "status": "Questionable",
+    "injury": "Return to Competition Reconditioning",
+    "date": "2026-12-09",
+    "prevStatus": "Out",
+    "eta": "2-4 weeks"
   }
 ]
