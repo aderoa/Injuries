@@ -55294,5 +55294,12 @@
     "injury": "Left Knee Effusion / Swelling",
     "date": "2026-12-09",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Giannis Antetokounmpo",
+    "status": "Questionable",
+    "injury": "Left Toe Soreness",
+    "date": "2026-12-09",
+    "prevStatus": "Out"
   }
 ]
