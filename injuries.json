@@ -55336,5 +55336,19 @@
     "injury": "Cervical Spine Soreness",
     "date": "2026-12-09",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Dean Wade",
+    "status": "Out",
+    "injury": "Left Hamstring Injury Management",
+    "date": "2026-11-27",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Javonte Green",
+    "status": "Out",
+    "injury": "Left Groin Tightness",
+    "date": "2026-12-09",
+    "prevStatus": "Out"
   }
 ]
