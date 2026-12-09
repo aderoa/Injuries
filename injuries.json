@@ -55192,5 +55192,21 @@
     "injury": "Lumbar Disc Herniation",
     "date": "2026-12-08",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Quenton Jackson",
+    "status": "Out",
+    "injury": "Left 5th Metatarsal Fracture (Jones Fracture)",
+    "date": "2026-12-04",
+    "prevStatus": "Out",
+    "eta": "10-12 weeks"
+  },
+  {
+    "player": "Ben Sheppard",
+    "status": "Out",
+    "injury": "Left Meniscus Surgery",
+    "date": "2026-10-23",
+    "prevStatus": "Out",
+    "eta": "3-6 months"
   }
 ]
