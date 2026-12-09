@@ -55287,5 +55287,12 @@
     "injury": "Right Ankle Sprain",
     "date": "2026-12-09",
     "prevStatus": "Left Game"
+  },
+  {
+    "player": "Gary Payton II",
+    "status": "Questionable",
+    "injury": "Left Knee Effusion / Swelling",
+    "date": "2026-12-09",
+    "prevStatus": "Out"
   }
 ]
