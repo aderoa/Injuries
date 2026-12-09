@@ -55230,5 +55230,19 @@
     "date": "2026-12-04",
     "prevStatus": "Out",
     "eta": "3-4 months"
+  },
+  {
+    "player": "Josh Giddey",
+    "status": "Probable",
+    "injury": "Right Hamstring Tightness / Soreness",
+    "date": "2026-12-09",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Norman Powell",
+    "status": "Available",
+    "injury": "Right Hamstring Strain",
+    "date": "2026-12-09",
+    "prevStatus": "Out"
   }
 ]
