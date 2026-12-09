@@ -55350,5 +55350,12 @@
     "injury": "Left Groin Tightness",
     "date": "2026-12-09",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Deandre Ayton",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-09",
+    "prevStatus": "Out"
   }
 ]
