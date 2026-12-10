@@ -55479,5 +55479,12 @@
     "injury": "Right Hamstring Tightness / Soreness",
     "date": "2026-12-10",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Dylan Harper",
+    "status": "Questionable",
+    "injury": "Right Ankle Injury",
+    "date": "2026-12-10",
+    "prevStatus": "Left Game"
   }
 ]
