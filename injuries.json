@@ -55486,5 +55486,19 @@
     "injury": "Right Ankle Injury",
     "date": "2026-12-10",
     "prevStatus": "Left Game"
+  },
+  {
+    "player": "Dylan Harper",
+    "status": "Questionable",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-10",
+    "prevStatus": "Left Game"
+  },
+  {
+    "player": "Victor Wembanyama",
+    "status": "Questionable",
+    "injury": "Left Knee Contusion",
+    "date": "2026-12-10",
+    "prevStatus": "Available"
   }
 ]
