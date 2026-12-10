@@ -55414,5 +55414,26 @@
     "injury": "Illness",
     "date": "2026-12-10",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Joan Beringer",
+    "status": "Questionable",
+    "injury": "Left Knee Soreness",
+    "date": "2026-12-10",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Jaden McDaniels",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-10",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Terrence Shannon",
+    "status": "Questionable",
+    "injury": "Left Knee Contusion / Bone Bruise",
+    "date": "2026-12-10",
+    "prevStatus": "Available"
   }
 ]
