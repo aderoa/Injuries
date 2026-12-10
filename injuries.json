@@ -55472,5 +55472,12 @@
     "date": "2026-12-10",
     "prevStatus": "Available",
     "eta": "2-3 weeks"
+  },
+  {
+    "player": "Josh Giddey",
+    "status": "Available",
+    "injury": "Right Hamstring Tightness / Soreness",
+    "date": "2026-12-10",
+    "prevStatus": "Probable"
   }
 ]
