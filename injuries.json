@@ -55563,5 +55563,12 @@
     "injury": "Cervical Thoracic Soreness",
     "date": "2026-12-10",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Adem Bona",
+    "status": "Available",
+    "injury": "Cervical Spine Soreness",
+    "date": "2026-12-10",
+    "prevStatus": "Probable"
   }
 ]
