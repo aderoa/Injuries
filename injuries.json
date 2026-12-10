@@ -55464,5 +55464,13 @@
     "injury": "Left Achilles Soreness",
     "date": "2026-12-10",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Keldon Johnson",
+    "status": "Out",
+    "injury": "Right Hamstring Strain",
+    "date": "2026-12-10",
+    "prevStatus": "Available",
+    "eta": "2-3 weeks"
   }
 ]
