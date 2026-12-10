@@ -55570,5 +55570,12 @@
     "injury": "Cervical Spine Soreness",
     "date": "2026-12-10",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "AJ Dybantsa",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-10",
+    "prevStatus": "Questionable"
   }
 ]
