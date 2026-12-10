@@ -55500,5 +55500,12 @@
     "injury": "Left Knee Contusion",
     "date": "2026-12-10",
     "prevStatus": "Available"
+  },
+  {
+    "player": "AJ Dybantsa",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-10",
+    "prevStatus": "Available"
   }
 ]
