@@ -55507,5 +55507,19 @@
     "injury": "Illness",
     "date": "2026-12-10",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Meleek Thomas",
+    "status": "Doubtful",
+    "injury": "Illness",
+    "date": "2026-12-10",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Klay Thompson",
+    "status": "Available",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-10",
+    "prevStatus": "Questionable"
   }
 ]
