@@ -55612,5 +55612,19 @@
     "injury": "Return to Competition Reconditioning",
     "date": "2026-12-10",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Evan Mobley",
+    "status": "Available",
+    "injury": "Left Great Toe Sprain",
+    "date": "2026-12-10",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Meleek Thomas",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-12-10",
+    "prevStatus": "Doubtful"
   }
 ]
