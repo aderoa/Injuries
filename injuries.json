@@ -55542,5 +55542,26 @@
     "injury": "Left Knee Contusion / Bone Bruise",
     "date": "2026-12-10",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Gary Trent Jr",
+    "status": "Out",
+    "injury": "Left Adductor Soreness",
+    "date": "2026-12-10",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "OG Anunoby",
+    "status": "Out",
+    "injury": "Right Hamstring Tightness",
+    "date": "2026-12-10",
+    "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Luke Kennard",
+    "status": "Questionable",
+    "injury": "Cervical Thoracic Soreness",
+    "date": "2026-12-10",
+    "prevStatus": "Available"
   }
 ]
