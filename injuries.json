@@ -55435,5 +55435,20 @@
     "injury": "Left Knee Contusion / Bone Bruise",
     "date": "2026-12-10",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Dejounte Murray",
+    "status": "Available",
+    "injury": "Return to Competition Reconditioning",
+    "date": "2026-12-10",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Lauri Markkanen",
+    "status": "Questionable",
+    "injury": "Right Hand Fracture",
+    "date": "2026-12-10",
+    "prevStatus": "Out",
+    "eta": "4-6 weeks"
   }
 ]
