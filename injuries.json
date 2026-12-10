@@ -55521,5 +55521,26 @@
     "injury": "Left Ankle Sprain",
     "date": "2026-12-10",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Adou Thiero",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-10",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Joan Beringer",
+    "status": "Out",
+    "injury": "Left Knee Soreness",
+    "date": "2026-12-10",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Terrence Shannon",
+    "status": "Available",
+    "injury": "Left Knee Contusion / Bone Bruise",
+    "date": "2026-12-10",
+    "prevStatus": "Questionable"
   }
 ]
