@@ -55450,5 +55450,19 @@
     "date": "2026-12-10",
     "prevStatus": "Out",
     "eta": "4-6 weeks"
+  },
+  {
+    "player": "DeAndre Jordan",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-10",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Karlo Matkovic",
+    "status": "Questionable",
+    "injury": "Left Achilles Soreness",
+    "date": "2026-12-10",
+    "prevStatus": "Probable"
   }
 ]
