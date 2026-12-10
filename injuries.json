@@ -55577,5 +55577,33 @@
     "injury": "Illness",
     "date": "2026-12-10",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Giannis Antetokounmpo",
+    "status": "Probable",
+    "injury": "Left Toe Soreness",
+    "date": "2026-12-10",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "DeAndre Jordan",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-10",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Bennedict Mathurin",
+    "status": "Out",
+    "injury": "Left Plantar Fasciitis",
+    "date": "2026-12-10",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Karlo Matkovic",
+    "status": "Out",
+    "injury": "Left Achilles Soreness",
+    "date": "2026-12-10",
+    "prevStatus": "Questionable"
   }
 ]
