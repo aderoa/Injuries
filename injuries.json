@@ -55752,5 +55752,12 @@
     "injury": "League Suspension",
     "date": "2026-12-11",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Pelle Larsson",
+    "status": "Doubtful",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-11",
+    "prevStatus": "Available"
   }
 ]
