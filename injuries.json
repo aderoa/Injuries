@@ -55731,5 +55731,19 @@
     "injury": "Right Low Back Tightness",
     "date": "2026-12-11",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Gary Trent Jr",
+    "status": "Questionable",
+    "injury": "Left Adductor Soreness",
+    "date": "2026-12-11",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Kyle Kuzma",
+    "status": "Out",
+    "injury": "Right Adductor Soreness",
+    "date": "2026-12-11",
+    "prevStatus": "Available"
   }
 ]
