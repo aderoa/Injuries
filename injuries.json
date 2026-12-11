@@ -55626,5 +55626,26 @@
     "injury": "Illness",
     "date": "2026-12-10",
     "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Walter Clayton",
+    "status": "Available",
+    "injury": "Left Knee Sprain",
+    "date": "2026-12-10",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "PJ Washington",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-10",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Giannis Antetokounmpo",
+    "status": "Available",
+    "injury": "Left Toe Soreness",
+    "date": "2026-12-10",
+    "prevStatus": "Probable"
   }
 ]
