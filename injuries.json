@@ -55661,5 +55661,12 @@
     "injury": "Left Knee Effusion / Swelling",
     "date": "2026-12-10",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Lauri Markkanen",
+    "status": "Available",
+    "injury": "Right Hand Fracture",
+    "date": "2026-12-10",
+    "prevStatus": "Questionable"
   }
 ]
