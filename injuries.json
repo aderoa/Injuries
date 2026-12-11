@@ -55689,5 +55689,12 @@
     "injury": "Right Ankle Sprain",
     "date": "2026-12-10",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Draymond Green",
+    "status": "Out",
+    "injury": "Right Neck Stiffness / Soreness",
+    "date": "2026-12-10",
+    "prevStatus": "Available"
   }
 ]
