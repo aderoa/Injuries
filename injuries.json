@@ -55745,5 +55745,12 @@
     "injury": "Right Adductor Soreness",
     "date": "2026-12-11",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Felix Okpara",
+    "status": "Available",
+    "injury": "League Suspension",
+    "date": "2026-12-11",
+    "prevStatus": "Out"
   }
 ]
