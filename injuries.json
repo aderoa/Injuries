@@ -55759,5 +55759,19 @@
     "injury": "Left Ankle Sprain",
     "date": "2026-12-11",
     "prevStatus": "Available"
+  },
+  {
+    "player": "OG Anunoby",
+    "status": "Questionable",
+    "injury": "Right Hamstring Strain",
+    "date": "2026-12-11",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Miles McBride",
+    "status": "Out",
+    "injury": "Left Athletic Pubalgia",
+    "date": "2026-12-11",
+    "prevStatus": "Available"
   }
 ]
