@@ -55682,5 +55682,12 @@
     "injury": "Right Toe Injury Management",
     "date": "2026-12-10",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Grant Nelson",
+    "status": "Left Game",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-10",
+    "prevStatus": "Available"
   }
 ]
