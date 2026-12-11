@@ -55647,5 +55647,12 @@
     "injury": "Left Toe Soreness",
     "date": "2026-12-10",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Luke Kennard",
+    "status": "Out",
+    "injury": "Cervical Thoracic Soreness",
+    "date": "2026-12-10",
+    "prevStatus": "Questionable"
   }
 ]
