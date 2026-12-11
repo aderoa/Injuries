@@ -55773,5 +55773,26 @@
     "injury": "Left Athletic Pubalgia",
     "date": "2026-12-11",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Jerami Grant",
+    "status": "Available",
+    "injury": "Left Calf Strain",
+    "date": "2026-12-11",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Karim Lopez",
+    "status": "Out",
+    "injury": "Right Hamstring Strain",
+    "date": "2026-12-11",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Alex Morales",
+    "status": "Questionable",
+    "injury": "Left Thumb Sprain",
+    "date": "2026-12-11",
+    "prevStatus": "Available"
   }
 ]
