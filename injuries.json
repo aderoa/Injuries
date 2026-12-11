@@ -55696,5 +55696,40 @@
     "injury": "Right Neck Stiffness / Soreness",
     "date": "2026-12-10",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Craig Porter",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-11",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Meleek Thomas",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-11",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Charles Bassey",
+    "status": "Questionable",
+    "injury": "Left Quadriceps Soreness",
+    "date": "2026-12-11",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Draymond Green",
+    "status": "Questionable",
+    "injury": "Right Neck Stiffness / Soreness",
+    "date": "2026-12-11",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "De'Anthony Melton",
+    "status": "Questionable",
+    "injury": "Right Low Back Tightness",
+    "date": "2026-12-11",
+    "prevStatus": "Out"
   }
 ]
