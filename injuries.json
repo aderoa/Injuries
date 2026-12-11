@@ -55668,5 +55668,19 @@
     "injury": "Right Hand Fracture",
     "date": "2026-12-10",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "De'Anthony Melton",
+    "status": "Out",
+    "injury": "Right Low Back Spasms",
+    "date": "2026-12-10",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Yanic Konan Niederhauser",
+    "status": "Out",
+    "injury": "Right Toe Injury Management",
+    "date": "2026-12-10",
+    "prevStatus": "Questionable"
   }
 ]
