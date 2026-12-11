@@ -55654,5 +55654,12 @@
     "injury": "Cervical Thoracic Soreness",
     "date": "2026-12-10",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Gary Payton II",
+    "status": "Available",
+    "injury": "Left Knee Effusion / Swelling",
+    "date": "2026-12-10",
+    "prevStatus": "Questionable"
   }
 ]
