@@ -55872,5 +55872,12 @@
     "injury": "Left Shoulder Inflammation / Soreness",
     "date": "2026-12-05",
     "prevStatus": "Out"
+  },
+  {
+    "player": "De'Aaron Fox",
+    "status": "Left Game",
+    "injury": "Right Shin Contusion",
+    "date": "2026-12-11",
+    "prevStatus": "Available"
   }
 ]
