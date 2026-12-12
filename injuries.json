@@ -55921,5 +55921,19 @@
     "injury": "Illness",
     "date": "2026-12-12",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Draymond Green",
+    "status": "Out",
+    "injury": "Right Shoulder Impingement",
+    "date": "2026-12-12",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "De'Anthony Melton",
+    "status": "Probable",
+    "injury": "Right Low Back Tightness",
+    "date": "2026-12-12",
+    "prevStatus": "Questionable"
   }
 ]
