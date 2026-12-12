@@ -55879,5 +55879,12 @@
     "injury": "Right Shin Contusion",
     "date": "2026-12-11",
     "prevStatus": "Available"
+  },
+  {
+    "player": "De'Aaron Fox",
+    "status": "Left Game",
+    "injury": "Right Hamstring Injury",
+    "date": "2026-12-11",
+    "prevStatus": "Available"
   }
 ]
