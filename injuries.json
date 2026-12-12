@@ -55914,5 +55914,12 @@
     "injury": "Left Shoulder Inflammation / Soreness",
     "date": "2026-12-05",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Deandre Ayton",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-12",
+    "prevStatus": "Available"
   }
 ]
