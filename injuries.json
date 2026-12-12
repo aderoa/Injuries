@@ -55949,5 +55949,19 @@
     "injury": "Left Wrist Contusion",
     "date": "2026-12-12",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Leonard Miller",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-12",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Norman Powell",
+    "status": "Out",
+    "injury": "Right Hamstring Injury Management",
+    "date": "2026-12-12",
+    "prevStatus": "Available"
   }
 ]
