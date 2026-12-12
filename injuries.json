@@ -55984,5 +55984,33 @@
     "injury": "Left Adductor Soreness",
     "date": "2026-12-12",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Trey Murphy",
+    "status": "Questionable",
+    "injury": "Trade Pending",
+    "date": "2026-12-12",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Grant Nelson",
+    "status": "Out",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-12",
+    "prevStatus": "Left Game"
+  },
+  {
+    "player": "Jordan Poole",
+    "status": "Questionable",
+    "injury": "Trade Pending",
+    "date": "2026-12-12",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Tyrese Haliburton",
+    "status": "Questionable",
+    "injury": "Right Calf Tightness / Soreness",
+    "date": "2026-12-12",
+    "prevStatus": "Available"
   }
 ]
