@@ -55830,5 +55830,19 @@
     "injury": "Cervical Thoracic Soreness",
     "date": "2026-12-11",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Dylan Harper",
+    "status": "Available",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-11",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Victor Wembanyama",
+    "status": "Available",
+    "injury": "Left Knee Contusion",
+    "date": "2026-12-11",
+    "prevStatus": "Questionable"
   }
 ]
