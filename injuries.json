@@ -55823,5 +55823,12 @@
     "injury": "Illness",
     "date": "2026-12-11",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Luke Kennard",
+    "status": "Doubtful",
+    "injury": "Cervical Thoracic Soreness",
+    "date": "2026-12-11",
+    "prevStatus": "Out"
   }
 ]
