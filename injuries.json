@@ -55963,5 +55963,26 @@
     "injury": "Right Hamstring Injury Management",
     "date": "2026-12-12",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Paul George",
+    "status": "Questionable",
+    "injury": "Rest",
+    "date": "2026-12-12",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Neemias Queta",
+    "status": "Questionable",
+    "injury": "Rest",
+    "date": "2026-12-12",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Gary Trent Jr",
+    "status": "Out",
+    "injury": "Left Adductor Soreness",
+    "date": "2026-12-12",
+    "prevStatus": "Questionable"
   }
 ]
