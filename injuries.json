@@ -56019,5 +56019,105 @@
     "injury": "Left Shin / Tibia Contusion",
     "date": "2026-12-12",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Deandre Ayton",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-12",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Victor Wembanyama",
+    "status": "Questionable",
+    "injury": "Left Hip Contusion",
+    "date": "2026-12-12",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Luke Kornet",
+    "status": "Available",
+    "injury": "Personal Reasons",
+    "date": "2026-12-12",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Tobias Harris",
+    "status": "Questionable",
+    "injury": "Left Calf Strain",
+    "date": "2026-12-12",
+    "prevStatus": "Out",
+    "eta": "Day-to-Day"
+  },
+  {
+    "player": "Dylan Harper",
+    "status": "Questionable",
+    "injury": "Right Ankle Soreness",
+    "date": "2026-12-12",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "De'Aaron Fox",
+    "status": "Out",
+    "injury": "Right Hamstring Soreness",
+    "date": "2026-12-12",
+    "prevStatus": "Left Game"
+  },
+  {
+    "player": "Craig Porter",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-12",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Meleek Thomas",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-12",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Terrence Shannon",
+    "status": "Out",
+    "injury": "Left Wrist Contusion",
+    "date": "2026-12-12",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jaylin Williams",
+    "status": "Available",
+    "injury": "Low Back Spasms",
+    "date": "2026-12-12",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Alex Morales",
+    "status": "Out",
+    "injury": "Left Thumb Sprain",
+    "date": "2026-12-12",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "De'Anthony Melton",
+    "status": "Available",
+    "injury": "Right Low Back Tightness",
+    "date": "2026-12-12",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Jaylen Clark",
+    "status": "Out",
+    "injury": "Right Hamstring Strain",
+    "date": "2026-12-12",
+    "prevStatus": "Questionable",
+    "eta": "2-3 weeks"
+  },
+  {
+    "player": "OG Anunoby",
+    "status": "Available",
+    "injury": "Right Hamstring Strain",
+    "date": "2026-12-12",
+    "prevStatus": "Questionable"
   }
 ]
