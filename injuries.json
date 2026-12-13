@@ -56196,5 +56196,19 @@
     "injury": "Left Ankle Sprain",
     "date": "2026-12-12",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Yang Hansen",
+    "status": "Available",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-12",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Damian Lillard",
+    "status": "Out",
+    "injury": "Right Calf Injury Management",
+    "date": "2026-12-12",
+    "prevStatus": "Doubtful"
   }
 ]
