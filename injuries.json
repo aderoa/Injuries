@@ -56189,5 +56189,12 @@
     "injury": "Right Patellofemoral Pain Syndrome",
     "date": "2026-12-12",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Yang Hansen",
+    "status": "Left Game",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-12",
+    "prevStatus": "Questionable"
   }
 ]
