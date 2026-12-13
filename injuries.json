@@ -56238,5 +56238,12 @@
     "injury": "Left Ankle Sprain",
     "date": "2026-12-12",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Jalen Johnson",
+    "status": "Left Game",
+    "injury": "Left Ankle Injury",
+    "date": "2026-12-12",
+    "prevStatus": "Left Game"
   }
 ]
