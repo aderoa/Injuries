@@ -56210,5 +56210,19 @@
     "injury": "Right Calf Injury Management",
     "date": "2026-12-12",
     "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Sviatoslav Mykhailiuk",
+    "status": "Available",
+    "injury": "Left Calf Strain",
+    "date": "2026-12-12",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jusuf Nurkic",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-12",
+    "prevStatus": "Questionable"
   }
 ]
