@@ -56287,5 +56287,19 @@
     "injury": "Rest",
     "date": "2026-12-13",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Isaiah Hartenstein",
+    "status": "Out",
+    "injury": "Low Back Spasms",
+    "date": "2026-12-13",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Collin Murray-Boyles",
+    "status": "Doubtful",
+    "injury": "Left Shin / Tibia Contusion",
+    "date": "2026-12-13",
+    "prevStatus": "Questionable"
   }
 ]
