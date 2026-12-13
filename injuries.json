@@ -56329,5 +56329,12 @@
     "injury": "Left Ankle Injury Management",
     "date": "2026-12-13",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Franz Wagner",
+    "status": "Out",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-13",
+    "prevStatus": "Left Game"
   }
 ]
