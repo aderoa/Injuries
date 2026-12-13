@@ -56358,5 +56358,19 @@
     "injury": "Left Wrist Contusion",
     "date": "2026-12-13",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Pelle Larsson",
+    "status": "Questionable",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-13",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Dominick Barlow",
+    "status": "Probable",
+    "injury": "Right Knee Sprain",
+    "date": "2026-12-13",
+    "prevStatus": "Available"
   }
 ]
