@@ -56315,5 +56315,12 @@
     "injury": "Left Achilles Tendinitis",
     "date": "2026-12-13",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Tyrese Haliburton",
+    "status": "Out",
+    "injury": "Right Calf Tightness / Soreness",
+    "date": "2026-12-13",
+    "prevStatus": "Questionable"
   }
 ]
