@@ -56273,5 +56273,12 @@
     "injury": "Illness",
     "date": "2026-12-13",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Paul George",
+    "status": "Out",
+    "injury": "Rest",
+    "date": "2026-12-13",
+    "prevStatus": "Questionable"
   }
 ]
