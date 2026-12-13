@@ -56386,5 +56386,13 @@
     "injury": "Left Knee Effusion / Swelling",
     "date": "2026-12-13",
     "prevStatus": "Available"
+  },
+  {
+    "player": "De'Aaron Fox",
+    "status": "Out",
+    "injury": "Right Hamstring Strain",
+    "date": "2026-12-12",
+    "prevStatus": "Out",
+    "eta": "2-4 weeks"
   }
 ]
