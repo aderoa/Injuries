@@ -56372,5 +56372,19 @@
     "injury": "Right Knee Sprain",
     "date": "2026-12-13",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Draymond Green",
+    "status": "Questionable",
+    "injury": "Right Shoulder Impingement",
+    "date": "2026-12-13",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Gary Payton II",
+    "status": "Questionable",
+    "injury": "Left Knee Effusion / Swelling",
+    "date": "2026-12-13",
+    "prevStatus": "Available"
   }
 ]
