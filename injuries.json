@@ -56394,5 +56394,33 @@
     "date": "2026-12-12",
     "prevStatus": "Out",
     "eta": "2-4 weeks"
+  },
+  {
+    "player": "Moussa Cisse",
+    "status": "Questionable",
+    "injury": "Right Shoulder Sprain",
+    "date": "2026-12-13",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Kyrie Irving",
+    "status": "Doubtful",
+    "injury": "Left Thumb Splint",
+    "date": "2026-12-13",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Gary Trent Jr",
+    "status": "Probable",
+    "injury": "Left Adductor Injury Management",
+    "date": "2026-12-13",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Kyle Kuzma",
+    "status": "Questionable",
+    "injury": "Right Adductor Soreness",
+    "date": "2026-12-13",
+    "prevStatus": "Out"
   }
 ]
