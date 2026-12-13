@@ -56168,5 +56168,12 @@
     "injury": "Left Ankle Injury Management",
     "date": "2026-12-12",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Zach LaVine",
+    "status": "Out",
+    "injury": "Right Patellofemoral Pain Syndrome",
+    "date": "2026-12-12",
+    "prevStatus": "Available"
   }
 ]
