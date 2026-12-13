@@ -56259,5 +56259,12 @@
     "injury": "Trade Pending",
     "date": "2026-12-12",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Payton Pritchard",
+    "status": "Out",
+    "injury": "Personal Reasons",
+    "date": "2026-12-13",
+    "prevStatus": "Available"
   }
 ]
