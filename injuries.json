@@ -56308,5 +56308,12 @@
     "injury": "Left Shin / Tibia Contusion",
     "date": "2026-12-13",
     "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Karlo Matkovic",
+    "status": "Probable",
+    "injury": "Left Achilles Tendinitis",
+    "date": "2026-12-13",
+    "prevStatus": "Questionable"
   }
 ]
