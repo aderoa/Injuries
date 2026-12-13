@@ -56140,5 +56140,33 @@
     "injury": "Left Achilles Tendinitis",
     "date": "2026-12-12",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Joan Beringer",
+    "status": "Out",
+    "injury": "Left Knee Soreness",
+    "date": "2026-12-12",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Luke Kennard",
+    "status": "Out",
+    "injury": "Cervical Thoracic Soreness",
+    "date": "2026-12-12",
+    "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Zach LaVine",
+    "status": "Available",
+    "injury": "Right Patellofemoral Pain Syndrome",
+    "date": "2026-12-12",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Keegan Murray",
+    "status": "Questionable",
+    "injury": "Left Ankle Injury Management",
+    "date": "2026-12-12",
+    "prevStatus": "Available"
   }
 ]
