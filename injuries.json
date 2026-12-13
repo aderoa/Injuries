@@ -56422,5 +56422,26 @@
     "injury": "Right Adductor Soreness",
     "date": "2026-12-13",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Dylan Harper",
+    "status": "Out",
+    "injury": "Right Ankle Soreness",
+    "date": "2026-12-13",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Tobias Harris",
+    "status": "Available",
+    "injury": "Left Calf Strain",
+    "date": "2026-12-13",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Victor Wembanyama",
+    "status": "Available",
+    "injury": "Left Hip Contusion",
+    "date": "2026-12-13",
+    "prevStatus": "Questionable"
   }
 ]
