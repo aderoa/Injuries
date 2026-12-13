@@ -56119,5 +56119,26 @@
     "injury": "Right Hamstring Strain",
     "date": "2026-12-12",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Charles Bassey",
+    "status": "Available",
+    "injury": "Left Quadriceps Soreness",
+    "date": "2026-12-12",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Bennedict Mathurin",
+    "status": "Questionable",
+    "injury": "Left Plantar Fasciitis",
+    "date": "2026-12-12",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Karlo Matkovic",
+    "status": "Questionable",
+    "injury": "Left Achilles Tendinitis",
+    "date": "2026-12-12",
+    "prevStatus": "Out"
   }
 ]
