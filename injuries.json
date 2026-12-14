@@ -56443,5 +56443,64 @@
     "injury": "Left Hip Contusion",
     "date": "2026-12-13",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Luguentz Dort",
+    "status": "Questionable",
+    "injury": "Left Shoulder AC Joint Sprain",
+    "date": "2026-12-13",
+    "prevStatus": "Out",
+    "eta": "7-10 days"
+  },
+  {
+    "player": "Jalen Johnson",
+    "status": "Out",
+    "injury": "Left Ankle Injury",
+    "date": "2026-12-13",
+    "prevStatus": "Left Game"
+  },
+  {
+    "player": "LaMelo Ball",
+    "status": "Questionable",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-13",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Joan Beringer",
+    "status": "Questionable",
+    "injury": "Left Knee Soreness",
+    "date": "2026-12-13",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Jaylen Clark",
+    "status": "Questionable",
+    "injury": "Right Hamstring Strain",
+    "date": "2026-12-13",
+    "prevStatus": "Out",
+    "eta": "2-3 weeks"
+  },
+  {
+    "player": "Terrence Shannon",
+    "status": "Questionable",
+    "injury": "Left Wrist Contusion",
+    "date": "2026-12-13",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Khaman Maluach",
+    "status": "Questionable",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-13",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Jaren Jackson Jr",
+    "status": "Questionable",
+    "injury": "Right MCL Tear",
+    "date": "2026-12-13",
+    "prevStatus": "Out",
+    "eta": "6-8 weeks"
   }
 ]
