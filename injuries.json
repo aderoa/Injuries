@@ -56751,5 +56751,19 @@
     "injury": "Left Hip Soreness / Tightness",
     "date": "2026-12-14",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Gary Payton II",
+    "status": "Available",
+    "injury": "Left Knee Effusion / Swelling",
+    "date": "2026-12-14",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jalen Brunson",
+    "status": "Available",
+    "injury": "Left Wrist Soreness",
+    "date": "2026-12-14",
+    "prevStatus": "Questionable"
   }
 ]
