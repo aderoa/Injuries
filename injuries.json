@@ -56679,5 +56679,27 @@
     "injury": "Right Adductor Soreness",
     "date": "2026-12-14",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Leonard Miller",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-12-14",
+    "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Jalen Duren",
+    "status": "Out",
+    "injury": "Right Hamstring Strain / Left Ankle Sprain",
+    "date": "2026-12-14",
+    "prevStatus": "Doubtful",
+    "eta": "7-8 weeks"
+  },
+  {
+    "player": "Bronny James",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-12-14",
+    "prevStatus": "Available"
   }
 ]
