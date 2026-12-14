@@ -56614,5 +56614,28 @@
     "injury": "Right Hamstring Injury Management",
     "date": "2026-12-14",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Jalen Duren",
+    "status": "Doubtful",
+    "injury": "Right Hamstring Strain / Left Ankle Sprain",
+    "date": "2026-12-14",
+    "prevStatus": "Out",
+    "eta": "7-8 weeks"
+  },
+  {
+    "player": "Jaylen Clark",
+    "status": "Out",
+    "injury": "Right Hamstring Strain",
+    "date": "2026-12-14",
+    "prevStatus": "Questionable",
+    "eta": "2-3 weeks"
+  },
+  {
+    "player": "Terrence Shannon",
+    "status": "Out",
+    "injury": "Left Wrist Contusion",
+    "date": "2026-12-14",
+    "prevStatus": "Questionable"
   }
 ]
