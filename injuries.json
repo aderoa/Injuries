@@ -56644,5 +56644,19 @@
     "injury": "Right Shoulder Sprain",
     "date": "2026-12-14",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Alperen Sengun",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-14",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Fred VanVleet",
+    "status": "Out",
+    "injury": "Right Knee Injury Management",
+    "date": "2026-12-14",
+    "prevStatus": "Available"
   }
 ]
