@@ -56701,5 +56701,19 @@
     "injury": "Illness",
     "date": "2026-12-14",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Dylan Harper",
+    "status": "Questionable",
+    "injury": "Right Ankle Soreness",
+    "date": "2026-12-14",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Luke Kornet",
+    "status": "Out",
+    "injury": "Personal Reasons",
+    "date": "2026-12-14",
+    "prevStatus": "Available"
   }
 ]
