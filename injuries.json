@@ -56579,5 +56579,12 @@
     "injury": "Left Shin / Tibia Contusion",
     "date": "2026-12-14",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Neemias Queta",
+    "status": "Available",
+    "injury": "Rest",
+    "date": "2026-12-14",
+    "prevStatus": "Out"
   }
 ]
