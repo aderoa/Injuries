@@ -56551,5 +56551,33 @@
     "injury": "Left Hip Soreness / Tightness",
     "date": "2026-12-14",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Mitchell Robinson",
+    "status": "Out",
+    "injury": "Rest",
+    "date": "2026-12-14",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Jayson Tatum",
+    "status": "Out",
+    "injury": "Rest",
+    "date": "2026-12-14",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "RJ Barrett",
+    "status": "Out",
+    "injury": "Right Hamstring Injury Management",
+    "date": "2026-12-14",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Collin Murray-Boyles",
+    "status": "Questionable",
+    "injury": "Left Shin / Tibia Contusion",
+    "date": "2026-12-14",
+    "prevStatus": "Out"
   }
 ]
