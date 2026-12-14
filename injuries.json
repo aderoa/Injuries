@@ -56523,5 +56523,12 @@
     "injury": "Left Wrist Soreness",
     "date": "2026-12-13",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Andre Drummond",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-14",
+    "prevStatus": "Available"
   }
 ]
