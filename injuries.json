@@ -56637,5 +56637,12 @@
     "injury": "Left Wrist Contusion",
     "date": "2026-12-14",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Moussa Cisse",
+    "status": "Probable",
+    "injury": "Right Shoulder Sprain",
+    "date": "2026-12-14",
+    "prevStatus": "Questionable"
   }
 ]
