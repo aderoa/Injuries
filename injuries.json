@@ -56502,5 +56502,19 @@
     "date": "2026-12-13",
     "prevStatus": "Out",
     "eta": "6-8 weeks"
+  },
+  {
+    "player": "Bennedict Mathurin",
+    "status": "Out",
+    "injury": "Left Plantar Fasciitis",
+    "date": "2026-12-13",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Karlo Matkovic",
+    "status": "Out",
+    "injury": "Left Achilles Tendinitis",
+    "date": "2026-12-13",
+    "prevStatus": "Probable"
   }
 ]
