@@ -56516,5 +56516,12 @@
     "injury": "Left Achilles Tendinitis",
     "date": "2026-12-13",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Jalen Brunson",
+    "status": "Questionable",
+    "injury": "Left Wrist Soreness",
+    "date": "2026-12-13",
+    "prevStatus": "Available"
   }
 ]
