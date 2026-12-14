@@ -56722,5 +56722,19 @@
     "injury": "Left Shin / Tibia Contusion",
     "date": "2026-12-14",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Dominick Barlow",
+    "status": "Available",
+    "injury": "Right Knee Sprain",
+    "date": "2026-12-14",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Kyshawn George",
+    "status": "Available",
+    "injury": "Left Wrist Contusion",
+    "date": "2026-12-14",
+    "prevStatus": "Questionable"
   }
 ]
