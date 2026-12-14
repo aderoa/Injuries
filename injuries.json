@@ -56715,5 +56715,12 @@
     "injury": "Personal Reasons",
     "date": "2026-12-14",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Collin Murray-Boyles",
+    "status": "Out",
+    "injury": "Left Shin / Tibia Contusion",
+    "date": "2026-12-14",
+    "prevStatus": "Questionable"
   }
 ]
