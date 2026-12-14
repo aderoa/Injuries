@@ -56736,5 +56736,13 @@
     "injury": "Left Wrist Contusion",
     "date": "2026-12-14",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jalen Johnson",
+    "status": "Out",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-13",
+    "prevStatus": "Out",
+    "eta": "10-14 days"
   }
 ]
