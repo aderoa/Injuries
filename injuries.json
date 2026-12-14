@@ -56593,5 +56593,26 @@
     "injury": "Rest",
     "date": "2026-12-14",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Trey Murphy",
+    "status": "Out",
+    "injury": "Bilateral Patellar Tendinopathy Injury Management",
+    "date": "2026-12-14",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Grant Nelson",
+    "status": "Available",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-14",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Norman Powell",
+    "status": "Available",
+    "injury": "Right Hamstring Injury Management",
+    "date": "2026-12-14",
+    "prevStatus": "Out"
   }
 ]
