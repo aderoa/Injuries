@@ -56793,5 +56793,26 @@
     "injury": "Left Ankle Soreness",
     "date": "2026-12-14",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Luguentz Dort",
+    "status": "Available",
+    "injury": "Left Shoulder AC Joint Sprain",
+    "date": "2026-12-14",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Draymond Green",
+    "status": "Available",
+    "injury": "Right Shoulder Impingement",
+    "date": "2026-12-14",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Alperen Sengun",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-12-14",
+    "prevStatus": "Questionable"
   }
 ]
