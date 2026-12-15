@@ -57069,5 +57069,12 @@
     "injury": "Left Foot Inflammation / Soreness",
     "date": "2026-12-15",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Javonte Green",
+    "status": "Out",
+    "injury": "Left Groin Tightness",
+    "date": "2026-12-09",
+    "prevStatus": "Out"
   }
 ]
