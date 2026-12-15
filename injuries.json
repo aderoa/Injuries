@@ -57104,5 +57104,12 @@
     "injury": "Left Knee Sprain",
     "date": "2026-12-15",
     "prevStatus": "Left Game"
+  },
+  {
+    "player": "Jaylen Clark",
+    "status": "Questionable",
+    "injury": "Right Hamstring Strain",
+    "date": "2026-12-15",
+    "prevStatus": "Out"
   }
 ]
