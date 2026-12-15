@@ -56921,5 +56921,40 @@
     "injury": "Illness",
     "date": "2026-12-15",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Payton Pritchard",
+    "status": "Probable",
+    "injury": "Personal Reasons",
+    "date": "2026-12-15",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Mitchell Robinson",
+    "status": "Available",
+    "injury": "Rest",
+    "date": "2026-12-15",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Jayson Tatum",
+    "status": "Available",
+    "injury": "Rest",
+    "date": "2026-12-15",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Derrick White",
+    "status": "Doubtful",
+    "injury": "Rest",
+    "date": "2026-12-15",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Leonard Miller",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-15",
+    "prevStatus": "Out"
   }
 ]
