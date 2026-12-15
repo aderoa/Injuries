@@ -57041,5 +57041,12 @@
     "injury": "Right Adductor Injury Management",
     "date": "2026-12-15",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Collin Gillespie",
+    "status": "Out",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-15",
+    "prevStatus": "Available"
   }
 ]
