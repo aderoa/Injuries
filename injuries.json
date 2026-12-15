@@ -56856,5 +56856,12 @@
     "injury": "Left Ankle Sprain",
     "date": "2026-12-14",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Damian Lillard",
+    "status": "Doubtful",
+    "injury": "Right Calf Injury Management",
+    "date": "2026-12-14",
+    "prevStatus": "Out"
   }
 ]
