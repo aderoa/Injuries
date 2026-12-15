@@ -57132,5 +57132,26 @@
     "injury": "Right Knee Injury Management",
     "date": "2026-12-15",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Luka Doncic",
+    "status": "Questionable",
+    "injury": "Right Calf Contusion",
+    "date": "2026-12-15",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Nikola Jovic",
+    "status": "Questionable",
+    "injury": "Left Elbow Inflammation / Soreness",
+    "date": "2026-12-15",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Isaiah Hartenstein",
+    "status": "Questionable",
+    "injury": "Low Back Spasms",
+    "date": "2026-12-15",
+    "prevStatus": "Out"
   }
 ]
