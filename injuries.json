@@ -57048,5 +57048,19 @@
     "injury": "Right Ankle Sprain",
     "date": "2026-12-15",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Luke Kennard",
+    "status": "Doubtful",
+    "injury": "Cervical Thoracic Sprain",
+    "date": "2026-12-15",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Keegan Murray",
+    "status": "Questionable",
+    "injury": "Left Ankle Injury Management",
+    "date": "2026-12-15",
+    "prevStatus": "Out"
   }
 ]
