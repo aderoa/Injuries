@@ -57118,5 +57118,19 @@
     "injury": "Left Wrist Contusion",
     "date": "2026-12-15",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Alperen Sengun",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-15",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Fred VanVleet",
+    "status": "Available",
+    "injury": "Right Knee Injury Management",
+    "date": "2026-12-15",
+    "prevStatus": "Out"
   }
 ]
