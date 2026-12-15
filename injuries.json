@@ -56814,5 +56814,33 @@
     "injury": "Illness",
     "date": "2026-12-14",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "LaMelo Ball",
+    "status": "Available",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-14",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Joan Beringer",
+    "status": "Available",
+    "injury": "Left Knee Sprain",
+    "date": "2026-12-14",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Khaman Maluach",
+    "status": "Available",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-14",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Koa Peat",
+    "status": "Out",
+    "injury": "Left Ankle Soreness",
+    "date": "2026-12-14",
+    "prevStatus": "Questionable"
   }
 ]
