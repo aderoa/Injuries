@@ -56870,5 +56870,12 @@
     "injury": "",
     "date": "2026-12-14",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Darryn Peterson",
+    "status": "Left Game",
+    "injury": "Right Adductor Injury",
+    "date": "2026-12-14",
+    "prevStatus": "Available"
   }
 ]
