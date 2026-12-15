@@ -56956,5 +56956,19 @@
     "injury": "Illness",
     "date": "2026-12-15",
     "prevStatus": "Out"
+  },
+  {
+    "player": "RJ Barrett",
+    "status": "Available",
+    "injury": "Right Hamstring Injury Management",
+    "date": "2026-12-15",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Collin Murray-Boyles",
+    "status": "Questionable",
+    "injury": "Left Shin / Tibia Contusion",
+    "date": "2026-12-15",
+    "prevStatus": "Out"
   }
 ]
