@@ -56765,5 +56765,33 @@
     "injury": "Left Wrist Soreness",
     "date": "2026-12-14",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Moussa Cisse",
+    "status": "Available",
+    "injury": "Right Shoulder Sprain",
+    "date": "2026-12-14",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Kyrie Irving",
+    "status": "Out",
+    "injury": "Left Thumb Splint",
+    "date": "2026-12-14",
+    "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Andre Drummond",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-14",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Koa Peat",
+    "status": "Questionable",
+    "injury": "Left Ankle Soreness",
+    "date": "2026-12-14",
+    "prevStatus": "Available"
   }
 ]
