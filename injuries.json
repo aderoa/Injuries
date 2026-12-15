@@ -57020,5 +57020,26 @@
     "injury": "Right Shoulder Impingement",
     "date": "2026-12-15",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Tyrese Haliburton",
+    "status": "Questionable",
+    "injury": "Right Calf Tightness / Soreness",
+    "date": "2026-12-15",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Nate Ament",
+    "status": "Questionable",
+    "injury": "Lumbar Spine Spasm",
+    "date": "2026-12-15",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Kyle Kuzma",
+    "status": "Probable",
+    "injury": "Right Adductor Injury Management",
+    "date": "2026-12-15",
+    "prevStatus": "Out"
   }
 ]
