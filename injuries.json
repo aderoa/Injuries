@@ -56970,5 +56970,33 @@
     "injury": "Left Shin / Tibia Contusion",
     "date": "2026-12-15",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Jett Howard",
+    "status": "Questionable",
+    "injury": "Right Knee Sprain",
+    "date": "2026-12-15",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Kyrie Irving",
+    "status": "Questionable",
+    "injury": "Left Thumb Splint",
+    "date": "2026-12-15",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Sergio De Larrea",
+    "status": "Doubtful",
+    "injury": "Right Knee Sprain",
+    "date": "2026-12-15",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "PJ Washington",
+    "status": "Doubtful",
+    "injury": "Left Fourth Finger Sprain",
+    "date": "2026-12-15",
+    "prevStatus": "Available"
   }
 ]
