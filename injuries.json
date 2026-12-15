@@ -57083,5 +57083,12 @@
     "injury": "Left Knee Sprain",
     "date": "2026-12-15",
     "prevStatus": "Left Game"
+  },
+  {
+    "player": "Mohamed Diawara",
+    "status": "Out",
+    "injury": "Left Calf Injury",
+    "date": "2026-12-15",
+    "prevStatus": "Left Game"
   }
 ]
