@@ -57076,5 +57076,12 @@
     "injury": "Left Groin Tightness",
     "date": "2026-12-09",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Joan Beringer",
+    "status": "Available",
+    "injury": "Left Knee Sprain",
+    "date": "2026-12-15",
+    "prevStatus": "Left Game"
   }
 ]
