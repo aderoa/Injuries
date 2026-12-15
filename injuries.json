@@ -56877,5 +56877,12 @@
     "injury": "Right Adductor Injury",
     "date": "2026-12-14",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Jaren Jackson Jr",
+    "status": "Available",
+    "injury": "Right MCL Tear",
+    "date": "2026-12-14",
+    "prevStatus": "Questionable"
   }
 ]
