@@ -56884,5 +56884,12 @@
     "injury": "Right MCL Tear",
     "date": "2026-12-14",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Mohamed Diawara",
+    "status": "Left Game",
+    "injury": "Left Calf Injury",
+    "date": "2026-12-14",
+    "prevStatus": "Available"
   }
 ]
