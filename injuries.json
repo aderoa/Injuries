@@ -57005,5 +57005,13 @@
     "injury": "Bilateral Patellar Tendinopathy Injury Management",
     "date": "2026-12-15",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Jalen Duren",
+    "status": "Questionable",
+    "injury": "Right Hamstring Strain / Left Ankle Sprain",
+    "date": "2026-12-15",
+    "prevStatus": "Out",
+    "eta": "7-8 weeks"
   }
 ]
