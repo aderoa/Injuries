@@ -56863,5 +56863,12 @@
     "injury": "Right Calf Injury Management",
     "date": "2026-12-14",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Darryn Peterson",
+    "status": "Left Game",
+    "injury": "",
+    "date": "2026-12-14",
+    "prevStatus": "Available"
   }
 ]
