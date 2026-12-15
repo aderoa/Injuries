@@ -56998,5 +56998,12 @@
     "injury": "Left Fourth Finger Sprain",
     "date": "2026-12-15",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Trey Murphy",
+    "status": "Available",
+    "injury": "Bilateral Patellar Tendinopathy Injury Management",
+    "date": "2026-12-15",
+    "prevStatus": "Out"
   }
 ]
