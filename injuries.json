@@ -57090,5 +57090,12 @@
     "injury": "Left Calf Injury",
     "date": "2026-12-15",
     "prevStatus": "Left Game"
+  },
+  {
+    "player": "Joan Beringer",
+    "status": "Questionable",
+    "injury": "Left Knee Sprain",
+    "date": "2026-12-15",
+    "prevStatus": "Available"
   }
 ]
