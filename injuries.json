@@ -57153,5 +57153,19 @@
     "injury": "Low Back Spasms",
     "date": "2026-12-15",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Day'Ron Sharpe",
+    "status": "Probable",
+    "injury": "Left Knee Soreness",
+    "date": "2026-12-15",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Dylan Harper",
+    "status": "Out",
+    "injury": "Right Ankle Soreness",
+    "date": "2026-12-15",
+    "prevStatus": "Questionable"
   }
 ]
