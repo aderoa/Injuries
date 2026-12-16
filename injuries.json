@@ -57358,5 +57358,19 @@
     "injury": "Left Foot Inflammation / Soreness",
     "date": "2026-12-16",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Isaiah Joe",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-16",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Stephen Curry",
+    "status": "Out",
+    "injury": "Right Elbow Inflammation / Soreness",
+    "date": "2026-12-16",
+    "prevStatus": "Questionable"
   }
 ]
