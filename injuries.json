@@ -57281,5 +57281,19 @@
     "injury": "Left Elbow Inflammation / Soreness",
     "date": "2026-12-16",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Nate Ament",
+    "status": "Out",
+    "injury": "Lumbar Spine Spasm",
+    "date": "2026-12-16",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Kyle Kuzma",
+    "status": "Questionable",
+    "injury": "Right Adductor Injury Management",
+    "date": "2026-12-16",
+    "prevStatus": "Probable"
   }
 ]
