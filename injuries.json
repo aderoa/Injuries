@@ -57218,5 +57218,12 @@
     "injury": "Illness",
     "date": "2026-12-16",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Evan Mobley",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-16",
+    "prevStatus": "Questionable"
   }
 ]
