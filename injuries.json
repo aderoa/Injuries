@@ -57344,5 +57344,19 @@
     "injury": "Right Glute Contusion",
     "date": "2026-12-16",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Jamison Battle",
+    "status": "Questionable",
+    "injury": "Low Back Tightness",
+    "date": "2026-12-16",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Alex Sarr",
+    "status": "Available",
+    "injury": "Left Foot Inflammation / Soreness",
+    "date": "2026-12-16",
+    "prevStatus": "Questionable"
   }
 ]
