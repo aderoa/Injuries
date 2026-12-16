@@ -57372,5 +57372,40 @@
     "injury": "Right Elbow Inflammation / Soreness",
     "date": "2026-12-16",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Quinten Post",
+    "status": "Questionable",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-16",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Jaylen Brown",
+    "status": "Questionable",
+    "injury": "Left Hamstring Injury Management",
+    "date": "2026-12-16",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Labaron Philon",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-16",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Dean Wade",
+    "status": "Questionable",
+    "injury": "Left Hamstring Injury Management",
+    "date": "2026-12-16",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Jrue Holiday",
+    "status": "Doubtful",
+    "injury": "Left Shoulder Strain",
+    "date": "2026-12-16",
+    "prevStatus": "Out"
   }
 ]
