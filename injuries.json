@@ -57190,5 +57190,26 @@
     "injury": "Left Knee Sprain",
     "date": "2026-12-16",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Day'Ron Sharpe",
+    "status": "Available",
+    "injury": "Left Knee Soreness",
+    "date": "2026-12-16",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Payton Pritchard",
+    "status": "Available",
+    "injury": "Personal Reasons",
+    "date": "2026-12-16",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Derrick White",
+    "status": "Out",
+    "injury": "Rest",
+    "date": "2026-12-16",
+    "prevStatus": "Doubtful"
   }
 ]
