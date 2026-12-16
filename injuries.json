@@ -57167,5 +57167,13 @@
     "injury": "Right Ankle Soreness",
     "date": "2026-12-15",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Joan Beringer",
+    "status": "Questionable",
+    "injury": "Left Knee Sprain",
+    "date": "2026-12-15",
+    "prevStatus": "Questionable",
+    "eta": "7-10 days"
   }
 ]
