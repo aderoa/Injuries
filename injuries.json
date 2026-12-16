@@ -57323,5 +57323,26 @@
     "injury": "Left Ankle Injury Management",
     "date": "2026-12-16",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Dylan Harper",
+    "status": "Questionable",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-16",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Tobias Harris",
+    "status": "Out",
+    "injury": "Left Calf Injury Management",
+    "date": "2026-12-16",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Victor Wembanyama",
+    "status": "Questionable",
+    "injury": "Right Glute Contusion",
+    "date": "2026-12-16",
+    "prevStatus": "Available"
   }
 ]
