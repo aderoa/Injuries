@@ -57464,5 +57464,26 @@
     "injury": "Cervical Thoracic Sprain",
     "date": "2026-12-16",
     "prevStatus": "Doubtful"
+  },
+  {
+    "player": "De'Anthony Melton",
+    "status": "Questionable",
+    "injury": "Left Knee Soreness",
+    "date": "2026-12-16",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Jamison Battle",
+    "status": "Out",
+    "injury": "Low Back Tightness",
+    "date": "2026-12-16",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Collin Murray-Boyles",
+    "status": "Out",
+    "injury": "Left Shin / Tibia Contusion",
+    "date": "2026-12-16",
+    "prevStatus": "Questionable"
   }
 ]
