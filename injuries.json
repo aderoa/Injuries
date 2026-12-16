@@ -57274,5 +57274,12 @@
     "injury": "Right Elbow Inflammation / Soreness",
     "date": "2026-12-16",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Nikola Jovic",
+    "status": "Available",
+    "injury": "Left Elbow Inflammation / Soreness",
+    "date": "2026-12-16",
+    "prevStatus": "Questionable"
   }
 ]
