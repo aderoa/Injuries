@@ -57316,5 +57316,12 @@
     "injury": "Right Calf Injury Management",
     "date": "2026-12-16",
     "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Keegan Murray",
+    "status": "Available",
+    "injury": "Left Ankle Injury Management",
+    "date": "2026-12-16",
+    "prevStatus": "Questionable"
   }
 ]
