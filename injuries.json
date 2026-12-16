@@ -57443,5 +57443,26 @@
     "injury": "Left Wrist Contusion",
     "date": "2026-12-16",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jalen Duren",
+    "status": "Available",
+    "injury": "Right Hamstring Strain / Left Ankle Sprain",
+    "date": "2026-12-16",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Isaiah Joe",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-12-16",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Luke Kennard",
+    "status": "Out",
+    "injury": "Cervical Thoracic Sprain",
+    "date": "2026-12-16",
+    "prevStatus": "Doubtful"
   }
 ]
