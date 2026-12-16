@@ -57407,5 +57407,34 @@
     "injury": "Left Shoulder Strain",
     "date": "2026-12-16",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Javonte Green",
+    "status": "Out",
+    "injury": "Left Groin Tightness",
+    "date": "2026-12-09",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Mohamed Diawara",
+    "status": "Out",
+    "injury": "Left Calf Injury",
+    "date": "2026-12-15",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Koa Peat",
+    "status": "Out",
+    "injury": "Left Ankle Soreness",
+    "date": "2026-12-14",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Darryn Peterson",
+    "status": "Out",
+    "injury": "Right Groin Strain",
+    "date": "2026-12-15",
+    "prevStatus": "Out",
+    "eta": "1-2 weeks"
   }
 ]
