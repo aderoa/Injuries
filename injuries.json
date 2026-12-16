@@ -57506,5 +57506,12 @@
     "injury": "Right Calf Tightness / Soreness",
     "date": "2026-12-16",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Paul George",
+    "status": "Out",
+    "injury": "Left Knee Stiffness",
+    "date": "2026-12-16",
+    "prevStatus": "Available"
   }
 ]
