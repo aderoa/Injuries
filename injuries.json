@@ -57499,5 +57499,12 @@
     "injury": "Left Knee Soreness",
     "date": "2026-12-16",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Tyrese Haliburton",
+    "status": "Available",
+    "injury": "Right Calf Tightness / Soreness",
+    "date": "2026-12-16",
+    "prevStatus": "Questionable"
   }
 ]
