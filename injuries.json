@@ -57225,5 +57225,33 @@
     "injury": "Illness",
     "date": "2026-12-16",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jett Howard",
+    "status": "Out",
+    "injury": "Right Knee Sprain",
+    "date": "2026-12-16",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Kyrie Irving",
+    "status": "Available",
+    "injury": "Left Thumb Splint",
+    "date": "2026-12-16",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Sergio De Larrea",
+    "status": "Out",
+    "injury": "Right Knee Sprain",
+    "date": "2026-12-16",
+    "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Tobi Lawal",
+    "status": "Out",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-16",
+    "prevStatus": "Available"
   }
 ]
