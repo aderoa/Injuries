@@ -57295,5 +57295,12 @@
     "injury": "Right Adductor Injury Management",
     "date": "2026-12-16",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Bones Hyland",
+    "status": "Questionable",
+    "injury": "Right Shin / Tibia Contusion",
+    "date": "2026-12-16",
+    "prevStatus": "Available"
   }
 ]
