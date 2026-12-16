@@ -57302,5 +57302,19 @@
     "injury": "Right Shin / Tibia Contusion",
     "date": "2026-12-16",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Toumani Camara",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-16",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Damian Lillard",
+    "status": "Out",
+    "injury": "Right Calf Injury Management",
+    "date": "2026-12-16",
+    "prevStatus": "Doubtful"
   }
 ]
