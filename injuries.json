@@ -57267,5 +57267,12 @@
     "injury": "Illness",
     "date": "2026-12-16",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Stephen Curry",
+    "status": "Questionable",
+    "injury": "Right Elbow Inflammation / Soreness",
+    "date": "2026-12-16",
+    "prevStatus": "Available"
   }
 ]
