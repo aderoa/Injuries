@@ -57485,5 +57485,19 @@
     "injury": "Left Shin / Tibia Contusion",
     "date": "2026-12-16",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Draymond Green",
+    "status": "Available",
+    "injury": "Right Shoulder Impingement",
+    "date": "2026-12-16",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "De'Anthony Melton",
+    "status": "Out",
+    "injury": "Left Knee Soreness",
+    "date": "2026-12-16",
+    "prevStatus": "Questionable"
   }
 ]
