@@ -57779,5 +57779,26 @@
     "injury": "Rest",
     "date": "2026-12-17",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Javonte Green",
+    "status": "Doubtful",
+    "injury": "Left Adductor Strain",
+    "date": "2026-12-17",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Isaiah Joe",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-17",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Paul Reed",
+    "status": "Doubtful",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-17",
+    "prevStatus": "Out"
   }
 ]
