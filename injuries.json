@@ -57870,5 +57870,12 @@
     "injury": "Right Calf Contusion",
     "date": "2026-12-17",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Quinten Post",
+    "status": "Doubtful",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-17",
+    "prevStatus": "Out"
   }
 ]
