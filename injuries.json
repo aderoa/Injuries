@@ -57604,5 +57604,12 @@
     "injury": "Right Shin / Tibia Contusion",
     "date": "2026-12-16",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Kyrie Irving",
+    "status": "Left Game",
+    "injury": "Left Thumb Splint",
+    "date": "2026-12-16",
+    "prevStatus": "Available"
   }
 ]
