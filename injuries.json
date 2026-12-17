@@ -57618,5 +57618,12 @@
     "injury": "Left Knee Soreness",
     "date": "2026-12-16",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Noa Essengue",
+    "status": "Left Game",
+    "injury": "Low Back Pain",
+    "date": "2026-12-16",
+    "prevStatus": "Available"
   }
 ]
