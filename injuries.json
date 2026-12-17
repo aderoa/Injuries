@@ -57681,5 +57681,33 @@
     "injury": "Illness",
     "date": "2026-12-17",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Kris Dunn",
+    "status": "Out",
+    "injury": "Trade Pending",
+    "date": "2026-12-17",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Rui Hachimura",
+    "status": "Out",
+    "injury": "Trade Pending",
+    "date": "2026-12-17",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Derrick Jones",
+    "status": "Out",
+    "injury": "Trade Pending",
+    "date": "2026-12-17",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Bryce McGowens",
+    "status": "Questionable",
+    "injury": "Flu - Like Symptoms",
+    "date": "2026-12-17",
+    "prevStatus": "Available"
   }
 ]
