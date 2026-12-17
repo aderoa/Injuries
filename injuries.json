@@ -57709,5 +57709,12 @@
     "injury": "Flu - Like Symptoms",
     "date": "2026-12-17",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Moritz Wagner",
+    "status": "Probable",
+    "injury": "Left Knee Injury Management",
+    "date": "2026-12-17",
+    "prevStatus": "Out"
   }
 ]
