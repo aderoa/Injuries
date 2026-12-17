@@ -57877,5 +57877,19 @@
     "injury": "Left Ankle Sprain",
     "date": "2026-12-17",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Nate Ament",
+    "status": "Doubtful",
+    "injury": "Lumbar Spine Spasm",
+    "date": "2026-12-17",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Kyle Kuzma",
+    "status": "Probable",
+    "injury": "Right Adductor Injury Management",
+    "date": "2026-12-17",
+    "prevStatus": "Out"
   }
 ]
