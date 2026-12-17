@@ -57954,5 +57954,26 @@
     "injury": "Left Shoulder Strain",
     "date": "2026-12-17",
     "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Keegan Murray",
+    "status": "Out",
+    "injury": "Left Ankle Injury Management",
+    "date": "2026-12-17",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Tobias Harris",
+    "status": "Available",
+    "injury": "Left Calf Injury Management",
+    "date": "2026-12-17",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Luke Kornet",
+    "status": "Available",
+    "injury": "Personal Reasons",
+    "date": "2026-12-17",
+    "prevStatus": "Out"
   }
 ]
