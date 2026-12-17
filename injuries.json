@@ -57849,5 +57849,26 @@
     "injury": "Low Back Spasms",
     "date": "2026-12-17",
     "prevStatus": "Available"
+  },
+  {
+    "player": "TJ McConnell",
+    "status": "Available",
+    "injury": "Left Hamstring Injury Management",
+    "date": "2026-12-17",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Cameron Carr",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-17",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Luka Doncic",
+    "status": "Questionable",
+    "injury": "Right Calf Contusion",
+    "date": "2026-12-17",
+    "prevStatus": "Available"
   }
 ]
