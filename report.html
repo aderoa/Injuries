@@ -22,11 +22,12 @@ strong{font-weight:700}
 <body>
 <div id="content"><div class="loading"><div class="spinner"></div><p style="margin-top:8px">Loading...</p></div></div>
 <script>
-const SHEET_ID='2PACX-1vQ-TNS1Zxbcq2Altxh0-yY0LFEPvOXlwI8DjD8FdbSypf_sSWc3Xi6F88DwiOdSmR0FmXLzNicgCDwL';
-const INJ_GID='306285159';
-const CSV_URL=`https://docs.google.com/spreadsheets/d/e/${SHEET_ID}/pub?gid=${INJ_GID}&single=true&output=csv`;
-const ROSTER_SHEET_ID='2PACX-1vSg6im6IYB6HXMGzQbmmBnLw9SfQLzxCSo8OfChxlJLhsB6BBCO0wPF_TMch0YgAbtFqYkwDWrsxRe7';
-const ROSTER_CSV_URL=`https://docs.google.com/spreadsheets/d/e/${ROSTER_SHEET_ID}/pub?gid=0&single=true&output=csv`;
+// The two sheets are read through hoopsmatic.com (December 17, 2026), no longer
+// from their "published to the web" links: /api/feeds/injury-days gives the days
+// since each player's last game at the same places (columns 72 and 74), and
+// /api/feeds/roster gives PLAYER, TEAM and the current salary column.
+const CSV_URL='https://hoopsmatic.com/api/feeds/injury-days';
+const ROSTER_CSV_URL='https://hoopsmatic.com/api/feeds/roster';
 const JSON_URL='injuries.json';
 
 const NBA_TEAMS=['Atlanta','Boston','Brooklyn','Charlotte','Chicago','Cleveland','Dallas','Denver','Detroit','Golden State','Houston','Indiana','LA Clippers','LA Lakers','Memphis','Miami','Milwaukee','Minnesota','New Orleans','New York','Oklahoma City','Orlando','Philadelphia','Phoenix','Portland','Sacramento','San Antonio','Toronto','Utah','Washington'];
