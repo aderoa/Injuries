@@ -57758,5 +57758,26 @@
     "injury": "Left Knee Soreness",
     "date": "2026-12-17",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Payton Pritchard",
+    "status": "Questionable",
+    "injury": "Personal Reasons",
+    "date": "2026-12-17",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Baylor Scheierman",
+    "status": "Questionable",
+    "injury": "Rest",
+    "date": "2026-12-17",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Derrick White",
+    "status": "Available",
+    "injury": "Rest",
+    "date": "2026-12-17",
+    "prevStatus": "Out"
   }
 ]
