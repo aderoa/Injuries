@@ -57541,5 +57541,12 @@
     "injury": "Personal Reasons",
     "date": "2026-12-16",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Alperen Sengun",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-16",
+    "prevStatus": "Questionable"
   }
 ]
