@@ -57632,5 +57632,26 @@
     "injury": "Left Neck Stiffness / Soreness",
     "date": "2026-12-17",
     "prevStatus": "Left Game"
+  },
+  {
+    "player": "Kyrie Irving",
+    "status": "Out",
+    "injury": "Left Knee Injury Management",
+    "date": "2026-12-17",
+    "prevStatus": "Left Game"
+  },
+  {
+    "player": "Sergio De Larrea",
+    "status": "Doubtful",
+    "injury": "Right Knee Sprain",
+    "date": "2026-12-17",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Tobi Lawal",
+    "status": "Questionable",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-17",
+    "prevStatus": "Out"
   }
 ]
