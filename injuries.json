@@ -57800,5 +57800,26 @@
     "injury": "Right Ankle Sprain",
     "date": "2026-12-17",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Aaron Gordon",
+    "status": "Out",
+    "injury": "Not With Team",
+    "date": "2026-12-17",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Yanic Konan Niederhauser",
+    "status": "Available",
+    "injury": "Right Toe Injury Management",
+    "date": "2026-12-17",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Zeke Nnaji",
+    "status": "Out",
+    "injury": "Not With Team",
+    "date": "2026-12-17",
+    "prevStatus": "Available"
   }
 ]
