@@ -57989,5 +57989,12 @@
     "injury": "Left Hamstring Injury Management",
     "date": "2026-12-17",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Paul George",
+    "status": "Available",
+    "injury": "Left Knee Stiffness",
+    "date": "2026-12-17",
+    "prevStatus": "Out"
   }
 ]
