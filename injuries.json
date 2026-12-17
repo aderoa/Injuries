@@ -57590,5 +57590,12 @@
     "injury": "Right Hamstring Strain",
     "date": "2026-12-16",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Tyrese Haliburton",
+    "status": "Left Game",
+    "injury": "Left Leg Soreness",
+    "date": "2026-12-16",
+    "prevStatus": "Available"
   }
 ]
