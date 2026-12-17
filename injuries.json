@@ -57737,5 +57737,26 @@
     "injury": "Left Shin / Tibia Contusion",
     "date": "2026-12-17",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Stephen Curry",
+    "status": "Questionable",
+    "injury": "Right Elbow Inflammation / Soreness",
+    "date": "2026-12-17",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Draymond Green",
+    "status": "Questionable",
+    "injury": "Left Abdominal Injury Management",
+    "date": "2026-12-17",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "De'Anthony Melton",
+    "status": "Questionable",
+    "injury": "Left Knee Soreness",
+    "date": "2026-12-17",
+    "prevStatus": "Out"
   }
 ]
