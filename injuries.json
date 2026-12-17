@@ -57975,5 +57975,12 @@
     "injury": "Personal Reasons",
     "date": "2026-12-17",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Jaylen Brown",
+    "status": "Available",
+    "injury": "Left Hamstring Injury Management",
+    "date": "2026-12-17",
+    "prevStatus": "Questionable"
   }
 ]
