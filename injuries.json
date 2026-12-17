@@ -57716,5 +57716,26 @@
     "injury": "Left Knee Injury Management",
     "date": "2026-12-17",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Scottie Barnes",
+    "status": "Out",
+    "injury": "Right Knee Contusion / Bone Bruise",
+    "date": "2026-12-17",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Jamison Battle",
+    "status": "Questionable",
+    "injury": "Low Back Tightness",
+    "date": "2026-12-17",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Collin Murray-Boyles",
+    "status": "Questionable",
+    "injury": "Left Shin / Tibia Contusion",
+    "date": "2026-12-17",
+    "prevStatus": "Out"
   }
 ]
