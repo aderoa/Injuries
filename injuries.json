@@ -57569,5 +57569,26 @@
     "injury": "Low Back Spasms",
     "date": "2026-12-16",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Cameron Carr",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-12-16",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Luka Doncic",
+    "status": "Available",
+    "injury": "Right Calf Contusion",
+    "date": "2026-12-16",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jaylen Clark",
+    "status": "Available",
+    "injury": "Right Hamstring Strain",
+    "date": "2026-12-16",
+    "prevStatus": "Questionable"
   }
 ]
