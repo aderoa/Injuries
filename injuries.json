@@ -57611,5 +57611,12 @@
     "injury": "Left Thumb Splint",
     "date": "2026-12-16",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Kyrie Irving",
+    "status": "Left Game",
+    "injury": "Left Knee Soreness",
+    "date": "2026-12-16",
+    "prevStatus": "Available"
   }
 ]
