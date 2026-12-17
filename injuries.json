@@ -57625,5 +57625,12 @@
     "injury": "Low Back Pain",
     "date": "2026-12-16",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Noa Essengue",
+    "status": "Probable",
+    "injury": "Left Neck Stiffness / Soreness",
+    "date": "2026-12-17",
+    "prevStatus": "Left Game"
   }
 ]
