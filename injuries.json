@@ -57513,5 +57513,26 @@
     "injury": "Left Knee Stiffness",
     "date": "2026-12-16",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Quinten Post",
+    "status": "Out",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-16",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Dylan Harper",
+    "status": "Available",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-16",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Victor Wembanyama",
+    "status": "Available",
+    "injury": "Right Glute Contusion",
+    "date": "2026-12-16",
+    "prevStatus": "Questionable"
   }
 ]
