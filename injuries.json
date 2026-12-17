@@ -57821,5 +57821,12 @@
     "injury": "Not With Team",
     "date": "2026-12-17",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Coby White",
+    "status": "Out",
+    "injury": "Left Calf Injury Management",
+    "date": "2026-12-17",
+    "prevStatus": "Available"
   }
 ]
