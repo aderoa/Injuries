@@ -57534,5 +57534,12 @@
     "injury": "Right Glute Contusion",
     "date": "2026-12-16",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Payton Pritchard",
+    "status": "Out",
+    "injury": "Personal Reasons",
+    "date": "2026-12-16",
+    "prevStatus": "Available"
   }
 ]
