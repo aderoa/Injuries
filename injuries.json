@@ -57548,5 +57548,19 @@
     "injury": "Illness",
     "date": "2026-12-16",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Cameron Carr",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-16",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Kyle Kuzma",
+    "status": "Out",
+    "injury": "Right Adductor Injury Management",
+    "date": "2026-12-16",
+    "prevStatus": "Questionable"
   }
 ]
