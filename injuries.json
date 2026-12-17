@@ -57828,5 +57828,19 @@
     "injury": "Left Calf Injury Management",
     "date": "2026-12-17",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Sergio De Larrea",
+    "status": "Out",
+    "injury": "Right Knee Sprain",
+    "date": "2026-12-17",
+    "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Tobi Lawal",
+    "status": "Out",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-17",
+    "prevStatus": "Questionable"
   }
 ]
