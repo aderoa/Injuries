@@ -57940,5 +57940,19 @@
     "injury": "Illness",
     "date": "2026-12-17",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Luke Kennard",
+    "status": "Questionable",
+    "injury": "Cervical Thoracic Sprain",
+    "date": "2026-12-17",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Jrue Holiday",
+    "status": "Out",
+    "injury": "Left Shoulder Strain",
+    "date": "2026-12-17",
+    "prevStatus": "Doubtful"
   }
 ]
