@@ -57926,5 +57926,19 @@
     "injury": "Low Back Spasms",
     "date": "2026-12-17",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Labaron Philon",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-17",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Jabari Walker",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-12-17",
+    "prevStatus": "Questionable"
   }
 ]
