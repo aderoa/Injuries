@@ -58195,5 +58195,19 @@
     "injury": "Left Knee Soreness",
     "date": "2026-12-18",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Yang Hansen",
+    "status": "Questionable",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-18",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Jrue Holiday",
+    "status": "Questionable",
+    "injury": "Left Shoulder Strain",
+    "date": "2026-12-18",
+    "prevStatus": "Out"
   }
 ]
