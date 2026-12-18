@@ -58315,5 +58315,12 @@
     "injury": "Rest",
     "date": "2026-12-18",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Davion Mitchell",
+    "status": "Out",
+    "injury": "Bilateral Hamstring Soreness",
+    "date": "2026-12-18",
+    "prevStatus": "Doubtful"
   }
 ]
