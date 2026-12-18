@@ -58066,5 +58066,26 @@
     "injury": "Left Abdominal Injury Management",
     "date": "2026-12-18",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Bones Hyland",
+    "status": "Available",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-18",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jonathan Kuminga",
+    "status": "Available",
+    "injury": "Right Foot Inflammation / Soreness",
+    "date": "2026-12-18",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Terrence Shannon",
+    "status": "Out",
+    "injury": "Left Wrist Contusion",
+    "date": "2026-12-18",
+    "prevStatus": "Questionable"
   }
 ]
