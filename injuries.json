@@ -58173,5 +58173,12 @@
     "injury": "Left Achilles Tendinitis",
     "date": "2026-12-18",
     "prevStatus": "Left Game"
+  },
+  {
+    "player": "Aaron Wiggins",
+    "status": "Out",
+    "injury": "Left Achilles Tendinitis / Tendinopathy",
+    "date": "2026-12-18",
+    "prevStatus": "Out"
   }
 ]
