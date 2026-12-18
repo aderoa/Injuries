@@ -58087,5 +58087,12 @@
     "injury": "Left Wrist Contusion",
     "date": "2026-12-18",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Alex Sarr",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-18",
+    "prevStatus": "Available"
   }
 ]
