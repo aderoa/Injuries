@@ -58024,5 +58024,26 @@
     "injury": "Left Achilles Tendinitis",
     "date": "2026-12-17",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Egor Demin",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-18",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Moritz Wagner",
+    "status": "Available",
+    "injury": "Left Knee Injury Management",
+    "date": "2026-12-18",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Wendell Carter Jr",
+    "status": "Questionable",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-18",
+    "prevStatus": "Available"
   }
 ]
