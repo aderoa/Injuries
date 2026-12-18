@@ -58188,5 +58188,12 @@
     "date": "2026-12-13",
     "prevStatus": "Out",
     "eta": "10-14 days"
+  },
+  {
+    "player": "De'Anthony Melton",
+    "status": "Out",
+    "injury": "Left Knee Soreness",
+    "date": "2026-12-18",
+    "prevStatus": "Questionable"
   }
 ]
