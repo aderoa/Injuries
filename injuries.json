@@ -58003,5 +58003,12 @@
     "injury": "Left Calf Injury",
     "date": "2026-12-15",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Tyler Herro",
+    "status": "Questionable",
+    "injury": "Right Foot Soreness",
+    "date": "2026-12-17",
+    "prevStatus": "Available"
   }
 ]
