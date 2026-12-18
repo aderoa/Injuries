@@ -58094,5 +58094,19 @@
     "injury": "Illness",
     "date": "2026-12-18",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Davion Mitchell",
+    "status": "Doubtful",
+    "injury": "Bilateral Hamstring Soreness",
+    "date": "2026-12-18",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Andrew Wiggins",
+    "status": "Out",
+    "injury": "Personal Reasons",
+    "date": "2026-12-18",
+    "prevStatus": "Available"
   }
 ]
