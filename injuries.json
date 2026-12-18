@@ -58252,5 +58252,26 @@
     "injury": "Left Ankle Sprain",
     "date": "2026-12-18",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Landry Shamet",
+    "status": "Out",
+    "injury": "Right Calf",
+    "date": "2026-12-18",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Anthony Davis",
+    "status": "Questionable",
+    "injury": "Mid / Upper Back Spasm",
+    "date": "2026-12-18",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Alex Sarr",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-18",
+    "prevStatus": "Questionable"
   }
 ]
