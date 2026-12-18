@@ -58329,5 +58329,19 @@
     "injury": "Low Back Spasms",
     "date": "2026-12-18",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Noa Essengue",
+    "status": "Out",
+    "injury": "Left Neck Stiffness / Soreness",
+    "date": "2026-12-18",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Luke Kennard",
+    "status": "Out",
+    "injury": "Cervical Thoracic Sprain",
+    "date": "2026-12-18",
+    "prevStatus": "Questionable"
   }
 ]
