@@ -58209,5 +58209,19 @@
     "injury": "Left Shoulder Strain",
     "date": "2026-12-18",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Jamison Battle",
+    "status": "Out",
+    "injury": "Low Back Tightness",
+    "date": "2026-12-18",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Collin Murray-Boyles",
+    "status": "Available",
+    "injury": "Left Shin / Tibia Contusion",
+    "date": "2026-12-18",
+    "prevStatus": "Questionable"
   }
 ]
