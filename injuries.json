@@ -58301,5 +58301,19 @@
     "injury": "Right Elbow Inflammation / Soreness",
     "date": "2026-12-18",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Payton Pritchard",
+    "status": "Available",
+    "injury": "Personal Reasons",
+    "date": "2026-12-18",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Baylor Scheierman",
+    "status": "Out",
+    "injury": "Rest",
+    "date": "2026-12-18",
+    "prevStatus": "Questionable"
   }
 ]
