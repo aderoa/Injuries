@@ -58180,5 +58180,13 @@
     "injury": "Left Achilles Tendinitis / Tendinopathy",
     "date": "2026-12-18",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Jalen Johnson",
+    "status": "Out",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-13",
+    "prevStatus": "Out",
+    "eta": "10-14 days"
   }
 ]
