@@ -58136,5 +58136,35 @@
     "injury": "Flu - Like Symptoms",
     "date": "2026-12-18",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Mohamed Diawara",
+    "status": "Out",
+    "injury": "Left Calf Strain",
+    "date": "2026-12-15",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Koa Peat",
+    "status": "Out",
+    "injury": "Left Ankle Boney Edema",
+    "date": "2026-12-14",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Kawhi Leonard",
+    "status": "Out",
+    "injury": "Left Knee Surgery",
+    "date": "2026-10-25",
+    "prevStatus": "Out",
+    "eta": "4-5 weeks"
+  },
+  {
+    "player": "Darryn Peterson",
+    "status": "Out",
+    "injury": "Right Adductor Strain",
+    "date": "2026-12-15",
+    "prevStatus": "Out",
+    "eta": "1-2 weeks"
   }
 ]
