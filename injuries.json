@@ -58322,5 +58322,12 @@
     "injury": "Bilateral Hamstring Soreness",
     "date": "2026-12-18",
     "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Steven Adams",
+    "status": "Out",
+    "injury": "Low Back Spasms",
+    "date": "2026-12-18",
+    "prevStatus": "Questionable"
   }
 ]
