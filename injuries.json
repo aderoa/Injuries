@@ -58108,5 +58108,33 @@
     "injury": "Personal Reasons",
     "date": "2026-12-18",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Nate Ament",
+    "status": "Out",
+    "injury": "Lumbar Spine Spasm",
+    "date": "2026-12-18",
+    "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Kyle Kuzma",
+    "status": "Available",
+    "injury": "Right Adductor Injury Management",
+    "date": "2026-12-18",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Caris LeVert",
+    "status": "Questionable",
+    "injury": "Left Knee Soreness",
+    "date": "2026-12-18",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Bryce McGowens",
+    "status": "Out",
+    "injury": "Flu - Like Symptoms",
+    "date": "2026-12-18",
+    "prevStatus": "Questionable"
   }
 ]
