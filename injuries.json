@@ -58045,5 +58045,26 @@
     "injury": "Left Ankle Sprain",
     "date": "2026-12-18",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Javonte Green",
+    "status": "Out",
+    "injury": "Left Adductor Strain",
+    "date": "2026-12-18",
+    "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Paul Reed",
+    "status": "Out",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-18",
+    "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Draymond Green",
+    "status": "Out",
+    "injury": "Left Abdominal Injury Management",
+    "date": "2026-12-18",
+    "prevStatus": "Questionable"
   }
 ]
