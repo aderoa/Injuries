@@ -58273,5 +58273,26 @@
     "injury": "Illness",
     "date": "2026-12-18",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Noa Essengue",
+    "status": "Questionable",
+    "injury": "Left Neck Stiffness / Soreness",
+    "date": "2026-12-18",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Wendell Carter Jr",
+    "status": "Out",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-18",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Anthony Davis",
+    "status": "Out",
+    "injury": "Mid / Upper Back Spasm",
+    "date": "2026-12-18",
+    "prevStatus": "Questionable"
   }
 ]
