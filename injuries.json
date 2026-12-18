@@ -58010,5 +58010,12 @@
     "injury": "Right Foot Soreness",
     "date": "2026-12-17",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Aaron Wiggins",
+    "status": "Left Game",
+    "injury": "Left Knee Contusion",
+    "date": "2026-12-17",
+    "prevStatus": "Available"
   }
 ]
