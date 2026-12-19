@@ -58378,5 +58378,12 @@
     "injury": "Left Thumb Sprain",
     "date": "2026-12-18",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Isaiah Joe",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-18",
+    "prevStatus": "Questionable"
   }
 ]
