@@ -58589,5 +58589,12 @@
     "injury": "Right Knee Sprain",
     "date": "2026-12-19",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Ajay Mitchell",
+    "status": "Left Game",
+    "injury": "Left Knee Torn ACL and MCL",
+    "date": "2026-12-18",
+    "prevStatus": "Left Game"
   }
 ]
