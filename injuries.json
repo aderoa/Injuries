@@ -58343,5 +58343,40 @@
     "injury": "Cervical Thoracic Sprain",
     "date": "2026-12-18",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Trevon Brazile",
+    "status": "Out",
+    "injury": "Right Thumb Sprain",
+    "date": "2026-12-18",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Kris Dunn",
+    "status": "Questionable",
+    "injury": "Trade Pending",
+    "date": "2026-12-18",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Rui Hachimura",
+    "status": "Questionable",
+    "injury": "Trade Pending",
+    "date": "2026-12-18",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Derrick Jones",
+    "status": "Questionable",
+    "injury": "Trade Pending",
+    "date": "2026-12-18",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Spencer Jones",
+    "status": "Available",
+    "injury": "Left Thumb Sprain",
+    "date": "2026-12-18",
+    "prevStatus": "Out"
   }
 ]
