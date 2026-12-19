@@ -58872,5 +58872,12 @@
     "injury": "Right Elbow Injury Management",
     "date": "2026-12-19",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Scottie Barnes",
+    "status": "Out",
+    "injury": "Right Knee Strain",
+    "date": "2026-12-17",
+    "prevStatus": "Out"
   }
 ]
