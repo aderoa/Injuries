@@ -58929,5 +58929,19 @@
     "injury": "Cervical Thoracic Sprain",
     "date": "2026-12-19",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Josh Giddey",
+    "status": "Available",
+    "injury": "Left Shoulder Inflammation / Soreness",
+    "date": "2026-12-19",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Tre Jones",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-19",
+    "prevStatus": "Probable"
   }
 ]
