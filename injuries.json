@@ -58915,5 +58915,19 @@
     "date": "2026-12-19",
     "prevStatus": "Out",
     "eta": "4-6 weeks"
+  },
+  {
+    "player": "Dillon Brooks",
+    "status": "Doubtful",
+    "injury": "Left Knee Soreness",
+    "date": "2026-12-19",
+    "prevStatus": "Left Game"
+  },
+  {
+    "player": "Luke Kennard",
+    "status": "Questionable",
+    "injury": "Cervical Thoracic Sprain",
+    "date": "2026-12-19",
+    "prevStatus": "Out"
   }
 ]
