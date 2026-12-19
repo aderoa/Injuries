@@ -58639,5 +58639,12 @@
     "injury": "Illness",
     "date": "2026-12-19",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Neemias Queta",
+    "status": "Questionable",
+    "injury": "Right Knee Contusion",
+    "date": "2026-12-19",
+    "prevStatus": "Left Game"
   }
 ]
