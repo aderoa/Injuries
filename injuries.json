@@ -58660,5 +58660,19 @@
     "injury": "Concussion - Like Symptoms",
     "date": "2026-12-19",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Davion Mitchell",
+    "status": "Probable",
+    "injury": "Bilateral Hamstring Soreness",
+    "date": "2026-12-19",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Andrew Wiggins",
+    "status": "Questionable",
+    "injury": "Personal Reasons",
+    "date": "2026-12-19",
+    "prevStatus": "Out"
   }
 ]
