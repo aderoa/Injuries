@@ -58695,5 +58695,33 @@
     "injury": "Right Knee Contusion / Bone Bruise",
     "date": "2026-12-19",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Scottie Barnes",
+    "status": "Out",
+    "injury": "Right Knee Hyperextension",
+    "date": "2026-12-17",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Jamison Battle",
+    "status": "Questionable",
+    "injury": "Low Back Tightness",
+    "date": "2026-12-19",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Jakob Poeltl",
+    "status": "Questionable",
+    "injury": "Right Oblique Strain",
+    "date": "2026-12-19",
+    "prevStatus": "Left Game"
+  },
+  {
+    "player": "Jamal Shead",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-19",
+    "prevStatus": "Available"
   }
 ]
