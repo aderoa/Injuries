@@ -58632,5 +58632,12 @@
     "injury": "Right Knee Contusion / Bone Bruise",
     "date": "2026-12-19",
     "prevStatus": "Left Game"
+  },
+  {
+    "player": "Egor Demin",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-19",
+    "prevStatus": "Out"
   }
 ]
