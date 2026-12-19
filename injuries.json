@@ -58723,5 +58723,26 @@
     "injury": "Illness",
     "date": "2026-12-19",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Jalen Duren",
+    "status": "Questionable",
+    "injury": "Right Hamstring Tightness / Soreness",
+    "date": "2026-12-19",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Javonte Green",
+    "status": "Questionable",
+    "injury": "Left Adductor Strain",
+    "date": "2026-12-19",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Paul Reed",
+    "status": "Questionable",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-19",
+    "prevStatus": "Out"
   }
 ]
