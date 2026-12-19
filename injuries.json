@@ -58865,5 +58865,12 @@
     "injury": "Left Ankle Sprain",
     "date": "2026-12-19",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Stephen Curry",
+    "status": "Questionable",
+    "injury": "Right Elbow Injury Management",
+    "date": "2026-12-19",
+    "prevStatus": "Available"
   }
 ]
