@@ -58744,5 +58744,26 @@
     "injury": "Right Ankle Sprain",
     "date": "2026-12-19",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Nate Ament",
+    "status": "Questionable",
+    "injury": "Lumbar Spine Spasm",
+    "date": "2026-12-19",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Tyler Herro",
+    "status": "Available",
+    "injury": "Right Foot Soreness",
+    "date": "2026-12-19",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Caris LeVert",
+    "status": "Questionable",
+    "injury": "Left Patellar Tendinopathy",
+    "date": "2026-12-19",
+    "prevStatus": "Out"
   }
 ]
