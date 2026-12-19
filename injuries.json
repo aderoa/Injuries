@@ -58399,5 +58399,19 @@
     "injury": "Left Knee Soreness",
     "date": "2026-12-18",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Luka Doncic",
+    "status": "Available",
+    "injury": "Right Calf Contusion",
+    "date": "2026-12-18",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Quinten Post",
+    "status": "Out",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-18",
+    "prevStatus": "Doubtful"
   }
 ]
