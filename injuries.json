@@ -58441,5 +58441,12 @@
     "injury": "Right Hamstring Tightness / Soreness",
     "date": "2026-12-18",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Jakob Poeltl",
+    "status": "Left Game",
+    "injury": "Right Oblique Injury",
+    "date": "2026-12-18",
+    "prevStatus": "Available"
   }
 ]
