@@ -58497,5 +58497,19 @@
     "injury": "Left Ankle Sprain",
     "date": "2026-12-19",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Brandon Miller",
+    "status": "Probable",
+    "injury": "Concussion - Like Symptoms",
+    "date": "2026-12-19",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Coby White",
+    "status": "Available",
+    "injury": "Left Calf Injury Management",
+    "date": "2026-12-19",
+    "prevStatus": "Out"
   }
 ]
