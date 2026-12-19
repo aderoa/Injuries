@@ -58448,5 +58448,12 @@
     "injury": "Right Oblique Injury",
     "date": "2026-12-18",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Jakob Poeltl",
+    "status": "Left Game",
+    "injury": "Right Oblique Strain",
+    "date": "2026-12-18",
+    "prevStatus": "Left Game"
   }
 ]
