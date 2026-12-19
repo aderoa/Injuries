@@ -58830,5 +58830,26 @@
     "injury": "Left Ankle Synovitis",
     "date": "2026-12-14",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Draymond Green",
+    "status": "Questionable",
+    "injury": "Left Abdominal Injury Management",
+    "date": "2026-12-19",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "De'Anthony Melton",
+    "status": "Questionable",
+    "injury": "Left Knee Injury Management",
+    "date": "2026-12-19",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Gui Santos",
+    "status": "Questionable",
+    "injury": "Right Pelvic Contusion",
+    "date": "2026-12-19",
+    "prevStatus": "Available"
   }
 ]
