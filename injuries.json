@@ -58653,5 +58653,12 @@
     "injury": "Rest",
     "date": "2026-12-19",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Brandon Miller",
+    "status": "Available",
+    "injury": "Concussion - Like Symptoms",
+    "date": "2026-12-19",
+    "prevStatus": "Probable"
   }
 ]
