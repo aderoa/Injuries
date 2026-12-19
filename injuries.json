@@ -58879,5 +58879,41 @@
     "injury": "Right Knee Strain",
     "date": "2026-12-17",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Noa Essengue",
+    "status": "Out",
+    "injury": "Left Pelvic Contusion",
+    "date": "2026-12-19",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Tre Jones",
+    "status": "Probable",
+    "injury": "Illness",
+    "date": "2026-12-19",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Norman Powell",
+    "status": "Probable",
+    "injury": "Illness",
+    "date": "2026-12-19",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jalen Smith",
+    "status": "Out",
+    "injury": "Left Calf Tightness / Soreness",
+    "date": "2026-12-19",
+    "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Cameron Boozer",
+    "status": "Doubtful",
+    "injury": "Right Medial Ankle Sprain",
+    "date": "2026-12-19",
+    "prevStatus": "Out",
+    "eta": "4-6 weeks"
   }
 ]
