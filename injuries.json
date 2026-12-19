@@ -58511,5 +58511,26 @@
     "injury": "Left Calf Injury Management",
     "date": "2026-12-19",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Kris Dunn",
+    "status": "Available",
+    "injury": "Trade Pending",
+    "date": "2026-12-19",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Rui Hachimura",
+    "status": "Available",
+    "injury": "Trade Pending",
+    "date": "2026-12-19",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Derrick Jones",
+    "status": "Available",
+    "injury": "Trade Pending",
+    "date": "2026-12-19",
+    "prevStatus": "Questionable"
   }
 ]
