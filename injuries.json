@@ -58943,5 +58943,19 @@
     "injury": "Illness",
     "date": "2026-12-19",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Norman Powell",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-19",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Patrick Williams",
+    "status": "Available",
+    "injury": "Right Hamstring Strain",
+    "date": "2026-12-19",
+    "prevStatus": "Probable"
   }
 ]
