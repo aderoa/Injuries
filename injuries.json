@@ -58490,5 +58490,12 @@
     "injury": "Right Knee Contusion",
     "date": "2026-12-18",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Wendell Carter Jr",
+    "status": "Questionable",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-19",
+    "prevStatus": "Out"
   }
 ]
