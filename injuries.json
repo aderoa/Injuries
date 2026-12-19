@@ -58385,5 +58385,19 @@
     "injury": "Illness",
     "date": "2026-12-18",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Tyler Herro",
+    "status": "Out",
+    "injury": "Right Foot Soreness",
+    "date": "2026-12-18",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Caris LeVert",
+    "status": "Out",
+    "injury": "Left Knee Soreness",
+    "date": "2026-12-18",
+    "prevStatus": "Questionable"
   }
 ]
