@@ -58765,5 +58765,19 @@
     "injury": "Left Patellar Tendinopathy",
     "date": "2026-12-19",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Bryce McGowens",
+    "status": "Probable",
+    "injury": "Flu - Like Symptoms",
+    "date": "2026-12-19",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Trendon Watford",
+    "status": "Questionable",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-19",
+    "prevStatus": "Available"
   }
 ]
