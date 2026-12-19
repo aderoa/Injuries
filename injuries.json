@@ -58603,5 +58603,13 @@
     "injury": "Left Knee Torn ACL and MCL",
     "date": "2026-12-19",
     "prevStatus": "Left Game"
+  },
+  {
+    "player": "Ajay Mitchell",
+    "status": "Out",
+    "injury": "Left Knee Torn ACL and MCL",
+    "date": "2026-12-19",
+    "prevStatus": "Out",
+    "eta": "6-9 months"
   }
 ]
