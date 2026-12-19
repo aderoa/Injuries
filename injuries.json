@@ -58476,5 +58476,12 @@
     "injury": "Left Knee Injury",
     "date": "2026-12-18",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Jaylin Williams",
+    "status": "Left Game",
+    "injury": "Back Injury",
+    "date": "2026-12-18",
+    "prevStatus": "Available"
   }
 ]
