@@ -58823,5 +58823,12 @@
     "injury": "Left Ankle Inflammation",
     "date": "2026-12-14",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Jaime Jaquez",
+    "status": "Out",
+    "injury": "Left Ankle Synovitis",
+    "date": "2026-12-14",
+    "prevStatus": "Out"
   }
 ]
