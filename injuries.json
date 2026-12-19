@@ -58532,5 +58532,47 @@
     "injury": "Trade Pending",
     "date": "2026-12-19",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Noa Essengue",
+    "status": "Questionable",
+    "injury": "Left Pelvic Contusion",
+    "date": "2026-12-19",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Josh Giddey",
+    "status": "Probable",
+    "injury": "Left Shoulder Inflammation / Soreness",
+    "date": "2026-12-19",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Tre Jones",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-19",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Norman Powell",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-19",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Jalen Smith",
+    "status": "Doubtful",
+    "injury": "Left Calf Tightness / Soreness",
+    "date": "2026-12-19",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Patrick Williams",
+    "status": "Probable",
+    "injury": "Right Hamstring Strain",
+    "date": "2026-12-19",
+    "prevStatus": "Available"
   }
 ]
