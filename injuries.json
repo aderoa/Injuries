@@ -58462,5 +58462,12 @@
     "injury": "Right Knee Contusion",
     "date": "2026-12-18",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Dillon Brooks",
+    "status": "Left Game",
+    "injury": "Left Knee Injury",
+    "date": "2026-12-18",
+    "prevStatus": "Available"
   }
 ]
