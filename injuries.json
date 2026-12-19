@@ -58957,5 +58957,12 @@
     "injury": "Right Hamstring Strain",
     "date": "2026-12-19",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Sergio De Larrea",
+    "status": "Out",
+    "injury": "Right Knee Sprain",
+    "date": "2026-12-19",
+    "prevStatus": "Doubtful"
   }
 ]
