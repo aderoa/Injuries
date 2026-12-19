@@ -58427,5 +58427,12 @@
     "injury": "Right Hamstring Tightness",
     "date": "2026-12-18",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Jalen Duren",
+    "status": "Out",
+    "injury": "Bilateral Hamstring Tightness",
+    "date": "2026-12-18",
+    "prevStatus": "Out"
   }
 ]
