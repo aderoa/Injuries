@@ -58802,5 +58802,26 @@
     "date": "2026-12-19",
     "prevStatus": "Out",
     "eta": "6-9 months"
+  },
+  {
+    "player": "Anthony Davis",
+    "status": "Questionable",
+    "injury": "Mid / Upper Back Spasm",
+    "date": "2026-12-19",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Tre Johnson",
+    "status": "Questionable",
+    "injury": "Right Knee Contusion / Bone Bruise",
+    "date": "2026-12-19",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Jaime Jaquez",
+    "status": "Out",
+    "injury": "Left Ankle Inflammation",
+    "date": "2026-12-14",
+    "prevStatus": "Out"
   }
 ]
