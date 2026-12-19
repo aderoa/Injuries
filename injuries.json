@@ -58646,5 +58646,12 @@
     "injury": "Right Knee Contusion",
     "date": "2026-12-19",
     "prevStatus": "Left Game"
+  },
+  {
+    "player": "Baylor Scheierman",
+    "status": "Available",
+    "injury": "Rest",
+    "date": "2026-12-19",
+    "prevStatus": "Out"
   }
 ]
