@@ -58786,5 +58786,21 @@
     "injury": "Low Back Spasms",
     "date": "2026-12-19",
     "prevStatus": "Left Game"
+  },
+  {
+    "player": "Chet Holmgren",
+    "status": "Out",
+    "injury": "Left Knee Injury Recovery",
+    "date": "2026-10-26",
+    "prevStatus": "Out",
+    "eta": "8-10 weeks"
+  },
+  {
+    "player": "Ajay Mitchell",
+    "status": "Out",
+    "injury": "Left Knee Torn ACL / MCL",
+    "date": "2026-12-19",
+    "prevStatus": "Out",
+    "eta": "6-9 months"
   }
 ]
