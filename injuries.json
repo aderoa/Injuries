@@ -59155,5 +59155,19 @@
     "injury": "Left Patellar Tendinopathy",
     "date": "2026-12-20",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Bones Hyland",
+    "status": "Questionable",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-20",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Terrence Shannon",
+    "status": "Questionable",
+    "injury": "Left Wrist Contusion",
+    "date": "2026-12-20",
+    "prevStatus": "Out"
   }
 ]
