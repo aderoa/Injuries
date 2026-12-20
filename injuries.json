@@ -58985,5 +58985,20 @@
     "injury": "Right Knee Contusion / Bone Bruise",
     "date": "2026-12-19",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Johnny Furphy",
+    "status": "Questionable",
+    "injury": "Return to Competition Reconditioning",
+    "date": "2026-12-19",
+    "prevStatus": "Out",
+    "eta": "12 months"
+  },
+  {
+    "player": "Braden Smith",
+    "status": "Questionable",
+    "injury": "Right Shoulder Strain",
+    "date": "2026-12-19",
+    "prevStatus": "Available"
   }
 ]
