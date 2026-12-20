@@ -59318,5 +59318,19 @@
     "injury": "Illness",
     "date": "2026-12-20",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Anthony Davis",
+    "status": "Available",
+    "injury": "Mid / Upper Back Spasm",
+    "date": "2026-12-20",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Tre Johnson",
+    "status": "Out",
+    "injury": "Right Knee Contusion / Bone Bruise",
+    "date": "2026-12-20",
+    "prevStatus": "Questionable"
   }
 ]
