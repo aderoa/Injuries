@@ -59000,5 +59000,12 @@
     "injury": "Right Shoulder Strain",
     "date": "2026-12-19",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Tyrese Haliburton",
+    "status": "Out",
+    "injury": "Left Hamstring Strain",
+    "date": "2026-12-17",
+    "prevStatus": "Out"
   }
 ]
