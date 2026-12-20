@@ -59049,5 +59049,12 @@
     "injury": "Left Shoulder Strain",
     "date": "2026-12-19",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Neemias Queta",
+    "status": "Out",
+    "injury": "Right Knee Contusion / Bone Bruise",
+    "date": "2026-12-20",
+    "prevStatus": "Questionable"
   }
 ]
