@@ -59339,5 +59339,12 @@
     "injury": "",
     "date": "2026-12-20",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Jabari Smith",
+    "status": "Left Game",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-20",
+    "prevStatus": "Available"
   }
 ]
