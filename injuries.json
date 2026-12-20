@@ -59134,5 +59134,12 @@
     "injury": "Personal Reasons",
     "date": "2026-12-20",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Nate Ament",
+    "status": "Out",
+    "injury": "Lumbar Spine Spasm",
+    "date": "2026-12-20",
+    "prevStatus": "Questionable"
   }
 ]
