@@ -58971,5 +58971,19 @@
     "injury": "Left Calf Injury Management",
     "date": "2026-12-19",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Adou Thiero",
+    "status": "Out",
+    "injury": "Left Orbital Contusion",
+    "date": "2026-12-19",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Matisse Thybulle",
+    "status": "Out",
+    "injury": "Right Knee Contusion / Bone Bruise",
+    "date": "2026-12-19",
+    "prevStatus": "Questionable"
   }
 ]
