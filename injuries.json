@@ -59056,5 +59056,19 @@
     "injury": "Right Knee Contusion / Bone Bruise",
     "date": "2026-12-20",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Nicolas Claxton",
+    "status": "Probable",
+    "injury": "Right Adductor / Groin Soreness / Tightness",
+    "date": "2026-12-20",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Noa Essengue",
+    "status": "Questionable",
+    "injury": "Left Pelvic Contusion",
+    "date": "2026-12-20",
+    "prevStatus": "Out"
   }
 ]
