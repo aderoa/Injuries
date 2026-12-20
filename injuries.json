@@ -59091,5 +59091,26 @@
     "injury": "Right Pelvic Contusion",
     "date": "2026-12-20",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Brandon Ingram",
+    "status": "Probable",
+    "injury": "Head Contusion",
+    "date": "2026-12-20",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Isaiah Jackson",
+    "status": "Probable",
+    "injury": "Head Contusion",
+    "date": "2026-12-20",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Yanic Konan Niederhauser",
+    "status": "Out",
+    "injury": "Right Toe Injury",
+    "date": "2026-12-20",
+    "prevStatus": "Questionable"
   }
 ]
