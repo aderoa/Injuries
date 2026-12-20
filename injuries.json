@@ -59141,5 +59141,19 @@
     "injury": "Lumbar Spine Spasm",
     "date": "2026-12-20",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Tyler Herro",
+    "status": "Questionable",
+    "injury": "Lumbar Spine Spasm",
+    "date": "2026-12-20",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Caris LeVert",
+    "status": "Out",
+    "injury": "Left Patellar Tendinopathy",
+    "date": "2026-12-20",
+    "prevStatus": "Questionable"
   }
 ]
