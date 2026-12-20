@@ -59169,5 +59169,19 @@
     "injury": "Left Wrist Contusion",
     "date": "2026-12-20",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Bryce McGowens",
+    "status": "Available",
+    "injury": "Flu - Like Symptoms",
+    "date": "2026-12-20",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Trendon Watford",
+    "status": "Out",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-20",
+    "prevStatus": "Questionable"
   }
 ]
