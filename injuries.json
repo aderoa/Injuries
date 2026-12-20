@@ -59042,5 +59042,12 @@
     "injury": "Returnto Competition Reconditioning",
     "date": "2026-12-17",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Goga Bitadze",
+    "status": "Left Game",
+    "injury": "Left Shoulder Strain",
+    "date": "2026-12-19",
+    "prevStatus": "Available"
   }
 ]
