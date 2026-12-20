@@ -59283,5 +59283,19 @@
     "injury": "Illness",
     "date": "2026-12-20",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Dillon Brooks",
+    "status": "Out",
+    "injury": "Left Knee Soreness",
+    "date": "2026-12-20",
+    "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Luke Kennard",
+    "status": "Available",
+    "injury": "Cervical Thoracic Sprain",
+    "date": "2026-12-20",
+    "prevStatus": "Questionable"
   }
 ]
