@@ -59240,5 +59240,12 @@
     "injury": "Right Calf Strain",
     "date": "2026-12-18",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Goga Bitadze",
+    "status": "Out",
+    "injury": "Left Ruptured Pectoral Tendon",
+    "date": "2026-12-20",
+    "prevStatus": "Out"
   }
 ]
