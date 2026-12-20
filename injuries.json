@@ -59077,5 +59077,19 @@
     "injury": "Right Hamstring Tightness / Soreness",
     "date": "2026-12-20",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Draymond Green",
+    "status": "Out",
+    "injury": "Left Abdominal Injury Management",
+    "date": "2026-12-20",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Gui Santos",
+    "status": "Probable",
+    "injury": "Right Pelvic Contusion",
+    "date": "2026-12-20",
+    "prevStatus": "Questionable"
   }
 ]
