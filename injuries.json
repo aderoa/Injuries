@@ -59332,5 +59332,12 @@
     "injury": "Right Knee Contusion / Bone Bruise",
     "date": "2026-12-20",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jabari Smith",
+    "status": "Left Game",
+    "injury": "",
+    "date": "2026-12-20",
+    "prevStatus": "Available"
   }
 ]
