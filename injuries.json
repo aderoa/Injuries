@@ -59183,5 +59183,12 @@
     "injury": "Right Ankle Sprain",
     "date": "2026-12-20",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jalen Brunson",
+    "status": "Out",
+    "injury": "Left Wrist Soreness",
+    "date": "2026-12-20",
+    "prevStatus": "Available"
   }
 ]
