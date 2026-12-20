@@ -59255,5 +59255,33 @@
     "date": "2026-12-20",
     "prevStatus": "Out",
     "eta": "7-10 months"
+  },
+  {
+    "player": "Dominick Barlow",
+    "status": "Probable",
+    "injury": "Illness",
+    "date": "2026-12-20",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Joel Embiid",
+    "status": "Out",
+    "injury": "Left Ankle Sprain / Bone Bruise",
+    "date": "2026-12-20",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Rayan Rupert",
+    "status": "Doubtful",
+    "injury": "Personal Reasons",
+    "date": "2026-12-20",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Jabari Walker",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-20",
+    "prevStatus": "Out"
   }
 ]
