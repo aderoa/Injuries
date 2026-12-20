@@ -59112,5 +59112,13 @@
     "injury": "Right Toe Injury",
     "date": "2026-12-20",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Cameron Boozer",
+    "status": "Out",
+    "injury": "Right Medial Ankle Sprain",
+    "date": "2026-12-20",
+    "prevStatus": "Doubtful",
+    "eta": "4-6 weeks"
   }
 ]
