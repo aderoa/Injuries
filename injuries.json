@@ -59204,5 +59204,41 @@
     "injury": "Left Shoulder Strain",
     "date": "2026-12-20",
     "prevStatus": "Left Game"
+  },
+  {
+    "player": "Jalen Johnson",
+    "status": "Out",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-13",
+    "prevStatus": "Out",
+    "eta": "10-14 days"
+  },
+  {
+    "player": "Jalen Smith",
+    "status": "Out",
+    "injury": "Left Calf Strain",
+    "date": "2026-12-19",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Yanic Konan Niederhauser",
+    "status": "Out",
+    "injury": "Right Toe Injury Management",
+    "date": "2026-12-20",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Andrew Wiggins",
+    "status": "Out",
+    "injury": "Bilateral Back Spasms",
+    "date": "2026-12-20",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Landry Shamet",
+    "status": "Out",
+    "injury": "Right Calf Strain",
+    "date": "2026-12-18",
+    "prevStatus": "Out"
   }
 ]
