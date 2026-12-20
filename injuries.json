@@ -59070,5 +59070,12 @@
     "injury": "Left Pelvic Contusion",
     "date": "2026-12-20",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Jalen Duren",
+    "status": "Out",
+    "injury": "Right Hamstring Tightness / Soreness",
+    "date": "2026-12-20",
+    "prevStatus": "Questionable"
   }
 ]
