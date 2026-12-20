@@ -59007,5 +59007,40 @@
     "injury": "Left Hamstring Strain",
     "date": "2026-12-17",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Brandon Ingram",
+    "status": "Questionable",
+    "injury": "Head Contusion",
+    "date": "2026-12-19",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Isaiah Jackson",
+    "status": "Questionable",
+    "injury": "Head Contusion",
+    "date": "2026-12-19",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Yanic Konan Niederhauser",
+    "status": "Questionable",
+    "injury": "Right Toe Injury",
+    "date": "2026-12-19",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Zeke Nnaji",
+    "status": "Available",
+    "injury": "Not With Team",
+    "date": "2026-12-19",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Aaron Gordon",
+    "status": "Out",
+    "injury": "Returnto Competition Reconditioning",
+    "date": "2026-12-17",
+    "prevStatus": "Out"
   }
 ]
