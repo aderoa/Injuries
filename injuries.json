@@ -58964,5 +58964,12 @@
     "injury": "Right Knee Sprain",
     "date": "2026-12-19",
     "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Tobias Harris",
+    "status": "Out",
+    "injury": "Left Calf Injury Management",
+    "date": "2026-12-19",
+    "prevStatus": "Available"
   }
 ]
