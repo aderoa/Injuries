@@ -59472,5 +59472,26 @@
     "injury": "Personal Reasons",
     "date": "2026-12-21",
     "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Tobias Harris",
+    "status": "Available",
+    "injury": "Left Calf Injury Management",
+    "date": "2026-12-21",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Devin Vassell",
+    "status": "Out",
+    "injury": "Right Hip Tightness",
+    "date": "2026-12-21",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Victor Wembanyama",
+    "status": "Out",
+    "injury": "Rest",
+    "date": "2026-12-21",
+    "prevStatus": "Available"
   }
 ]
