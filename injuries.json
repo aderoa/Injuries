@@ -59571,5 +59571,19 @@
     "injury": "Right Adductor Injury Management",
     "date": "2026-12-21",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Collin Gillespie",
+    "status": "Doubtful",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-21",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Dillon Brooks",
+    "status": "Out",
+    "injury": "Left Knee Tendon Strain",
+    "date": "2026-12-20",
+    "prevStatus": "Out"
   }
 ]
