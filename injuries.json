@@ -59748,5 +59748,12 @@
     "injury": "Low Back Soreness",
     "date": "2026-12-21",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Terrence Shannon",
+    "status": "Available",
+    "injury": "Left Wrist Contusion",
+    "date": "2026-12-21",
+    "prevStatus": "Questionable"
   }
 ]
