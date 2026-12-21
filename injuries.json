@@ -59465,5 +59465,12 @@
     "injury": "Low Back Spasms",
     "date": "2026-12-21",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Rayan Rupert",
+    "status": "Out",
+    "injury": "Personal Reasons",
+    "date": "2026-12-21",
+    "prevStatus": "Doubtful"
   }
 ]
