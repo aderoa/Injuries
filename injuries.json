@@ -59557,5 +59557,19 @@
     "injury": "Right Knee Soreness",
     "date": "2026-12-21",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Nate Ament",
+    "status": "Available",
+    "injury": "Lumbar Spine Spasm",
+    "date": "2026-12-21",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Kyle Kuzma",
+    "status": "Out",
+    "injury": "Right Adductor Injury Management",
+    "date": "2026-12-21",
+    "prevStatus": "Available"
   }
 ]
