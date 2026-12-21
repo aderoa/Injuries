@@ -59451,5 +59451,12 @@
     "injury": "Low Back Soreness",
     "date": "2026-12-21",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Andrew Wiggins",
+    "status": "Questionable",
+    "injury": "Bilateral Back Spasms",
+    "date": "2026-12-21",
+    "prevStatus": "Out"
   }
 ]
