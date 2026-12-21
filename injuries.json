@@ -59741,5 +59741,12 @@
     "date": "2026-12-19",
     "prevStatus": "Out",
     "eta": "6-9 months"
+  },
+  {
+    "player": "Peyton Watson",
+    "status": "Out",
+    "injury": "Low Back Soreness",
+    "date": "2026-12-21",
+    "prevStatus": "Questionable"
   }
 ]
