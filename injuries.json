@@ -59493,5 +59493,33 @@
     "injury": "Rest",
     "date": "2026-12-21",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Mikel Brown",
+    "status": "Out",
+    "injury": "Back, Injury Management",
+    "date": "2026-12-21",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Egor Demin",
+    "status": "Probable",
+    "injury": "Right Hip Contusion",
+    "date": "2026-12-21",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Trey Murphy",
+    "status": "Out",
+    "injury": "Bilateral Patellar Tendinopathy",
+    "date": "2026-12-21",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Day'Ron Sharpe",
+    "status": "Doubtful",
+    "injury": "Right Hip Impingement",
+    "date": "2026-12-21",
+    "prevStatus": "Available"
   }
 ]
