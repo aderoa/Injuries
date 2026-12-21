@@ -59690,5 +59690,19 @@
     "injury": "Left Shoulder Inflammation / Soreness",
     "date": "2026-12-21",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Nicolas Claxton",
+    "status": "Available",
+    "injury": "Right Adductor / Groin Soreness / Tightness",
+    "date": "2026-12-21",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Noa Essengue",
+    "status": "Available",
+    "injury": "Left Pelvic Contusion",
+    "date": "2026-12-21",
+    "prevStatus": "Questionable"
   }
 ]
