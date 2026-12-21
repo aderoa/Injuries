@@ -59521,5 +59521,19 @@
     "injury": "Right Hip Impingement",
     "date": "2026-12-21",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Michael Porter",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-21",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Trendon Watford",
+    "status": "Questionable",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-21",
+    "prevStatus": "Out"
   }
 ]
