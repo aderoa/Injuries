@@ -59755,5 +59755,12 @@
     "injury": "Left Wrist Contusion",
     "date": "2026-12-21",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Collin Gillespie",
+    "status": "Out",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-21",
+    "prevStatus": "Doubtful"
   }
 ]
