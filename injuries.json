@@ -59535,5 +59535,12 @@
     "injury": "Right Ankle Sprain",
     "date": "2026-12-21",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Bones Hyland",
+    "status": "Out",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-21",
+    "prevStatus": "Questionable"
   }
 ]
