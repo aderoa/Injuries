@@ -59655,5 +59655,12 @@
     "injury": "Illness",
     "date": "2026-12-21",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Day'Ron Sharpe",
+    "status": "Out",
+    "injury": "Right Hip Impingement",
+    "date": "2026-12-21",
+    "prevStatus": "Doubtful"
   }
 ]
