@@ -59346,5 +59346,26 @@
     "injury": "Right Ankle Sprain",
     "date": "2026-12-20",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Javonte Green",
+    "status": "Available",
+    "injury": "Left Adductor Strain",
+    "date": "2026-12-20",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Paul Reed",
+    "status": "Available",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-20",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Tyler Herro",
+    "status": "Out",
+    "injury": "Lumbar Spine Spasm",
+    "date": "2026-12-20",
+    "prevStatus": "Questionable"
   }
 ]
