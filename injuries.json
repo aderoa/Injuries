@@ -59423,5 +59423,12 @@
     "injury": "Left Shoulder Inflammation / Soreness",
     "date": "2026-12-20",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Johnny Furphy",
+    "status": "Available",
+    "injury": "Return to Competition Reconditioning",
+    "date": "2026-12-20",
+    "prevStatus": "Questionable"
   }
 ]
