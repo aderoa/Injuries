@@ -59711,5 +59711,35 @@
     "injury": "Low Back Spasms",
     "date": "2026-12-21",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Dominick Barlow",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-21",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Jalen Duren",
+    "status": "Out",
+    "injury": "Right Hamstring Injury Management",
+    "date": "2026-12-20",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Chet Holmgren",
+    "status": "Out",
+    "injury": "Right Knee Injury Recovery",
+    "date": "2026-10-26",
+    "prevStatus": "Out",
+    "eta": "8-10 weeks"
+  },
+  {
+    "player": "Ajay Mitchell",
+    "status": "Out",
+    "injury": "Left Torn ACL / MCL",
+    "date": "2026-12-19",
+    "prevStatus": "Out",
+    "eta": "6-9 months"
   }
 ]
