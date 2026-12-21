@@ -59704,5 +59704,12 @@
     "injury": "Left Pelvic Contusion",
     "date": "2026-12-21",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jaylin Williams",
+    "status": "Questionable",
+    "injury": "Low Back Spasms",
+    "date": "2026-12-21",
+    "prevStatus": "Out"
   }
 ]
