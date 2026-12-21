@@ -59444,5 +59444,12 @@
     "injury": "Head Contusion",
     "date": "2026-12-20",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Peyton Watson",
+    "status": "Questionable",
+    "injury": "Low Back Soreness",
+    "date": "2026-12-21",
+    "prevStatus": "Available"
   }
 ]
