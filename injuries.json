@@ -59542,5 +59542,20 @@
     "injury": "Right Ankle Sprain",
     "date": "2026-12-21",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Cameron Boozer",
+    "status": "Questionable",
+    "injury": "Right Medial Ankle Sprain",
+    "date": "2026-12-21",
+    "prevStatus": "Out",
+    "eta": "4-6 weeks"
+  },
+  {
+    "player": "Isaiah Stewart",
+    "status": "Questionable",
+    "injury": "Right Knee Soreness",
+    "date": "2026-12-21",
+    "prevStatus": "Available"
   }
 ]
