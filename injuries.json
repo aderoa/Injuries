@@ -59388,5 +59388,40 @@
     "injury": "Right Pelvic Contusion",
     "date": "2026-12-20",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Luka Doncic",
+    "status": "Available",
+    "injury": "Right Calf Contusion",
+    "date": "2026-12-20",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Bronny James",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-20",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Adou Thiero",
+    "status": "Questionable",
+    "injury": "Left Orbital Contusion",
+    "date": "2026-12-20",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Matisse Thybulle",
+    "status": "Questionable",
+    "injury": "Right Knee Contusion / Bone Bruise",
+    "date": "2026-12-20",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Jrue Holiday",
+    "status": "Questionable",
+    "injury": "Left Shoulder Inflammation / Soreness",
+    "date": "2026-12-20",
+    "prevStatus": "Available"
   }
 ]
