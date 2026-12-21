@@ -59367,5 +59367,26 @@
     "injury": "Lumbar Spine Spasm",
     "date": "2026-12-20",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Stephen Curry",
+    "status": "Available",
+    "injury": "Right Elbow Injury Management",
+    "date": "2026-12-20",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "De'Anthony Melton",
+    "status": "Out",
+    "injury": "Left Knee Injury Management",
+    "date": "2026-12-20",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Gui Santos",
+    "status": "Available",
+    "injury": "Right Pelvic Contusion",
+    "date": "2026-12-20",
+    "prevStatus": "Probable"
   }
 ]
