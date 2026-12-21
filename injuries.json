@@ -59613,5 +59613,19 @@
     "injury": "Right Toe Injury Management",
     "date": "2026-12-21",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Johnny Furphy",
+    "status": "Questionable",
+    "injury": "Left Knee Injury Management",
+    "date": "2026-12-21",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "TJ McConnell",
+    "status": "Questionable",
+    "injury": "Left Hamstring Injury Management",
+    "date": "2026-12-21",
+    "prevStatus": "Available"
   }
 ]
