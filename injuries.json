@@ -59430,5 +59430,19 @@
     "injury": "Return to Competition Reconditioning",
     "date": "2026-12-20",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Brandon Ingram",
+    "status": "Available",
+    "injury": "Head Contusion",
+    "date": "2026-12-20",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Isaiah Jackson",
+    "status": "Available",
+    "injury": "Head Contusion",
+    "date": "2026-12-20",
+    "prevStatus": "Probable"
   }
 ]
