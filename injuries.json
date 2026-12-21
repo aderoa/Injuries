@@ -59662,5 +59662,19 @@
     "injury": "Right Hip Impingement",
     "date": "2026-12-21",
     "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Tre Johnson",
+    "status": "Questionable",
+    "injury": "Right Knee Contusion / Bone Bruise",
+    "date": "2026-12-21",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Will Riley",
+    "status": "Questionable",
+    "injury": "Right Toe Soreness",
+    "date": "2026-12-21",
+    "prevStatus": "Available"
   }
 ]
