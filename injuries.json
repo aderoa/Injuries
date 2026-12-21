@@ -59585,5 +59585,33 @@
     "injury": "Left Knee Tendon Strain",
     "date": "2026-12-20",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Darius Garland",
+    "status": "Out",
+    "injury": "Rest",
+    "date": "2026-12-21",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Aaron Gordon",
+    "status": "Available",
+    "injury": "Return to Competition Reconditioning",
+    "date": "2026-12-21",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Isaiah Jackson",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-12-21",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Yanic Konan Niederhauser",
+    "status": "Available",
+    "injury": "Right Toe Injury Management",
+    "date": "2026-12-21",
+    "prevStatus": "Out"
   }
 ]
