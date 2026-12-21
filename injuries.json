@@ -59627,5 +59627,26 @@
     "injury": "Left Hamstring Injury Management",
     "date": "2026-12-21",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Braden Smith",
+    "status": "Out",
+    "injury": "Right Shoulder Strain",
+    "date": "2026-12-21",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Adou Thiero",
+    "status": "Out",
+    "injury": "Left Orbital Contusion",
+    "date": "2026-12-21",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jakob Poeltl",
+    "status": "Questionable",
+    "injury": "Right Oblique Strain",
+    "date": "2026-12-21",
+    "prevStatus": "Out"
   }
 ]
