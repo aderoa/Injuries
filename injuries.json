@@ -59676,5 +59676,19 @@
     "injury": "Right Toe Soreness",
     "date": "2026-12-21",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Andrew Wiggins",
+    "status": "Available",
+    "injury": "Low Back Spasms",
+    "date": "2026-12-21",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jrue Holiday",
+    "status": "Available",
+    "injury": "Left Shoulder Inflammation / Soreness",
+    "date": "2026-12-21",
+    "prevStatus": "Questionable"
   }
 ]
