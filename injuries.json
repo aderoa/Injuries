@@ -59819,5 +59819,40 @@
     "injury": "Right Knee Soreness",
     "date": "2026-12-21",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Stephen Curry",
+    "status": "Questionable",
+    "injury": "Right Elbow Injury Management",
+    "date": "2026-12-21",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Draymond Green",
+    "status": "Questionable",
+    "injury": "Left Abdominal Injury Management",
+    "date": "2026-12-21",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Al Horford",
+    "status": "Questionable",
+    "injury": "Bilateral Low Back Injury Management",
+    "date": "2026-12-21",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Gary Payton II",
+    "status": "Questionable",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-21",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "De'Anthony Melton",
+    "status": "Questionable",
+    "injury": "Left Knee Injury Management",
+    "date": "2026-12-21",
+    "prevStatus": "Out"
   }
 ]
