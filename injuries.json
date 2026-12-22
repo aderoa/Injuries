@@ -59854,5 +59854,12 @@
     "injury": "Left Knee Injury Management",
     "date": "2026-12-21",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Matisse Thybulle",
+    "status": "Available",
+    "injury": "Right Knee Contusion / Bone Bruise",
+    "date": "2026-12-21",
+    "prevStatus": "Questionable"
   }
 ]
