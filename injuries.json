@@ -59896,5 +59896,12 @@
     "injury": "Left Knee Injury",
     "date": "2026-12-21",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Jaylen Wells",
+    "status": "Left Game",
+    "injury": "Neck Injury",
+    "date": "2026-12-21",
+    "prevStatus": "Available"
   }
 ]
