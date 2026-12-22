@@ -59805,5 +59805,12 @@
     "injury": "Right Ankle Sprain",
     "date": "2026-12-21",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Cameron Boozer",
+    "status": "Available",
+    "injury": "Right Medial Ankle Sprain",
+    "date": "2026-12-21",
+    "prevStatus": "Questionable"
   }
 ]
