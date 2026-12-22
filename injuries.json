@@ -59769,5 +59769,27 @@
     "injury": "Right Hip Contusion",
     "date": "2026-12-21",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Tarik Biberovic",
+    "status": "Doubtful",
+    "injury": "Right Heel Bursitis",
+    "date": "2026-12-21",
+    "prevStatus": "Out",
+    "eta": "Day-to-day"
+  },
+  {
+    "player": "Sergio De Larrea",
+    "status": "Probable",
+    "injury": "Right Knee Sprain",
+    "date": "2026-12-21",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Naji Marshall",
+    "status": "Questionable",
+    "injury": "Right Shoulder Stinger",
+    "date": "2026-12-21",
+    "prevStatus": "Available"
   }
 ]
