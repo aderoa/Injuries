@@ -59762,5 +59762,12 @@
     "injury": "Right Ankle Sprain",
     "date": "2026-12-21",
     "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Egor Demin",
+    "status": "Available",
+    "injury": "Right Hip Contusion",
+    "date": "2026-12-21",
+    "prevStatus": "Probable"
   }
 ]
