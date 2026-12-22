@@ -59889,5 +59889,12 @@
     "injury": "Nose Contusion",
     "date": "2026-12-21",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Robert Williams",
+    "status": "Left Game",
+    "injury": "Left Knee Injury",
+    "date": "2026-12-21",
+    "prevStatus": "Available"
   }
 ]
