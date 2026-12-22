@@ -59961,5 +59961,26 @@
     "injury": "Bilateral Low Back Injury Management",
     "date": "2026-12-22",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Devin Vassell",
+    "status": "Available",
+    "injury": "Right Hip Tightness",
+    "date": "2026-12-22",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Victor Wembanyama",
+    "status": "Available",
+    "injury": "Rest",
+    "date": "2026-12-22",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Will Riley",
+    "status": "Available",
+    "injury": "Right Toe Soreness",
+    "date": "2026-12-22",
+    "prevStatus": "Questionable"
   }
 ]
