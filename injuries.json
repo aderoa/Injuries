@@ -59982,5 +59982,33 @@
     "injury": "Right Toe Soreness",
     "date": "2026-12-22",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Steven Adams",
+    "status": "Available",
+    "injury": "Low Back Spasms",
+    "date": "2026-12-22",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Tari Eason",
+    "status": "Questionable",
+    "injury": "Right Big Toe Inflammation",
+    "date": "2026-12-22",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Marcus Smart",
+    "status": "Questionable",
+    "injury": "Low Back Tightness",
+    "date": "2026-12-22",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Jabari Smith",
+    "status": "Out",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-22",
+    "prevStatus": "Left Game"
   }
 ]
