@@ -59791,5 +59791,19 @@
     "injury": "Right Shoulder Stinger",
     "date": "2026-12-21",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Michael Porter",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-21",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Trendon Watford",
+    "status": "Available",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-21",
+    "prevStatus": "Questionable"
   }
 ]
