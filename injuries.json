@@ -59882,5 +59882,12 @@
     "injury": "Left Hamstring Strain",
     "date": "2026-12-21",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Ja Morant",
+    "status": "Left Game",
+    "injury": "Nose Contusion",
+    "date": "2026-12-21",
+    "prevStatus": "Available"
   }
 ]
