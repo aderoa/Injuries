@@ -60010,5 +60010,12 @@
     "injury": "Right Ankle Sprain",
     "date": "2026-12-22",
     "prevStatus": "Left Game"
+  },
+  {
+    "player": "Neemias Queta",
+    "status": "Probable",
+    "injury": "Right Knee Contusion / Bone Bruise",
+    "date": "2026-12-22",
+    "prevStatus": "Out"
   }
 ]
