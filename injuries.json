@@ -59861,5 +59861,19 @@
     "injury": "Right Knee Contusion / Bone Bruise",
     "date": "2026-12-21",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Johnny Furphy",
+    "status": "Available",
+    "injury": "Left Knee Injury Management",
+    "date": "2026-12-21",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "TJ McConnell",
+    "status": "Out",
+    "injury": "Left Hamstring Injury Management",
+    "date": "2026-12-21",
+    "prevStatus": "Questionable"
   }
 ]
