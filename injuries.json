@@ -59875,5 +59875,12 @@
     "injury": "Left Hamstring Injury Management",
     "date": "2026-12-21",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Ja Morant",
+    "status": "Left Game",
+    "injury": "Left Hamstring Strain",
+    "date": "2026-12-21",
+    "prevStatus": "Available"
   }
 ]
