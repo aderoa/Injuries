@@ -60143,5 +60143,19 @@
     "injury": "Low Back Spasms",
     "date": "2026-12-22",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "LeBron James",
+    "status": "Out",
+    "injury": "Low Back / Sciatica Management",
+    "date": "2026-12-22",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Rayan Rupert",
+    "status": "Doubtful",
+    "injury": "Personal Reasons",
+    "date": "2026-12-22",
+    "prevStatus": "Out"
   }
 ]
