@@ -60490,5 +60490,19 @@
     "date": "2026-12-23",
     "prevStatus": "Out",
     "eta": "Day-to-day"
+  },
+  {
+    "player": "Tobi Lawal",
+    "status": "Out",
+    "injury": "Right Ankle Impingement",
+    "date": "2026-12-23",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Naji Marshall",
+    "status": "Questionable",
+    "injury": "Right Shoulder Stinger",
+    "date": "2026-12-23",
+    "prevStatus": "Available"
   }
 ]
