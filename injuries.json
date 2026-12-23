@@ -60333,5 +60333,12 @@
     "injury": "Left Knee Injury Management",
     "date": "2026-12-22",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Day'Ron Sharpe",
+    "status": "Available",
+    "injury": "Right Hip Impingement",
+    "date": "2026-12-23",
+    "prevStatus": "Questionable"
   }
 ]
