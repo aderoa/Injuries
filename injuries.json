@@ -60439,5 +60439,12 @@
     "injury": "Neck Soreness",
     "date": "2026-12-23",
     "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Tyler Herro",
+    "status": "Out",
+    "injury": "Lumbar Spine Spasm",
+    "date": "2026-12-23",
+    "prevStatus": "Questionable"
   }
 ]
