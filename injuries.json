@@ -60122,5 +60122,26 @@
     "injury": "Left Wrist Contusion",
     "date": "2026-12-22",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Karlo Matkovic",
+    "status": "Questionable",
+    "injury": "Left Achilles Tendinitis",
+    "date": "2026-12-22",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Jalen Brunson",
+    "status": "Questionable",
+    "injury": "Left Wrist Soreness",
+    "date": "2026-12-22",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Jaylin Williams",
+    "status": "Out",
+    "injury": "Low Back Spasms",
+    "date": "2026-12-22",
+    "prevStatus": "Questionable"
   }
 ]
