@@ -60087,5 +60087,26 @@
     "injury": "Neck Injury",
     "date": "2026-12-22",
     "prevStatus": "Left Game"
+  },
+  {
+    "player": "Nate Ament",
+    "status": "Questionable",
+    "injury": "Lumbar Spine Spasm",
+    "date": "2026-12-22",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Tyler Herro",
+    "status": "Questionable",
+    "injury": "Lumbar Spine Spasm",
+    "date": "2026-12-22",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Kyle Kuzma",
+    "status": "Available",
+    "injury": "Right Adductor Injury Management",
+    "date": "2026-12-22",
+    "prevStatus": "Out"
   }
 ]
