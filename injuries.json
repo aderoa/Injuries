@@ -60171,5 +60171,19 @@
     "injury": "Right Ankle Sprain",
     "date": "2026-12-22",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Ja Morant",
+    "status": "Doubtful",
+    "injury": "Nose Contusion",
+    "date": "2026-12-22",
+    "prevStatus": "Left Game"
+  },
+  {
+    "player": "Robert Williams",
+    "status": "Questionable",
+    "injury": "Left Knee Injury",
+    "date": "2026-12-22",
+    "prevStatus": "Left Game"
   }
 ]
