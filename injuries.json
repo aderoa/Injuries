@@ -60404,5 +60404,19 @@
     "injury": "Concussion",
     "date": "2026-12-23",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Rayan Rupert",
+    "status": "Probable",
+    "injury": "Personal Reasons",
+    "date": "2026-12-23",
+    "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Anthony Davis",
+    "status": "Questionable",
+    "injury": "Midback Soreness",
+    "date": "2026-12-23",
+    "prevStatus": "Available"
   }
 ]
