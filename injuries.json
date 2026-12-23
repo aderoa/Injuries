@@ -60560,5 +60560,12 @@
     "injury": "Personal Reasons",
     "date": "2026-12-23",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Jalen Brunson",
+    "status": "Available",
+    "injury": "Left Wrist Soreness",
+    "date": "2026-12-23",
+    "prevStatus": "Questionable"
   }
 ]
