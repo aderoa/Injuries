@@ -60059,5 +60059,19 @@
     "injury": "Low Back Soreness",
     "date": "2026-12-22",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Braden Smith",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-22",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Ivica Zubac",
+    "status": "Questionable",
+    "injury": "Left Ankle Soreness",
+    "date": "2026-12-22",
+    "prevStatus": "Available"
   }
 ]
