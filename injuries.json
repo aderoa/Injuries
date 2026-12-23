@@ -60108,5 +60108,19 @@
     "injury": "Right Adductor Injury Management",
     "date": "2026-12-22",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Bones Hyland",
+    "status": "Questionable",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-22",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Terrence Shannon",
+    "status": "Questionable",
+    "injury": "Left Wrist Contusion",
+    "date": "2026-12-22",
+    "prevStatus": "Available"
   }
 ]
