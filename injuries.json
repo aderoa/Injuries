@@ -60347,5 +60347,27 @@
     "injury": "Wisdom Teeth Extraction",
     "date": "2026-12-23",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Noa Essengue",
+    "status": "Doubtful",
+    "injury": "Left Hip Contusion",
+    "date": "2026-12-23",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Patrick Williams",
+    "status": "Questionable",
+    "injury": "Right Hamstring Tightness / Soreness",
+    "date": "2026-12-23",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Caleb Wilson",
+    "status": "Out",
+    "injury": "Right Metacarpal Fracture",
+    "date": "2026-12-23",
+    "prevStatus": "Doubtful",
+    "eta": "4-6 week"
   }
 ]
