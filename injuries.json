@@ -60425,5 +60425,19 @@
     "injury": "Mid Back Soreness",
     "date": "2026-12-23",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Kelly Oubre",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-23",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Jaylen Wells",
+    "status": "Questionable",
+    "injury": "Neck Soreness",
+    "date": "2026-12-23",
+    "prevStatus": "Doubtful"
   }
 ]
