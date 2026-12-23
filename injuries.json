@@ -60340,5 +60340,12 @@
     "injury": "Right Hip Impingement",
     "date": "2026-12-23",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Amari Williams",
+    "status": "Out",
+    "injury": "Wisdom Teeth Extraction",
+    "date": "2026-12-23",
+    "prevStatus": "Available"
   }
 ]
