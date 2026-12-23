@@ -60467,5 +60467,20 @@
     "injury": "Right Oblique Strain",
     "date": "2026-12-23",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Ajay Mitchell",
+    "status": "Out",
+    "injury": "Left Knee / Torn ACL - MCL",
+    "date": "2026-12-19",
+    "prevStatus": "Out",
+    "eta": "6-9 months"
+  },
+  {
+    "player": "Jaylin Williams",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-12-22",
+    "prevStatus": "Out"
   }
 ]
