@@ -60017,5 +60017,26 @@
     "injury": "Right Knee Contusion / Bone Bruise",
     "date": "2026-12-22",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Mikel Brown",
+    "status": "Available",
+    "injury": "Back, Injury Management",
+    "date": "2026-12-22",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Trey Murphy",
+    "status": "Available",
+    "injury": "Bilateral Patellar Tendinopathy",
+    "date": "2026-12-22",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Day'Ron Sharpe",
+    "status": "Questionable",
+    "injury": "Right Hip Impingement",
+    "date": "2026-12-22",
+    "prevStatus": "Out"
   }
 ]
