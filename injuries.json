@@ -60312,5 +60312,26 @@
     "injury": "Left Ankle Sprain",
     "date": "2026-12-22",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Sergio De Larrea",
+    "status": "Available",
+    "injury": "Right Knee Sprain",
+    "date": "2026-12-22",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Naji Marshall",
+    "status": "Available",
+    "injury": "Right Shoulder Stinger",
+    "date": "2026-12-22",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "De'Anthony Melton",
+    "status": "Out",
+    "injury": "Left Knee Injury Management",
+    "date": "2026-12-22",
+    "prevStatus": "Questionable"
   }
 ]
