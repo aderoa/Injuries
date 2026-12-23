@@ -60446,5 +60446,12 @@
     "injury": "Lumbar Spine Spasm",
     "date": "2026-12-23",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Ja Morant",
+    "status": "Out",
+    "injury": "Nasal Fracture",
+    "date": "2026-12-23",
+    "prevStatus": "Doubtful"
   }
 ]
