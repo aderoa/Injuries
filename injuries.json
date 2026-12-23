@@ -60038,5 +60038,12 @@
     "injury": "Right Hip Impingement",
     "date": "2026-12-22",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Moussa Diabate",
+    "status": "Out",
+    "injury": "Concussion - Like Symptoms",
+    "date": "2026-12-22",
+    "prevStatus": "Available"
   }
 ]
