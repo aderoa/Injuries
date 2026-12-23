@@ -60242,5 +60242,12 @@
     "injury": "Left Hamstring Injury Management",
     "date": "2026-12-22",
     "prevStatus": "Out"
+  },
+  {
+    "player": "John Collins",
+    "status": "Available",
+    "injury": "Right Hamstring Tightness / Soreness",
+    "date": "2026-12-22",
+    "prevStatus": "Questionable"
   }
 ]
