@@ -60369,5 +60369,19 @@
     "date": "2026-12-23",
     "prevStatus": "Doubtful",
     "eta": "4-6 week"
+  },
+  {
+    "player": "Jaylon Tyson",
+    "status": "Out",
+    "injury": "Right Ankle Injury Management",
+    "date": "2026-12-23",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Terrence Shannon",
+    "status": "Out",
+    "injury": "Left Wrist Contusion",
+    "date": "2026-12-23",
+    "prevStatus": "Questionable"
   }
 ]
