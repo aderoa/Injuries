@@ -60482,5 +60482,13 @@
     "injury": "Illness",
     "date": "2026-12-22",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Tarik Biberovic",
+    "status": "Questionable",
+    "injury": "Right Heel Bursitis",
+    "date": "2026-12-23",
+    "prevStatus": "Out",
+    "eta": "Day-to-day"
   }
 ]
