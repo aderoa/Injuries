@@ -60305,5 +60305,12 @@
     "injury": "Left Thigh Soreness",
     "date": "2026-12-22",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Gary Payton II",
+    "status": "Available",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-22",
+    "prevStatus": "Questionable"
   }
 ]
