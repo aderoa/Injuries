@@ -60157,5 +60157,19 @@
     "injury": "Personal Reasons",
     "date": "2026-12-22",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Miles Bridges",
+    "status": "Questionable",
+    "injury": "Left Foot / Ankle Sprain",
+    "date": "2026-12-22",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Collin Gillespie",
+    "status": "Questionable",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-22",
+    "prevStatus": "Out"
   }
 ]
