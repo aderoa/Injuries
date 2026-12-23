@@ -60383,5 +60383,19 @@
     "injury": "Left Wrist Contusion",
     "date": "2026-12-23",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Karlo Matkovic",
+    "status": "Out",
+    "injury": "Left Achilles Tendinitis",
+    "date": "2026-12-23",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Zion Williamson",
+    "status": "Out",
+    "injury": "Personal Reasons",
+    "date": "2026-12-23",
+    "prevStatus": "Available"
   }
 ]
