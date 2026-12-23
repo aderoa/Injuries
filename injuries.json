@@ -60073,5 +60073,19 @@
     "injury": "Left Ankle Soreness",
     "date": "2026-12-22",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Cedric Coward",
+    "status": "Questionable",
+    "injury": "Neck Soreness",
+    "date": "2026-12-22",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Jaylen Wells",
+    "status": "Doubtful",
+    "injury": "Neck Injury",
+    "date": "2026-12-22",
+    "prevStatus": "Left Game"
   }
 ]
