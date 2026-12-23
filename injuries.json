@@ -60249,5 +60249,26 @@
     "injury": "Right Hamstring Tightness / Soreness",
     "date": "2026-12-22",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Charles Bassey",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-22",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Darius Garland",
+    "status": "Available",
+    "injury": "Rest",
+    "date": "2026-12-22",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Keaton Wagler",
+    "status": "Out",
+    "injury": "Left Adductor / Groin Soreness / Tightness",
+    "date": "2026-12-22",
+    "prevStatus": "Available"
   }
 ]
