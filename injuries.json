@@ -60397,5 +60397,12 @@
     "injury": "Personal Reasons",
     "date": "2026-12-23",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Jase Richardson",
+    "status": "Out",
+    "injury": "Concussion",
+    "date": "2026-12-23",
+    "prevStatus": "Available"
   }
 ]
