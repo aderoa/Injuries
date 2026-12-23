@@ -60532,5 +60532,26 @@
     "injury": "Bilateral Low Back Injury Management",
     "date": "2026-12-23",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Leaky Black",
+    "status": "Out",
+    "injury": "Left Ankle Soreness",
+    "date": "2026-12-23",
+    "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Daeqwon Plowden",
+    "status": "Available",
+    "injury": "Left Shoulder Inflammation / Soreness",
+    "date": "2026-12-23",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Domantas Sabonis",
+    "status": "Available",
+    "injury": "Left Thigh Soreness",
+    "date": "2026-12-23",
+    "prevStatus": "Questionable"
   }
 ]
