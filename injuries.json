@@ -60553,5 +60553,12 @@
     "injury": "Left Thigh Soreness",
     "date": "2026-12-23",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Rayan Rupert",
+    "status": "Available",
+    "injury": "Personal Reasons",
+    "date": "2026-12-23",
+    "prevStatus": "Probable"
   }
 ]
