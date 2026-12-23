@@ -60270,5 +60270,33 @@
     "injury": "Left Adductor / Groin Soreness / Tightness",
     "date": "2026-12-22",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Adou Thiero",
+    "status": "Questionable",
+    "injury": "Left Orbital Contusion",
+    "date": "2026-12-22",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Leaky Black",
+    "status": "Doubtful",
+    "injury": "Left Ankle Soreness",
+    "date": "2026-12-22",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Daeqwon Plowden",
+    "status": "Questionable",
+    "injury": "Left Shoulder Inflammation / Soreness",
+    "date": "2026-12-22",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Domantas Sabonis",
+    "status": "Questionable",
+    "injury": "Left Left Thigh Soreness",
+    "date": "2026-12-22",
+    "prevStatus": "Available"
   }
 ]
