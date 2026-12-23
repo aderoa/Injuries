@@ -60504,5 +60504,33 @@
     "injury": "Right Shoulder Stinger",
     "date": "2026-12-23",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Charles Bassey",
+    "status": "Probable",
+    "injury": "Illness",
+    "date": "2026-12-23",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Stephen Curry",
+    "status": "Questionable",
+    "injury": "Right Elbow Injury Management",
+    "date": "2026-12-23",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Draymond Green",
+    "status": "Questionable",
+    "injury": "Left Abdominal Injury Management",
+    "date": "2026-12-23",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Al Horford",
+    "status": "Available",
+    "injury": "Bilateral Low Back Injury Management",
+    "date": "2026-12-23",
+    "prevStatus": "Out"
   }
 ]
