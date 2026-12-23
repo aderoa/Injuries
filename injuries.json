@@ -60045,5 +60045,19 @@
     "injury": "Concussion - Like Symptoms",
     "date": "2026-12-22",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Jaylon Tyson",
+    "status": "Questionable",
+    "injury": "Right Ankle Injury Management",
+    "date": "2026-12-22",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Peyton Watson",
+    "status": "Questionable",
+    "injury": "Low Back Soreness",
+    "date": "2026-12-22",
+    "prevStatus": "Out"
   }
 ]
