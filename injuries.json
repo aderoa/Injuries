@@ -60785,5 +60785,12 @@
     "injury": "Left Ankle Sprain",
     "date": "2026-12-23",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Luka Doncic",
+    "status": "Left Game",
+    "injury": "Right Calf Contusion",
+    "date": "2026-12-23",
+    "prevStatus": "Available"
   }
 ]
