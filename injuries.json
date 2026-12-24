@@ -60799,5 +60799,27 @@
     "injury": "Head Injury",
     "date": "2026-12-23",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Donte DiVincenzo",
+    "status": "Questionable",
+    "injury": "Right Achilles Tendon Repair / Surgery",
+    "date": "2026-12-24",
+    "prevStatus": "Out",
+    "eta": "12 months"
+  },
+  {
+    "player": "Bones Hyland",
+    "status": "Out",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-24",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Jonathan Kuminga",
+    "status": "Questionable",
+    "injury": "Right Foot / Heel Injury Management",
+    "date": "2026-12-24",
+    "prevStatus": "Available"
   }
 ]
