@@ -60595,5 +60595,19 @@
     "injury": "Low Back Soreness",
     "date": "2026-12-23",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Tari Eason",
+    "status": "Available",
+    "injury": "Right Big Toe Inflammation",
+    "date": "2026-12-23",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Marcus Smart",
+    "status": "Available",
+    "injury": "Low Back Tightness",
+    "date": "2026-12-23",
+    "prevStatus": "Questionable"
   }
 ]
