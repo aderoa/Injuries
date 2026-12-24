@@ -60665,5 +60665,33 @@
     "injury": "Mid Back Soreness",
     "date": "2026-12-23",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Johnny Furphy",
+    "status": "Available",
+    "injury": "Left Knee Injury Management",
+    "date": "2026-12-23",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "TJ McConnell",
+    "status": "Available",
+    "injury": "Left Hamstring Injury Management",
+    "date": "2026-12-23",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Kelly Oubre",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-23",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Ivica Zubac",
+    "status": "Available",
+    "injury": "Left Ankle Soreness",
+    "date": "2026-12-23",
+    "prevStatus": "Questionable"
   }
 ]
