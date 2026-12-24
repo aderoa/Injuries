@@ -60792,5 +60792,12 @@
     "injury": "Right Calf Contusion",
     "date": "2026-12-23",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Yanic Konan Niederhauser",
+    "status": "Left Game",
+    "injury": "Head Injury",
+    "date": "2026-12-23",
+    "prevStatus": "Available"
   }
 ]
