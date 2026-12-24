@@ -60835,5 +60835,12 @@
     "injury": "Left Ankle Sprain",
     "date": "2026-12-24",
     "prevStatus": "Out"
+  },
+  {
+    "player": "DeMar DeRozan",
+    "status": "Out",
+    "injury": "Not With Team",
+    "date": "2026-12-24",
+    "prevStatus": "Available"
   }
 ]
