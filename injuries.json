@@ -60609,5 +60609,19 @@
     "injury": "Low Back Tightness",
     "date": "2026-12-23",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Cedric Coward",
+    "status": "Available",
+    "injury": "Neck Soreness",
+    "date": "2026-12-23",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jaylen Wells",
+    "status": "Available",
+    "injury": "Neck Soreness",
+    "date": "2026-12-23",
+    "prevStatus": "Questionable"
   }
 ]
