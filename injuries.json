@@ -60771,5 +60771,12 @@
     "injury": "Left Abdominal Injury Management",
     "date": "2026-12-23",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Darius Garland",
+    "status": "Left Game",
+    "injury": "Rest",
+    "date": "2026-12-23",
+    "prevStatus": "Available"
   }
 ]
