@@ -60588,5 +60588,12 @@
     "injury": "Right Hamstring Tightness / Soreness",
     "date": "2026-12-23",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Peyton Watson",
+    "status": "Available",
+    "injury": "Low Back Soreness",
+    "date": "2026-12-23",
+    "prevStatus": "Questionable"
   }
 ]
