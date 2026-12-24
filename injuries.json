@@ -60714,5 +60714,12 @@
     "injury": "Right Ankle Sprain",
     "date": "2026-12-23",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Grayson Allen",
+    "status": "Left Game",
+    "injury": "Concussion Protocol",
+    "date": "2026-12-23",
+    "prevStatus": "Available"
   }
 ]
