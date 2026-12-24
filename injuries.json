@@ -60700,5 +60700,19 @@
     "injury": "Left Orbital Contusion",
     "date": "2026-12-23",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Miles Bridges",
+    "status": "Available",
+    "injury": "Left Foot / Ankle Sprain",
+    "date": "2026-12-23",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Collin Gillespie",
+    "status": "Out",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-23",
+    "prevStatus": "Questionable"
   }
 ]
