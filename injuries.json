@@ -60728,5 +60728,12 @@
     "injury": "Right Knee Injury",
     "date": "2026-12-23",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Coby White",
+    "status": "Left Game",
+    "injury": "Left Groin Injury",
+    "date": "2026-12-23",
+    "prevStatus": "Available"
   }
 ]
