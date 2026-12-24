@@ -60721,5 +60721,12 @@
     "injury": "Concussion Protocol",
     "date": "2026-12-23",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Grayson Allen",
+    "status": "Left Game",
+    "injury": "Right Knee Injury",
+    "date": "2026-12-23",
+    "prevStatus": "Available"
   }
 ]
