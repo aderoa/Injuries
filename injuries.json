@@ -60637,5 +60637,12 @@
     "injury": "Right Ankle Sprain",
     "date": "2026-12-23",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Robert Williams",
+    "status": "Available",
+    "injury": "Left Knee Soreness",
+    "date": "2026-12-23",
+    "prevStatus": "Questionable"
   }
 ]
