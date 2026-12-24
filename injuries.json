@@ -60750,5 +60750,26 @@
     "injury": "Right Shoulder Stinger",
     "date": "2026-12-23",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Charles Bassey",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-23",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Stephen Curry",
+    "status": "Available",
+    "injury": "Right Elbow Injury Management",
+    "date": "2026-12-23",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Draymond Green",
+    "status": "Available",
+    "injury": "Left Abdominal Injury Management",
+    "date": "2026-12-23",
+    "prevStatus": "Questionable"
   }
 ]
