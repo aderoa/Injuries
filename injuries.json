@@ -60630,5 +60630,12 @@
     "injury": "Lumbar Spine Spasm",
     "date": "2026-12-23",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Bones Hyland",
+    "status": "Available",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-23",
+    "prevStatus": "Questionable"
   }
 ]
