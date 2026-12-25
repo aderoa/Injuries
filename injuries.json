@@ -60856,5 +60856,19 @@
     "injury": "Left Abdominal Injury Management",
     "date": "2026-12-24",
     "prevStatus": "Available"
+  },
+  {
+    "player": "DeMar DeRozan",
+    "status": "Out",
+    "injury": "Personal Reasons",
+    "date": "2026-12-24",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Spencer Jones",
+    "status": "Out",
+    "injury": "Left Thumb Sprain",
+    "date": "2026-12-24",
+    "prevStatus": "Available"
   }
 ]
