@@ -60919,5 +60919,12 @@
     "injury": "Right Hamstring Tightness / Soreness",
     "date": "2026-12-25",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Rui Hachimura",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-12-25",
+    "prevStatus": "Available"
   }
 ]
