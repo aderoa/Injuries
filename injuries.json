@@ -60940,5 +60940,19 @@
     "injury": "Concussion",
     "date": "2026-12-25",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Grayson Allen",
+    "status": "Questionable",
+    "injury": "Right Knee Injury",
+    "date": "2026-12-25",
+    "prevStatus": "Left Game"
+  },
+  {
+    "player": "Coby White",
+    "status": "Out",
+    "injury": "Left Groin Injury",
+    "date": "2026-12-25",
+    "prevStatus": "Left Game"
   }
 ]
