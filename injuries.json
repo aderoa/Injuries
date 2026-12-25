@@ -60912,5 +60912,12 @@
     "injury": "Right Foot / Heel Injury Management",
     "date": "2026-12-25",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Adem Bona",
+    "status": "Available",
+    "injury": "Right Hamstring Tightness / Soreness",
+    "date": "2026-12-25",
+    "prevStatus": "Probable"
   }
 ]
