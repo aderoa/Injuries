@@ -61026,5 +61026,19 @@
     "injury": "Personal Reasons",
     "date": "2026-12-25",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Collin Gillespie",
+    "status": "Questionable",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-25",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Ja Morant",
+    "status": "Available",
+    "injury": "Nasal Fracture",
+    "date": "2026-12-25",
+    "prevStatus": "Out"
   }
 ]
