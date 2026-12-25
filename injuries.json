@@ -60842,5 +60842,19 @@
     "injury": "Not With Team",
     "date": "2026-12-24",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Stephen Curry",
+    "status": "Questionable",
+    "injury": "Right Elbow Injury Management",
+    "date": "2026-12-24",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Draymond Green",
+    "status": "Probable",
+    "injury": "Left Abdominal Injury Management",
+    "date": "2026-12-24",
+    "prevStatus": "Available"
   }
 ]
