@@ -60954,5 +60954,77 @@
     "injury": "Left Groin Injury",
     "date": "2026-12-25",
     "prevStatus": "Left Game"
+  },
+  {
+    "player": "Noa Essengue",
+    "status": "Questionable",
+    "injury": "Left Hip Contusion",
+    "date": "2026-12-25",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Patrick Williams",
+    "status": "Questionable",
+    "injury": "Right Hamstring Tightness / Soreness",
+    "date": "2026-12-25",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Caleb Wilson",
+    "status": "Questionable",
+    "injury": "Right Metacarpal Fracture",
+    "date": "2026-12-25",
+    "prevStatus": "Out",
+    "eta": "4-6 week"
+  },
+  {
+    "player": "Tarik Biberovic",
+    "status": "Questionable",
+    "injury": "Right Heel Bursitis",
+    "date": "2026-12-25",
+    "prevStatus": "Out",
+    "eta": "Day-to-day"
+  },
+  {
+    "player": "Tobi Lawal",
+    "status": "Questionable",
+    "injury": "Right Ankle Impingement",
+    "date": "2026-12-25",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Naji Marshall",
+    "status": "Questionable",
+    "injury": "Right Shoulder Stinger",
+    "date": "2026-12-25",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Donte DiVincenzo",
+    "status": "Available",
+    "injury": "Right Achilles Tendon Repair / Surgery",
+    "date": "2026-12-25",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Bennedict Mathurin",
+    "status": "Questionable",
+    "injury": "Left Plantar Fasciitis",
+    "date": "2026-12-25",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Karlo Matkovic",
+    "status": "Questionable",
+    "injury": "Left Achilles Tendinitis",
+    "date": "2026-12-25",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Zion Williamson",
+    "status": "Available",
+    "injury": "Personal Reasons",
+    "date": "2026-12-25",
+    "prevStatus": "Out"
   }
 ]
