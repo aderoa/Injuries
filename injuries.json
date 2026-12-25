@@ -60891,5 +60891,12 @@
     "injury": "Right Calf Contusion",
     "date": "2026-12-24",
     "prevStatus": "Left Game"
+  },
+  {
+    "player": "Luka Doncic",
+    "status": "Out",
+    "injury": "Right Quadriceps Contusion",
+    "date": "2026-12-24",
+    "prevStatus": "Out"
   }
 ]
