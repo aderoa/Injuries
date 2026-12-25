@@ -61068,5 +61068,26 @@
     "injury": "Right Groin Soreness",
     "date": "2026-12-25",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Grayson Allen",
+    "status": "Questionable",
+    "injury": "Right Knee Inflammation",
+    "date": "2026-12-25",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Coby White",
+    "status": "Out",
+    "injury": "Left Groin Strain",
+    "date": "2026-12-25",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Jase Richardson",
+    "status": "Questionable",
+    "injury": "Concussion Protocol",
+    "date": "2026-12-25",
+    "prevStatus": "Questionable"
   }
 ]
