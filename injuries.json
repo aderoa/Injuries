@@ -60870,5 +60870,19 @@
     "injury": "Left Thumb Sprain",
     "date": "2026-12-24",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Adem Bona",
+    "status": "Probable",
+    "injury": "Right Hamstring Tightness / Soreness",
+    "date": "2026-12-24",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "LeBron James",
+    "status": "Probable",
+    "injury": "Low Back / Sciatica Management",
+    "date": "2026-12-24",
+    "prevStatus": "Out"
   }
 ]
