@@ -60933,5 +60933,12 @@
     "injury": "Low Back / Sciatica Management",
     "date": "2026-12-25",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Jase Richardson",
+    "status": "Questionable",
+    "injury": "Concussion",
+    "date": "2026-12-25",
+    "prevStatus": "Out"
   }
 ]
