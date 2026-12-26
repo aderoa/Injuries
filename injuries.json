@@ -61259,5 +61259,26 @@
     "injury": "Right Calf Strain",
     "date": "2026-12-26",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Nate Ament",
+    "status": "Available",
+    "injury": "Lumbar Spine Spasm",
+    "date": "2026-12-26",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Ousmane Dieng",
+    "status": "Out",
+    "injury": "Left Finger Fracture Injury Management",
+    "date": "2026-12-26",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Tyler Herro",
+    "status": "Available",
+    "injury": "Lumbar Spine Spasm",
+    "date": "2026-12-26",
+    "prevStatus": "Out"
   }
 ]
