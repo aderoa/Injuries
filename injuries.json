@@ -61203,5 +61203,19 @@
     "injury": "Right Shoulder Stinger",
     "date": "2026-12-26",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Bennedict Mathurin",
+    "status": "Available",
+    "injury": "Left Plantar Fasciitis",
+    "date": "2026-12-26",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Karlo Matkovic",
+    "status": "Available",
+    "injury": "Left Achilles Tendinitis",
+    "date": "2026-12-26",
+    "prevStatus": "Questionable"
   }
 ]
