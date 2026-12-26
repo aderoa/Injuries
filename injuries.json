@@ -61103,5 +61103,12 @@
     "injury": "Left Calf Contusion",
     "date": "2026-12-25",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Jusuf Nurkic",
+    "status": "Questionable",
+    "injury": "Right Foot Injury Management",
+    "date": "2026-12-25",
+    "prevStatus": "Available"
   }
 ]
