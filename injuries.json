@@ -61301,5 +61301,12 @@
     "injury": "Left Hamstring Soreness",
     "date": "2026-12-26",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Jabari Smith",
+    "status": "Probable",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-26",
+    "prevStatus": "Out"
   }
 ]
