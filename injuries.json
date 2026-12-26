@@ -61124,5 +61124,19 @@
     "injury": "Left Adductor / Groin Soreness / Tightness",
     "date": "2026-12-25",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Stephen Curry",
+    "status": "Available",
+    "injury": "Right Elbow Injury Management",
+    "date": "2026-12-25",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Draymond Green",
+    "status": "Available",
+    "injury": "Left Abdominal Injury Management",
+    "date": "2026-12-25",
+    "prevStatus": "Probable"
   }
 ]
