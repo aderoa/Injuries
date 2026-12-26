@@ -61294,5 +61294,12 @@
     "injury": "Left Patellar Tendinopathy",
     "date": "2026-12-26",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Kel'el Ware",
+    "status": "Questionable",
+    "injury": "Left Hamstring Soreness",
+    "date": "2026-12-26",
+    "prevStatus": "Available"
   }
 ]
