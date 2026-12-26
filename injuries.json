@@ -61110,5 +61110,19 @@
     "injury": "Right Foot Injury Management",
     "date": "2026-12-25",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Darius Garland",
+    "status": "Out",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-25",
+    "prevStatus": "Left Game"
+  },
+  {
+    "player": "Keaton Wagler",
+    "status": "Available",
+    "injury": "Left Adductor / Groin Soreness / Tightness",
+    "date": "2026-12-25",
+    "prevStatus": "Out"
   }
 ]
