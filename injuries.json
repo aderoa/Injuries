@@ -61159,5 +61159,27 @@
     "injury": "Right Knee Inflammation",
     "date": "2026-12-26",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Noa Essengue",
+    "status": "Probable",
+    "injury": "Left Hip Contusion",
+    "date": "2026-12-26",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Patrick Williams",
+    "status": "Out",
+    "injury": "Right Hamstring Tightness / Soreness",
+    "date": "2026-12-26",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Caleb Wilson",
+    "status": "Probable",
+    "injury": "Right Metacarpal Fracture",
+    "date": "2026-12-26",
+    "prevStatus": "Questionable",
+    "eta": "4-6 week"
   }
 ]
