@@ -61329,5 +61329,19 @@
     "injury": "Low Back Soreness",
     "date": "2026-12-26",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Victor Wembanyama",
+    "status": "Doubtful",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-26",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Jamison Battle",
+    "status": "Out",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-26",
+    "prevStatus": "Questionable"
   }
 ]
