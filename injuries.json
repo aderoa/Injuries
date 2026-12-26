@@ -61138,5 +61138,12 @@
     "injury": "Left Abdominal Injury Management",
     "date": "2026-12-25",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Yanic Konan Niederhauser",
+    "status": "Available",
+    "injury": "Head Injury",
+    "date": "2026-12-25",
+    "prevStatus": "Left Game"
   }
 ]
