@@ -61238,5 +61238,19 @@
     "injury": "Right Groin Soreness",
     "date": "2026-12-26",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Lauri Markkanen",
+    "status": "Available",
+    "injury": "Left Calf Contusion",
+    "date": "2026-12-26",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jusuf Nurkic",
+    "status": "Out",
+    "injury": "Right Foot Injury Management",
+    "date": "2026-12-26",
+    "prevStatus": "Questionable"
   }
 ]
