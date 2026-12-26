@@ -61224,5 +61224,19 @@
     "injury": "Concussion Protocol",
     "date": "2026-12-26",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Anthony Davis",
+    "status": "Out",
+    "injury": "Mid Back Soreness",
+    "date": "2026-12-26",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Kyshawn George",
+    "status": "Out",
+    "injury": "Right Groin Soreness",
+    "date": "2026-12-26",
+    "prevStatus": "Questionable"
   }
 ]
