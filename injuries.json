@@ -61280,5 +61280,19 @@
     "injury": "Lumbar Spine Spasm",
     "date": "2026-12-26",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Kyle Kuzma",
+    "status": "Out",
+    "injury": "Abdominal Soreness",
+    "date": "2026-12-26",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Caris LeVert",
+    "status": "Probable",
+    "injury": "Left Patellar Tendinopathy",
+    "date": "2026-12-26",
+    "prevStatus": "Out"
   }
 ]
