@@ -61217,5 +61217,12 @@
     "injury": "Left Achilles Tendinitis",
     "date": "2026-12-26",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jase Richardson",
+    "status": "Out",
+    "injury": "Concussion Protocol",
+    "date": "2026-12-26",
+    "prevStatus": "Questionable"
   }
 ]
