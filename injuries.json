@@ -61089,5 +61089,19 @@
     "injury": "Concussion Protocol",
     "date": "2026-12-25",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Braden Smith",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-25",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Lauri Markkanen",
+    "status": "Questionable",
+    "injury": "Left Calf Contusion",
+    "date": "2026-12-25",
+    "prevStatus": "Available"
   }
 ]
