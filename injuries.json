@@ -61343,5 +61343,26 @@
     "injury": "Left Ankle Sprain",
     "date": "2026-12-26",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Noa Essengue",
+    "status": "Available",
+    "injury": "Left Hip Contusion",
+    "date": "2026-12-26",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Caleb Wilson",
+    "status": "Available",
+    "injury": "Right Metacarpal Fracture",
+    "date": "2026-12-26",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Jakob Poeltl",
+    "status": "Available",
+    "injury": "Right Oblique Strain",
+    "date": "2026-12-26",
+    "prevStatus": "Questionable"
   }
 ]
