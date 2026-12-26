@@ -61252,5 +61252,12 @@
     "injury": "Right Foot Injury Management",
     "date": "2026-12-26",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Landry Shamet",
+    "status": "Questionable",
+    "injury": "Right Calf Strain",
+    "date": "2026-12-26",
+    "prevStatus": "Out"
   }
 ]
