@@ -61145,5 +61145,12 @@
     "injury": "Head Injury",
     "date": "2026-12-25",
     "prevStatus": "Left Game"
+  },
+  {
+    "player": "Jaylen Clark",
+    "status": "Left Game",
+    "injury": "Right Hamstring Soreness",
+    "date": "2026-12-25",
+    "prevStatus": "Available"
   }
 ]
