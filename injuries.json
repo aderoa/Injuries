@@ -61152,5 +61152,12 @@
     "injury": "Right Hamstring Soreness",
     "date": "2026-12-25",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Grayson Allen",
+    "status": "Out",
+    "injury": "Right Knee Inflammation",
+    "date": "2026-12-26",
+    "prevStatus": "Questionable"
   }
 ]
