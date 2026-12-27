@@ -61476,5 +61476,26 @@
     "injury": "Left Ankle Injury",
     "date": "2026-12-26",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Caris LeVert",
+    "status": "Available",
+    "injury": "Left Patellar Tendinopathy",
+    "date": "2026-12-27",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Kel'el Ware",
+    "status": "Available",
+    "injury": "Left Hamstring Soreness",
+    "date": "2026-12-27",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Kevin Porter",
+    "status": "Questionable",
+    "injury": "Left Hipsoreness",
+    "date": "2026-12-27",
+    "prevStatus": "Left Game"
   }
 ]
