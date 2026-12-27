@@ -61497,5 +61497,19 @@
     "injury": "Left Hipsoreness",
     "date": "2026-12-27",
     "prevStatus": "Left Game"
+  },
+  {
+    "player": "Grayson Allen",
+    "status": "Available",
+    "injury": "Right Knee Inflammation",
+    "date": "2026-12-27",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Naz Reid",
+    "status": "Out",
+    "injury": "Right Patellar Tendinopathy",
+    "date": "2026-12-27",
+    "prevStatus": "Available"
   }
 ]
