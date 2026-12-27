@@ -61553,5 +61553,19 @@
     "injury": "Rest",
     "date": "2026-12-27",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Jordan McLaughlin",
+    "status": "Doubtful",
+    "injury": "Illness",
+    "date": "2026-12-27",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Victor Wembanyama",
+    "status": "Out",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-27",
+    "prevStatus": "Doubtful"
   }
 ]
