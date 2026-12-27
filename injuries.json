@@ -61679,5 +61679,19 @@
     "injury": "Left Ankle Sprain",
     "date": "2026-12-27",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Tolu Smith",
+    "status": "Out",
+    "injury": "Left Knee Sprain",
+    "date": "2026-12-27",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Will Riley",
+    "status": "Available",
+    "injury": "Migraine",
+    "date": "2026-12-27",
+    "prevStatus": "Questionable"
   }
 ]
