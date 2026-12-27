@@ -61616,5 +61616,19 @@
     "injury": "Personal Reasons",
     "date": "2026-12-27",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Stephon Castle",
+    "status": "Questionable",
+    "injury": "Right Biceps Contusion",
+    "date": "2026-12-27",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Jordan McLaughlin",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-12-27",
+    "prevStatus": "Doubtful"
   }
 ]
