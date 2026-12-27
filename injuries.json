@@ -61700,5 +61700,12 @@
     "injury": "Right Hipsoreness",
     "date": "2026-12-27",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Stephon Castle",
+    "status": "Available",
+    "injury": "Right Biceps Contusion",
+    "date": "2026-12-27",
+    "prevStatus": "Questionable"
   }
 ]
