@@ -61546,5 +61546,12 @@
     "injury": "Left Knee Sprain",
     "date": "2026-12-27",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Robert Williams",
+    "status": "Out",
+    "injury": "Rest",
+    "date": "2026-12-27",
+    "prevStatus": "Available"
   }
 ]
