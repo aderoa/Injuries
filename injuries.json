@@ -61448,5 +61448,12 @@
     "injury": "Left Ankle Sprain / Bone Bruise",
     "date": "2026-12-26",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Kevin Porter",
+    "status": "Left Game",
+    "injury": "Returnto Competition Reconditioning",
+    "date": "2026-12-26",
+    "prevStatus": "Available"
   }
 ]
