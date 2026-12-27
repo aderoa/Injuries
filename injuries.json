@@ -61630,5 +61630,26 @@
     "injury": "Illness",
     "date": "2026-12-27",
     "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Scotty Pippen Jr",
+    "status": "Questionable",
+    "injury": "Low Back Soreness",
+    "date": "2026-12-27",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Kris Murray",
+    "status": "Questionable",
+    "injury": "Low Back Soreness",
+    "date": "2026-12-27",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "LeBron James",
+    "status": "Out",
+    "injury": "Low Back / Sciatica Management",
+    "date": "2026-12-27",
+    "prevStatus": "Available"
   }
 ]
