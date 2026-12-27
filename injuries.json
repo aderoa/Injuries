@@ -61441,5 +61441,12 @@
     "injury": "Right Foot / Heel Injury Management",
     "date": "2026-12-26",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Joel Embiid",
+    "status": "Doubtful",
+    "injury": "Left Ankle Sprain / Bone Bruise",
+    "date": "2026-12-26",
+    "prevStatus": "Out"
   }
 ]
