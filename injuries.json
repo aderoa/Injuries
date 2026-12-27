@@ -61588,5 +61588,33 @@
     "injury": "Right Ankle Sprain",
     "date": "2026-12-27",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Johnny Furphy",
+    "status": "Questionable",
+    "injury": "Right Knee Injury Management",
+    "date": "2026-12-27",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "TJ McConnell",
+    "status": "Questionable",
+    "injury": "Left Hamstring Injury Management",
+    "date": "2026-12-27",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Aaron Nesmith",
+    "status": "Out",
+    "injury": "Right Ankle Soreness",
+    "date": "2026-12-27",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Pascal Siakam",
+    "status": "Out",
+    "injury": "Personal Reasons",
+    "date": "2026-12-27",
+    "prevStatus": "Available"
   }
 ]
