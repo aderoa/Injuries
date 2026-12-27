@@ -61574,5 +61574,19 @@
     "injury": "Right Hipsoreness",
     "date": "2026-12-27",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Corey Kispert",
+    "status": "Out",
+    "injury": "Personal Reasons",
+    "date": "2026-12-27",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Jabari Smith",
+    "status": "Available",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-27",
+    "prevStatus": "Probable"
   }
 ]
