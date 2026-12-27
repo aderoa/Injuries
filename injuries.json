@@ -61651,5 +61651,33 @@
     "injury": "Low Back / Sciatica Management",
     "date": "2026-12-27",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Brandon Ingram",
+    "status": "Out",
+    "injury": "Right Foot / Heel Injury Management",
+    "date": "2026-12-27",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Baba Miller",
+    "status": "Questionable",
+    "injury": "Right Foot Inflammation / Soreness",
+    "date": "2026-12-27",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Landry Shamet",
+    "status": "Available",
+    "injury": "Right Calf Strain",
+    "date": "2026-12-27",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jamison Battle",
+    "status": "Questionable",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-27",
+    "prevStatus": "Out"
   }
 ]
