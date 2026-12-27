@@ -61532,5 +61532,19 @@
     "injury": "Right Foot / Heel Injury Management",
     "date": "2026-12-26",
     "prevStatus": "Out"
+  },
+  {
+    "player": "John Collins",
+    "status": "Out",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-27",
+    "prevStatus": "Left Game"
+  },
+  {
+    "player": "Tolu Smith",
+    "status": "Questionable",
+    "injury": "Left Knee Sprain",
+    "date": "2026-12-27",
+    "prevStatus": "Available"
   }
 ]
