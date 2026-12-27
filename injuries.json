@@ -61364,5 +61364,19 @@
     "injury": "Right Oblique Strain",
     "date": "2026-12-26",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Rui Hachimura",
+    "status": "Doubtful",
+    "injury": "Illness",
+    "date": "2026-12-26",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Collin Gillespie",
+    "status": "Available",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-26",
+    "prevStatus": "Questionable"
   }
 ]
