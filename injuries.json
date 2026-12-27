@@ -61378,5 +61378,26 @@
     "injury": "Right Ankle Sprain",
     "date": "2026-12-26",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Tarik Biberovic",
+    "status": "Available",
+    "injury": "Right Heel Bursitis",
+    "date": "2026-12-26",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Tobi Lawal",
+    "status": "Out",
+    "injury": "Right Ankle Impingement",
+    "date": "2026-12-26",
+    "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Naji Marshall",
+    "status": "Available",
+    "injury": "Right Shoulder Stinger",
+    "date": "2026-12-26",
+    "prevStatus": "Probable"
   }
 ]
