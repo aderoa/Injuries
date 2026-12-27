@@ -61399,5 +61399,26 @@
     "injury": "Right Shoulder Stinger",
     "date": "2026-12-26",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Stephen Curry",
+    "status": "Probable",
+    "injury": "Right Elbow Injury Management",
+    "date": "2026-12-26",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Cameron Carr",
+    "status": "Questionable",
+    "injury": "Right Hip Contusion",
+    "date": "2026-12-26",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Luka Doncic",
+    "status": "Doubtful",
+    "injury": "Right Quadriceps Contusion",
+    "date": "2026-12-26",
+    "prevStatus": "Out"
   }
 ]
