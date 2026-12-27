@@ -61455,5 +61455,12 @@
     "injury": "Returnto Competition Reconditioning",
     "date": "2026-12-26",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Kevin Porter",
+    "status": "Left Game",
+    "injury": "Right Hip ",
+    "date": "2026-12-26",
+    "prevStatus": "Available"
   }
 ]
