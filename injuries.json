@@ -61511,5 +61511,19 @@
     "injury": "Right Patellar Tendinopathy",
     "date": "2026-12-27",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Anthony Davis",
+    "status": "Available",
+    "injury": "Mid Back Soreness",
+    "date": "2026-12-27",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Will Riley",
+    "status": "Questionable",
+    "injury": "Migraine",
+    "date": "2026-12-27",
+    "prevStatus": "Available"
   }
 ]
