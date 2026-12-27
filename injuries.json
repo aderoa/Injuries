@@ -61420,5 +61420,26 @@
     "injury": "Right Quadriceps Contusion",
     "date": "2026-12-26",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Jaylen Clark",
+    "status": "Out",
+    "injury": "Right Hamstring Strain",
+    "date": "2026-12-26",
+    "prevStatus": "Left Game"
+  },
+  {
+    "player": "Donte DiVincenzo",
+    "status": "Out",
+    "injury": "Right Achilles Injury Management",
+    "date": "2026-12-26",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Jonathan Kuminga",
+    "status": "Questionable",
+    "injury": "Right Foot / Heel Injury Management",
+    "date": "2026-12-26",
+    "prevStatus": "Out"
   }
 ]
