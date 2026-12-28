@@ -61896,5 +61896,26 @@
     "injury": "Illness",
     "date": "2026-12-28",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Stephen Curry",
+    "status": "Out",
+    "injury": "Right Knee Soreness",
+    "date": "2026-12-28",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Draymond Green",
+    "status": "Out",
+    "injury": "Bilateral Low Back Injury Management",
+    "date": "2026-12-28",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Al Horford",
+    "status": "Out",
+    "injury": "Bilateral Low Back Injury Management",
+    "date": "2026-12-28",
+    "prevStatus": "Available"
   }
 ]
