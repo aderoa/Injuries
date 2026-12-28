@@ -61756,5 +61756,33 @@
     "injury": "Right Elbow Injury Management",
     "date": "2026-12-27",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Cameron Carr",
+    "status": "Out",
+    "injury": "Right Hip Contusion",
+    "date": "2026-12-27",
+    "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Luka Doncic",
+    "status": "Out",
+    "injury": "Right Quadriceps Contusion",
+    "date": "2026-12-27",
+    "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Joel Embiid",
+    "status": "Questionable",
+    "injury": "Left Ankle Sprain / Bone Bruise",
+    "date": "2026-12-27",
+    "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Baba Miller",
+    "status": "Out",
+    "injury": "Right Foot Inflammation / Soreness",
+    "date": "2026-12-27",
+    "prevStatus": "Questionable"
   }
 ]
