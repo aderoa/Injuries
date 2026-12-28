@@ -61812,5 +61812,12 @@
     "injury": "Low Back Soreness",
     "date": "2026-12-27",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Will Riley",
+    "status": "Left Game",
+    "injury": "Migraine",
+    "date": "2026-12-27",
+    "prevStatus": "Available"
   }
 ]
