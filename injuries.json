@@ -61707,5 +61707,12 @@
     "injury": "Right Biceps Contusion",
     "date": "2026-12-27",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Rui Hachimura",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-12-27",
+    "prevStatus": "Doubtful"
   }
 ]
