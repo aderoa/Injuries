@@ -61791,5 +61791,26 @@
     "injury": "Right Foot / Heel Injury Management",
     "date": "2026-12-27",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Austin Reaves",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-27",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Scotty Pippen Jr",
+    "status": "Available",
+    "injury": "Low Back Soreness",
+    "date": "2026-12-27",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Kris Murray",
+    "status": "Out",
+    "injury": "Low Back Soreness",
+    "date": "2026-12-27",
+    "prevStatus": "Questionable"
   }
 ]
