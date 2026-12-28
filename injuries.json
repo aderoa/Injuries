@@ -61952,5 +61952,13 @@
     "injury": "Right External Oblique Muscle Strain",
     "date": "2026-12-26",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Jonathan Kuminga",
+    "status": "Out",
+    "injury": "Right Shoulder Sprain",
+    "date": "2026-12-28",
+    "prevStatus": "Out",
+    "eta": "3-4 weeks"
   }
 ]
