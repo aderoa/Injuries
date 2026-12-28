@@ -61840,5 +61840,12 @@
     "injury": "Right Foot / Heel Injury Management",
     "date": "2026-12-27",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Jonathan Kuminga",
+    "status": "Left Game",
+    "injury": "Right Shoulder Injury",
+    "date": "2026-12-27",
+    "prevStatus": "Left Game"
   }
 ]
