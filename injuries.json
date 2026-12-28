@@ -61854,5 +61854,12 @@
     "injury": "Left Ankle Sprain / Bone Bruise",
     "date": "2026-12-28",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Nate Bittle",
+    "status": "Probable",
+    "injury": "Right Shin / Tibia Inflammation",
+    "date": "2026-12-28",
+    "prevStatus": "Available"
   }
 ]
