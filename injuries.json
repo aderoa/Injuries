@@ -61714,5 +61714,26 @@
     "injury": "Illness",
     "date": "2026-12-27",
     "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Johnny Furphy",
+    "status": "Out",
+    "injury": "Right Knee Injury Management",
+    "date": "2026-12-27",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "TJ McConnell",
+    "status": "Available",
+    "injury": "Left Hamstring Injury Management",
+    "date": "2026-12-27",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Tolu Smith",
+    "status": "Out",
+    "injury": "Right Knee Sprain",
+    "date": "2026-12-27",
+    "prevStatus": "Out"
   }
 ]
