@@ -61819,5 +61819,12 @@
     "injury": "Migraine",
     "date": "2026-12-27",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Donovan Clingan",
+    "status": "Left Game",
+    "injury": "",
+    "date": "2026-12-27",
+    "prevStatus": "Available"
   }
 ]
