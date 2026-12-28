@@ -61735,5 +61735,19 @@
     "injury": "Right Knee Sprain",
     "date": "2026-12-27",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Cameron Carr",
+    "status": "Doubtful",
+    "injury": "Right Hip Contusion",
+    "date": "2026-12-27",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Austin Reaves",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-27",
+    "prevStatus": "Available"
   }
 ]
