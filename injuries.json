@@ -61861,5 +61861,12 @@
     "injury": "Right Shin / Tibia Inflammation",
     "date": "2026-12-28",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Joel Embiid",
+    "status": "Available",
+    "injury": "Left Ankle Sprain / Bone Bruise",
+    "date": "2026-12-27",
+    "prevStatus": "Available"
   }
 ]
