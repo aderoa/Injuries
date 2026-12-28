@@ -61749,5 +61749,12 @@
     "injury": "Illness",
     "date": "2026-12-27",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Stephen Curry",
+    "status": "Available",
+    "injury": "Right Elbow Injury Management",
+    "date": "2026-12-27",
+    "prevStatus": "Probable"
   }
 ]
