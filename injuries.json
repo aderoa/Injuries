@@ -61917,5 +61917,19 @@
     "injury": "Bilateral Low Back Injury Management",
     "date": "2026-12-28",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Donte DiVincenzo",
+    "status": "Available",
+    "injury": "Right Achilles Injury Management",
+    "date": "2026-12-28",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Jonathan Kuminga",
+    "status": "Out",
+    "injury": "Right Shoulder Injury",
+    "date": "2026-12-28",
+    "prevStatus": "Left Game"
   }
 ]
