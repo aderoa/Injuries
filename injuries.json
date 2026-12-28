@@ -61931,5 +61931,12 @@
     "injury": "Right Shoulder Injury",
     "date": "2026-12-28",
     "prevStatus": "Left Game"
+  },
+  {
+    "player": "Jonathan Kuminga",
+    "status": "Out",
+    "injury": "Right Shoulder Sprain",
+    "date": "2026-12-28",
+    "prevStatus": "Out"
   }
 ]
