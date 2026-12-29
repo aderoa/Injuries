@@ -62271,5 +62271,12 @@
     "injury": "Right Knee Sprain",
     "date": "2026-12-29",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Jaylen Brown",
+    "status": "Out",
+    "injury": "Left Hamstring Injury Management",
+    "date": "2026-12-29",
+    "prevStatus": "Questionable"
   }
 ]
