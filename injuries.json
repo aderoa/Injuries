@@ -62136,5 +62136,41 @@
     "injury": "Left Ankle Sprain",
     "date": "2026-12-28",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Jamison Battle",
+    "status": "Available",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-28",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Nate Bittle",
+    "status": "Available",
+    "injury": "Right Shin / Tibia Inflammation",
+    "date": "2026-12-28",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Ben Sheppard",
+    "status": "Out",
+    "injury": "Left Meniscus Surgery",
+    "date": "2026-10-23",
+    "prevStatus": "Out",
+    "eta": "3-6 months"
+  },
+  {
+    "player": "Donovan Clingan",
+    "status": "Questionable",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-28",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Leaky Black",
+    "status": "Out",
+    "injury": "Left Plantar Fasciitis",
+    "date": "2026-12-23",
+    "prevStatus": "Out"
   }
 ]
