@@ -62299,5 +62299,19 @@
     "injury": "Left Calf Strain",
     "date": "2026-12-29",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Devin Carter",
+    "status": "Questionable",
+    "injury": "Right Wrist Sprain",
+    "date": "2026-12-29",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Amari Williams",
+    "status": "Available",
+    "injury": "Wisdom Teeth Extraction",
+    "date": "2026-12-29",
+    "prevStatus": "Out"
   }
 ]
