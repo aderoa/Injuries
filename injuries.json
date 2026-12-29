@@ -62257,5 +62257,19 @@
     "injury": "Left IT Band Tightness",
     "date": "2026-12-29",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Jalen Duren",
+    "status": "Questionable",
+    "injury": "Right Hamstring Injury Management",
+    "date": "2026-12-29",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Tolu Smith",
+    "status": "Questionable",
+    "injury": "Right Knee Sprain",
+    "date": "2026-12-29",
+    "prevStatus": "Out"
   }
 ]
