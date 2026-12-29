@@ -62087,5 +62087,19 @@
     "injury": "Low Back Soreness",
     "date": "2026-12-28",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Joel Embiid",
+    "status": "Questionable",
+    "injury": "Sprain / Bone Bruise Injury",
+    "date": "2026-12-28",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "LeBron James",
+    "status": "Questionable",
+    "injury": "Low Back / Sciatica Management",
+    "date": "2026-12-28",
+    "prevStatus": "Out"
   }
 ]
