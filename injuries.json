@@ -62194,5 +62194,19 @@
     "date": "2026-12-29",
     "prevStatus": "Questionable",
     "eta": "4-6 weeks"
+  },
+  {
+    "player": "Nicolas Claxton",
+    "status": "Probable",
+    "injury": "Left Midfoot Sprain",
+    "date": "2026-12-29",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Zach Collins",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-29",
+    "prevStatus": "Available"
   }
 ]
