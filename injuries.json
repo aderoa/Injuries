@@ -62404,5 +62404,26 @@
     "injury": "Right Finger Sprain",
     "date": "2026-12-29",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Anthony Davis",
+    "status": "Out",
+    "injury": "Not With Team",
+    "date": "2026-12-29",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Kyshawn George",
+    "status": "Questionable",
+    "injury": "Right Groin Soreness",
+    "date": "2026-12-29",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Will Riley",
+    "status": "Questionable",
+    "injury": "Migraine",
+    "date": "2026-12-29",
+    "prevStatus": "Left Game"
   }
 ]
