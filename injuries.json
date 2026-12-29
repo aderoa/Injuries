@@ -61989,5 +61989,12 @@
     "injury": "Right Patellar Tendinopathy",
     "date": "2026-12-28",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Rui Hachimura",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-12-28",
+    "prevStatus": "Doubtful"
   }
 ]
