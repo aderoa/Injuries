@@ -62229,5 +62229,12 @@
     "injury": "Right Foot Inflammation / Soreness",
     "date": "2026-12-29",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Ryan Rollins",
+    "status": "Out",
+    "injury": "Lumbar Spine Spasm",
+    "date": "2026-12-29",
+    "prevStatus": "Available"
   }
 ]
