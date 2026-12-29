@@ -61960,5 +61960,20 @@
     "date": "2026-12-28",
     "prevStatus": "Out",
     "eta": "3-4 weeks"
+  },
+  {
+    "player": "Corey Kispert",
+    "status": "Questionable",
+    "injury": "Personal Reasons",
+    "date": "2026-12-28",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "CJ McCollum",
+    "status": "Questionable",
+    "injury": "Left Calf Strain",
+    "date": "2026-12-28",
+    "prevStatus": "Out",
+    "eta": "4-6 weeks"
   }
 ]
