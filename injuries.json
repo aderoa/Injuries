@@ -62278,5 +62278,12 @@
     "injury": "Left Hamstring Injury Management",
     "date": "2026-12-29",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Damian Lillard",
+    "status": "Available",
+    "injury": "Right Calf Injury Management",
+    "date": "2026-12-29",
+    "prevStatus": "Questionable"
   }
 ]
