@@ -62285,5 +62285,19 @@
     "injury": "Right Calf Injury Management",
     "date": "2026-12-29",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Corey Kispert",
+    "status": "Available",
+    "injury": "Personal Reasons",
+    "date": "2026-12-29",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "CJ McCollum",
+    "status": "Available",
+    "injury": "Left Calf Strain",
+    "date": "2026-12-29",
+    "prevStatus": "Probable"
   }
 ]
