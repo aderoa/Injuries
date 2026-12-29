@@ -62355,5 +62355,26 @@
     "injury": "Illness",
     "date": "2026-12-29",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Darius Garland",
+    "status": "Out",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-29",
+    "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Isaiah Jackson",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-29",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Baba Miller",
+    "status": "Available",
+    "injury": "Right Foot Inflammation / Soreness",
+    "date": "2026-12-29",
+    "prevStatus": "Probable"
   }
 ]
