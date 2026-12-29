@@ -62341,5 +62341,19 @@
     "injury": "Illness",
     "date": "2026-12-29",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Pascal Siakam",
+    "status": "Available",
+    "injury": "Personal Reasons",
+    "date": "2026-12-29",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jarace Walker",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-29",
+    "prevStatus": "Questionable"
   }
 ]
