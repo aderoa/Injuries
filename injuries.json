@@ -62313,5 +62313,19 @@
     "injury": "Wisdom Teeth Extraction",
     "date": "2026-12-29",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Moussa Diabate",
+    "status": "Available",
+    "injury": "Concussion - Like Symptoms",
+    "date": "2026-12-29",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Naz Reid",
+    "status": "Available",
+    "injury": "Right Patellar Tendinopathy",
+    "date": "2026-12-29",
+    "prevStatus": "Probable"
   }
 ]
