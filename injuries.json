@@ -62383,5 +62383,26 @@
     "injury": "Illness",
     "date": "2026-12-29",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Landry Shamet",
+    "status": "Probable",
+    "injury": "Right Calf Strain",
+    "date": "2026-12-29",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Nate Bittle",
+    "status": "Questionable",
+    "injury": "Right Shin / Tibia Inflammation",
+    "date": "2026-12-29",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Immanuel Quickley",
+    "status": "Questionable",
+    "injury": "Right Finger Sprain",
+    "date": "2026-12-29",
+    "prevStatus": "Available"
   }
 ]
