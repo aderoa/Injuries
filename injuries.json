@@ -62172,5 +62172,12 @@
     "injury": "Left Plantar Fasciitis",
     "date": "2026-12-23",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Will Richard",
+    "status": "Left Game",
+    "injury": "Left Thumb UCL Tear",
+    "date": "2026-12-28",
+    "prevStatus": "Available"
   }
 ]
