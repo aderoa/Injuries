@@ -62101,5 +62101,26 @@
     "injury": "Low Back / Sciatica Management",
     "date": "2026-12-28",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Donovan Clingan",
+    "status": "Questionable",
+    "injury": "Right Ankle Injury",
+    "date": "2026-12-28",
+    "prevStatus": "Left Game"
+  },
+  {
+    "player": "Damian Lillard",
+    "status": "Questionable",
+    "injury": "Right Calf Injury Management",
+    "date": "2026-12-28",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Robert Williams",
+    "status": "Available",
+    "injury": "Rest",
+    "date": "2026-12-28",
+    "prevStatus": "Out"
   }
 ]
