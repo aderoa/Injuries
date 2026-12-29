@@ -62186,5 +62186,13 @@
     "injury": "Lower Back Soreness",
     "date": "2026-12-28",
     "prevStatus": "Available"
+  },
+  {
+    "player": "CJ McCollum",
+    "status": "Probable",
+    "injury": "Left Calf Strain",
+    "date": "2026-12-29",
+    "prevStatus": "Questionable",
+    "eta": "4-6 weeks"
   }
 ]
