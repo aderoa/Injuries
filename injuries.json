@@ -62376,5 +62376,12 @@
     "injury": "Right Foot Inflammation / Soreness",
     "date": "2026-12-29",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Saddiq Bey",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-29",
+    "prevStatus": "Available"
   }
 ]
