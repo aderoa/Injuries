@@ -62327,5 +62327,19 @@
     "injury": "Right Patellar Tendinopathy",
     "date": "2026-12-29",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Nicolas Claxton",
+    "status": "Available",
+    "injury": "Left Midfoot Sprain",
+    "date": "2026-12-29",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Zach Collins",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-29",
+    "prevStatus": "Questionable"
   }
 ]
