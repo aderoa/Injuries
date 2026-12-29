@@ -62425,5 +62425,12 @@
     "injury": "Migraine",
     "date": "2026-12-29",
     "prevStatus": "Left Game"
+  },
+  {
+    "player": "Anthony Davis",
+    "status": "Out",
+    "injury": "Trade Pending",
+    "date": "2026-12-29",
+    "prevStatus": "Out"
   }
 ]
