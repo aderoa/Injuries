@@ -62066,5 +62066,26 @@
     "injury": "Low Back Soreness",
     "date": "2026-12-28",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Alex Caruso",
+    "status": "Available",
+    "injury": "Left Ankle Soreness",
+    "date": "2026-12-28",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Shai Gilgeous-Alexander",
+    "status": "Available",
+    "injury": "Right Ankle Sprain",
+    "date": "2026-12-28",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Isaiah Hartenstein",
+    "status": "Available",
+    "injury": "Low Back Soreness",
+    "date": "2026-12-28",
+    "prevStatus": "Out"
   }
 ]
