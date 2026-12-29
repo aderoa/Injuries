@@ -62250,5 +62250,12 @@
     "injury": "Left Hamstring Injury Management",
     "date": "2026-12-29",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Tari Eason",
+    "status": "Questionable",
+    "injury": "Left IT Band Tightness",
+    "date": "2026-12-29",
+    "prevStatus": "Available"
   }
 ]
