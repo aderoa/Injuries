@@ -62469,5 +62469,12 @@
     "injury": "Lower Back Soreness",
     "date": "2026-12-29",
     "prevStatus": "Left Game"
+  },
+  {
+    "player": "Kris Murray",
+    "status": "Out",
+    "injury": "Low Back Soreness",
+    "date": "2026-12-29",
+    "prevStatus": "Questionable"
   }
 ]
