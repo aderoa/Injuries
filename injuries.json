@@ -62455,5 +62455,19 @@
     "injury": "Trade Pending",
     "date": "2026-12-28",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Al Horford",
+    "status": "Available",
+    "injury": "Bilateral Low Back Injury Management",
+    "date": "2026-12-29",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Will Richard",
+    "status": "Questionable",
+    "injury": "Lower Back Soreness",
+    "date": "2026-12-29",
+    "prevStatus": "Left Game"
   }
 ]
