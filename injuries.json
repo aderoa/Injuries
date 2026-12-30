@@ -62583,5 +62583,12 @@
     "injury": "Right Knee Injury",
     "date": "2026-12-29",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Devin Carter",
+    "status": "Out",
+    "injury": "Right Wrist Sprain",
+    "date": "2026-12-30",
+    "prevStatus": "Questionable"
   }
 ]
