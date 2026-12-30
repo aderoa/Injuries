@@ -62604,5 +62604,19 @@
     "injury": "Illness",
     "date": "2026-12-30",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Saddiq Bey",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-12-30",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Michael Porter",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-30",
+    "prevStatus": "Available"
   }
 ]
