@@ -62511,5 +62511,19 @@
     "injury": "Right Quadriceps Contusion",
     "date": "2026-12-29",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Will Richard",
+    "status": "Questionable",
+    "injury": "Left Low Back Soreness",
+    "date": "2026-12-29",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jaylen Brown",
+    "status": "Out",
+    "injury": "Left Hamstring Injury Management Injury / Illness - Left Ankle",
+    "date": "2026-12-29",
+    "prevStatus": "Out"
   }
 ]
