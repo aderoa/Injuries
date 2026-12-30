@@ -62590,5 +62590,19 @@
     "injury": "Right Wrist Sprain",
     "date": "2026-12-30",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Nicolas Claxton",
+    "status": "Probable",
+    "injury": "Left Midfoot Sprain",
+    "date": "2026-12-30",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Zach Collins",
+    "status": "Probable",
+    "injury": "Illness",
+    "date": "2026-12-30",
+    "prevStatus": "Available"
   }
 ]
