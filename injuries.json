@@ -62525,5 +62525,19 @@
     "injury": "Left Hamstring Injury Management Injury / Illness - Left Ankle",
     "date": "2026-12-29",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Joel Embiid",
+    "status": "Available",
+    "injury": "Sprain / Bone Bruise Injury",
+    "date": "2026-12-29",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "LeBron James",
+    "status": "Available",
+    "injury": "Low Back / Sciatica Management",
+    "date": "2026-12-29",
+    "prevStatus": "Questionable"
   }
 ]
