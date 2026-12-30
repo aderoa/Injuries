@@ -62576,5 +62576,12 @@
     "injury": "Not With Team",
     "date": "2026-12-29",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Gabe Vincent",
+    "status": "Left Game",
+    "injury": "Right Knee Injury",
+    "date": "2026-12-29",
+    "prevStatus": "Available"
   }
 ]
