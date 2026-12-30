@@ -62497,5 +62497,12 @@
     "injury": "Left Ankle Sprain",
     "date": "2026-12-29",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Tari Eason",
+    "status": "Out",
+    "injury": "Left IT Band Tightness",
+    "date": "2026-12-29",
+    "prevStatus": "Questionable"
   }
 ]
