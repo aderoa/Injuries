@@ -62504,5 +62504,12 @@
     "injury": "Left IT Band Tightness",
     "date": "2026-12-29",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Luka Doncic",
+    "status": "Available",
+    "injury": "Right Quadriceps Contusion",
+    "date": "2026-12-29",
+    "prevStatus": "Questionable"
   }
 ]
