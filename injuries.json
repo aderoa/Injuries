@@ -62625,5 +62625,26 @@
     "injury": "Right Calf Strain",
     "date": "2026-12-30",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Jaxson Hayes",
+    "status": "Questionable",
+    "injury": "Left Knee Tendinitis",
+    "date": "2026-12-30",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Kyshawn George",
+    "status": "Out",
+    "injury": "Right Groin Strain",
+    "date": "2026-12-30",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Will Riley",
+    "status": "Out",
+    "injury": "Migraine",
+    "date": "2026-12-30",
+    "prevStatus": "Questionable"
   }
 ]
