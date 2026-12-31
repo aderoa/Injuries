@@ -63046,5 +63046,26 @@
     "injury": "Left Ankle Contusion",
     "date": "2026-12-31",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Kevin Durant",
+    "status": "Available",
+    "injury": "Rest",
+    "date": "2026-12-31",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Tari Eason",
+    "status": "Questionable",
+    "injury": "Left IT Band Tightness",
+    "date": "2026-12-31",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Fred VanVleet",
+    "status": "Available",
+    "injury": "Right Knee Injury Management",
+    "date": "2026-12-31",
+    "prevStatus": "Out"
   }
 ]
