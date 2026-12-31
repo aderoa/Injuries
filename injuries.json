@@ -63088,5 +63088,33 @@
     "injury": "Illness",
     "date": "2026-12-31",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Kentavious Caldwell-Pope",
+    "status": "Questionable",
+    "injury": "Left Toe Sprain",
+    "date": "2026-12-31",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "VJ Edgecombe",
+    "status": "Questionable",
+    "injury": "Lumbar Spine Contusion",
+    "date": "2026-12-31",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Joel Embiid",
+    "status": "Available",
+    "injury": "Sprain / Bone Bruise Injury",
+    "date": "2026-12-31",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "LeBron James",
+    "status": "Available",
+    "injury": "Low Back / Sciatica Management",
+    "date": "2026-12-31",
+    "prevStatus": "Out"
   }
 ]
