@@ -63123,5 +63123,12 @@
     "injury": "Headillness",
     "date": "2026-12-31",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Moses Moody",
+    "status": "Out",
+    "injury": "Not With Team",
+    "date": "2026-12-31",
+    "prevStatus": "Available"
   }
 ]
