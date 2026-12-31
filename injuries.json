@@ -63074,5 +63074,12 @@
     "injury": "Trade Pending",
     "date": "2026-12-31",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Moses Moody",
+    "status": "Available",
+    "injury": "Not With Team",
+    "date": "2026-12-31",
+    "prevStatus": "Out"
   }
 ]
