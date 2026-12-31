@@ -63116,5 +63116,12 @@
     "injury": "Low Back / Sciatica Management",
     "date": "2026-12-31",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Tim Hardaway Jr",
+    "status": "Out",
+    "injury": "Headillness",
+    "date": "2026-12-31",
+    "prevStatus": "Questionable"
   }
 ]
