@@ -62961,5 +62961,12 @@
     "injury": "Left Ankle Injury Management",
     "date": "2026-12-31",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Darius Garland",
+    "status": "Available",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-31",
+    "prevStatus": "Questionable"
   }
 ]
