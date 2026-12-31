@@ -62667,5 +62667,19 @@
     "injury": "Right Adductor Strain",
     "date": "2026-12-30",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Jalen Duren",
+    "status": "Available",
+    "injury": "Right Hamstring Injury Management",
+    "date": "2026-12-30",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Tolu Smith",
+    "status": "Available",
+    "injury": "Right Knee Sprain",
+    "date": "2026-12-30",
+    "prevStatus": "Questionable"
   }
 ]
