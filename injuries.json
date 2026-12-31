@@ -62919,5 +62919,33 @@
     "injury": "Headillness",
     "date": "2026-12-31",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Saddiq Bey",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-31",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Herb Jones",
+    "status": "Questionable",
+    "injury": "Right Ankle Soreness",
+    "date": "2026-12-31",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Michael Porter",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-31",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Zion Williamson",
+    "status": "Out",
+    "injury": "Lower Back Pain",
+    "date": "2026-12-31",
+    "prevStatus": "Available"
   }
 ]
