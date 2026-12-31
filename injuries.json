@@ -62646,5 +62646,26 @@
     "injury": "Migraine",
     "date": "2026-12-30",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Nicolas Claxton",
+    "status": "Available",
+    "injury": "Left Midfoot Sprain",
+    "date": "2026-12-30",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Zach Collins",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-30",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Derrick Jones",
+    "status": "Out",
+    "injury": "Right Adductor Strain",
+    "date": "2026-12-30",
+    "prevStatus": "Available"
   }
 ]
