@@ -63067,5 +63067,12 @@
     "injury": "Right Knee Injury Management",
     "date": "2026-12-31",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Anthony Davis",
+    "status": "Available",
+    "injury": "Trade Pending",
+    "date": "2026-12-31",
+    "prevStatus": "Out"
   }
 ]
