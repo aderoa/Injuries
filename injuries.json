@@ -62688,5 +62688,12 @@
     "injury": "Left Knee Effusion / Swelling",
     "date": "2026-12-30",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Anthony Davis",
+    "status": "Out",
+    "injury": "Trade Pendings",
+    "date": "2026-12-29",
+    "prevStatus": "Out"
   }
 ]
