@@ -62835,5 +62835,33 @@
     "injury": "Right MCL Sprain",
     "date": "2026-12-30",
     "prevStatus": "Left Game"
+  },
+  {
+    "player": "Will Richard",
+    "status": "Available",
+    "injury": "Left Low Back Soreness",
+    "date": "2026-12-30",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Tari Eason",
+    "status": "Out",
+    "injury": "Left IT Band Tightness",
+    "date": "2026-12-30",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Alperen Sengun",
+    "status": "Available",
+    "injury": "Right Hand Sprain",
+    "date": "2026-12-30",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jaxson Hayes",
+    "status": "Out",
+    "injury": "Left Knee Tendinitis",
+    "date": "2026-12-30",
+    "prevStatus": "Questionable"
   }
 ]
