@@ -62968,5 +62968,40 @@
     "injury": "Left Ankle Sprain",
     "date": "2026-12-31",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "OG Anunoby",
+    "status": "Out",
+    "injury": "Left Toe Sprain",
+    "date": "2026-12-31",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Jalen Brunson",
+    "status": "Questionable",
+    "injury": "Right Cervical Compression",
+    "date": "2026-12-31",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Landry Shamet",
+    "status": "Out",
+    "injury": "Right Calf Injury Recovery",
+    "date": "2026-12-31",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Jakob Poeltl",
+    "status": "Questionable",
+    "injury": "Right Rib Contusion",
+    "date": "2026-12-31",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Immanuel Quickley",
+    "status": "Questionable",
+    "injury": "Right Finger Sprain",
+    "date": "2026-12-31",
+    "prevStatus": "Out"
   }
 ]
