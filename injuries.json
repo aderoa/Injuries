@@ -62709,5 +62709,26 @@
     "injury": "Rest",
     "date": "2026-12-30",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Tari Eason",
+    "status": "Questionable",
+    "injury": "Left IT Band Tightness",
+    "date": "2026-12-30",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Alperen Sengun",
+    "status": "Questionable",
+    "injury": "Right Hand Sprain",
+    "date": "2026-12-30",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Fred VanVleet",
+    "status": "Out",
+    "injury": "Right Knee Injury Management",
+    "date": "2026-12-30",
+    "prevStatus": "Available"
   }
 ]
