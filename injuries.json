@@ -63081,5 +63081,12 @@
     "injury": "Not With Team",
     "date": "2026-12-31",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Walker Kessler",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-12-31",
+    "prevStatus": "Questionable"
   }
 ]
