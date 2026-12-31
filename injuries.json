@@ -62779,5 +62779,26 @@
     "injury": "Illness",
     "date": "2026-12-30",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Jaylen Brown",
+    "status": "Available",
+    "injury": "Left Hamstring Injury Management Injury / Illness - Left Ankle",
+    "date": "2026-12-30",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Joel Embiid",
+    "status": "Out",
+    "injury": "Sprain / Bone Bruise Injury",
+    "date": "2026-12-30",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "LeBron James",
+    "status": "Out",
+    "injury": "Low Back / Sciatica Management",
+    "date": "2026-12-30",
+    "prevStatus": "Available"
   }
 ]
