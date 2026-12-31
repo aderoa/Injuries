@@ -62898,5 +62898,19 @@
     "injury": "Left Shoulder Soreness",
     "date": "2026-12-31",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Cameron Carr",
+    "status": "Available",
+    "injury": "Right Hip Contusion",
+    "date": "2026-12-31",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Walker Kessler",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-31",
+    "prevStatus": "Available"
   }
 ]
