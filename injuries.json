@@ -62772,5 +62772,12 @@
     "injury": "Illness",
     "date": "2026-12-30",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jaylin Williams",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-30",
+    "prevStatus": "Out"
   }
 ]
