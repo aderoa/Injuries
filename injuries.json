@@ -63003,5 +63003,19 @@
     "injury": "Right Finger Sprain",
     "date": "2026-12-31",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Will Riley",
+    "status": "Questionable",
+    "injury": "Migraine",
+    "date": "2026-12-31",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Alex Sarr",
+    "status": "Questionable",
+    "injury": "Right Thumb Sprain",
+    "date": "2026-12-31",
+    "prevStatus": "Available"
   }
 ]
