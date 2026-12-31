@@ -62765,5 +62765,12 @@
     "injury": "Right Hip Contusion",
     "date": "2026-12-30",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Michael Porter",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-12-30",
+    "prevStatus": "Questionable"
   }
 ]
