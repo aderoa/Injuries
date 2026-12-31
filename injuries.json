@@ -62912,5 +62912,12 @@
     "injury": "Illness",
     "date": "2026-12-31",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Tim Hardaway Jr",
+    "status": "Questionable",
+    "injury": "Headillness",
+    "date": "2026-12-31",
+    "prevStatus": "Available"
   }
 ]
