@@ -62695,5 +62695,12 @@
     "injury": "Trade Pendings",
     "date": "2026-12-29",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Anthony Davis",
+    "status": "Out",
+    "injury": "Trade Pending",
+    "date": "2026-12-29",
+    "prevStatus": "Out"
   }
 ]
