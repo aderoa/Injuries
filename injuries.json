@@ -62737,5 +62737,33 @@
     "injury": "Left Hamstring Injury Management",
     "date": "2026-12-30",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Darius Garland",
+    "status": "Questionable",
+    "injury": "Left Ankle Sprain",
+    "date": "2026-12-30",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Baba Miller",
+    "status": "Questionable",
+    "injury": "Right Foot Injury Management",
+    "date": "2026-12-30",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Keaton Wagler",
+    "status": "Questionable",
+    "injury": "Left Shoulder Soreness",
+    "date": "2026-12-30",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Cameron Carr",
+    "status": "Probable",
+    "injury": "Right Hip Contusion",
+    "date": "2026-12-30",
+    "prevStatus": "Out"
   }
 ]
