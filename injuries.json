@@ -63130,5 +63130,12 @@
     "injury": "Not With Team",
     "date": "2026-12-31",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Moses Moody",
+    "status": "Out",
+    "injury": "torn left patellar tendon",
+    "date": "2026-12-31",
+    "prevStatus": "Out"
   }
 ]
