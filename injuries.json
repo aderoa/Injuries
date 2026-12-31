@@ -62814,5 +62814,26 @@
     "injury": "Right Finger Sprain",
     "date": "2026-12-30",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "De'Andre Hunter",
+    "status": "Questionable",
+    "injury": "Right Hip Soreness / Tightness",
+    "date": "2026-12-30",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Keegan Murray",
+    "status": "Questionable",
+    "injury": "Left Ankle Injury Management",
+    "date": "2026-12-30",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Gabe Vincent",
+    "status": "Out",
+    "injury": "Right MCL Sprain",
+    "date": "2026-12-30",
+    "prevStatus": "Left Game"
   }
 ]
