@@ -62730,5 +62730,12 @@
     "injury": "Right Knee Injury Management",
     "date": "2026-12-30",
     "prevStatus": "Available"
+  },
+  {
+    "player": "TJ McConnell",
+    "status": "Questionable",
+    "injury": "Left Hamstring Injury Management",
+    "date": "2026-12-30",
+    "prevStatus": "Available"
   }
 ]
