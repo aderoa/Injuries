@@ -62884,5 +62884,19 @@
     "injury": "Left Hamstring Injury Management",
     "date": "2026-12-31",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Baba Miller",
+    "status": "Out",
+    "injury": "Right Foot Injury Management",
+    "date": "2026-12-31",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Keaton Wagler",
+    "status": "Available",
+    "injury": "Left Shoulder Soreness",
+    "date": "2026-12-31",
+    "prevStatus": "Questionable"
   }
 ]
