@@ -62863,5 +62863,12 @@
     "injury": "Left Knee Tendinitis",
     "date": "2026-12-30",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jock Landale",
+    "status": "Out",
+    "injury": "Left Knee Inflammation",
+    "date": "2026-12-31",
+    "prevStatus": "Available"
   }
 ]
