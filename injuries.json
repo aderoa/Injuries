@@ -63025,5 +63025,26 @@
     "date": "2026-12-31",
     "prevStatus": "Available",
     "eta": "2-3 weeks"
+  },
+  {
+    "player": "Cooper Flagg",
+    "status": "Doubtful",
+    "injury": "Right Arm Contusion",
+    "date": "2026-12-31",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Daniel Gafford",
+    "status": "Doubtful",
+    "injury": "Left Knee Sprain",
+    "date": "2026-12-31",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Caleb Martin",
+    "status": "Doubtful",
+    "injury": "Left Ankle Contusion",
+    "date": "2026-12-31",
+    "prevStatus": "Available"
   }
 ]
