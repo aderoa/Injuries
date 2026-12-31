@@ -62702,5 +62702,12 @@
     "injury": "Trade Pending",
     "date": "2026-12-29",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Kevin Durant",
+    "status": "Out",
+    "injury": "Rest",
+    "date": "2026-12-30",
+    "prevStatus": "Available"
   }
 ]
