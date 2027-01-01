@@ -63214,5 +63214,12 @@
     "injury": "Illness",
     "date": "2026-12-31",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Saddiq Bey",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2026-12-31",
+    "prevStatus": "Questionable"
   }
 ]
