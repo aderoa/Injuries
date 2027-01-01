@@ -63284,5 +63284,19 @@
     "injury": "Lumbar Spine Spasm",
     "date": "2027-01-01",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Stephon Castle",
+    "status": "Out",
+    "injury": "Rest",
+    "date": "2027-01-01",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Julian Champagnie",
+    "status": "Out",
+    "injury": "Rest",
+    "date": "2027-01-01",
+    "prevStatus": "Available"
   }
 ]
