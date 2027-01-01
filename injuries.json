@@ -63221,5 +63221,12 @@
     "injury": "Illness",
     "date": "2026-12-31",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Dejounte Murray",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-12-31",
+    "prevStatus": "Questionable"
   }
 ]
