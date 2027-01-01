@@ -63151,5 +63151,19 @@
     "injury": "Torn Left Patellar Tendon",
     "date": "2026-12-31",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Jalen Brunson",
+    "status": "Available",
+    "injury": "Right Cervical Compression",
+    "date": "2026-12-31",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Ace Bailey",
+    "status": "Out",
+    "injury": "Right Hip Soreness / Tightness",
+    "date": "2026-12-31",
+    "prevStatus": "Available"
   }
 ]
