@@ -63412,5 +63412,19 @@
     "injury": "Lower Back Pain",
     "date": "2027-01-01",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Walker Kessler",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2027-01-01",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Tim Hardaway Jr",
+    "status": "Questionable",
+    "injury": "Head Illness",
+    "date": "2027-01-01",
+    "prevStatus": "Out"
   }
 ]
