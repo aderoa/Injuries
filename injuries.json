@@ -63242,5 +63242,26 @@
     "injury": "Right Foot Injury",
     "date": "2026-12-31",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Devin Carter",
+    "status": "Out",
+    "injury": "Right Wrist Sprain",
+    "date": "2027-01-01",
+    "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Mitchell Robinson",
+    "status": "Out",
+    "injury": "Rest",
+    "date": "2027-01-01",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jayson Tatum",
+    "status": "Out",
+    "injury": "Rest",
+    "date": "2027-01-01",
+    "prevStatus": "Questionable"
   }
 ]
