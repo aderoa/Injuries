@@ -63370,5 +63370,12 @@
     "injury": "Left Wrist Contusion",
     "date": "2027-01-01",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Trevon Brazile",
+    "status": "Available",
+    "injury": "Right Thumb Sprain",
+    "date": "2027-01-01",
+    "prevStatus": "Out"
   }
 ]
