@@ -63319,5 +63319,12 @@
     "injury": "Right Thumb Sprain",
     "date": "2027-01-01",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Josh Giddey",
+    "status": "Questionable",
+    "injury": "Right Low Back Spasms",
+    "date": "2027-01-01",
+    "prevStatus": "Available"
   }
 ]
