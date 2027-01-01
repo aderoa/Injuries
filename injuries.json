@@ -63298,5 +63298,12 @@
     "injury": "Rest",
     "date": "2027-01-01",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Baba Miller",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-12-31",
+    "prevStatus": "Out"
   }
 ]
