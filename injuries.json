@@ -63391,5 +63391,26 @@
     "injury": "Right Ankle Soreness",
     "date": "2027-01-01",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Herb Jones",
+    "status": "Questionable",
+    "injury": "Right Ankle Sprain",
+    "date": "2027-01-01",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Michael Porter",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2027-01-01",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Zion Williamson",
+    "status": "Probable",
+    "injury": "Lower Back Pain",
+    "date": "2027-01-01",
+    "prevStatus": "Out"
   }
 ]
