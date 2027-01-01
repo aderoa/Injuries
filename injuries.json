@@ -63426,5 +63426,33 @@
     "injury": "Head Illness",
     "date": "2027-01-01",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Pelle Larsson",
+    "status": "Probable",
+    "injury": "Left Ankle Soreness",
+    "date": "2027-01-01",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Ryan Rollins",
+    "status": "Out",
+    "injury": "Lumbar Spine Spasm",
+    "date": "2027-01-01",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jakob Poeltl",
+    "status": "Out",
+    "injury": "Right Rib Contusion",
+    "date": "2027-01-01",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Immanuel Quickley",
+    "status": "Available",
+    "injury": "Right Finger Sprain",
+    "date": "2027-01-01",
+    "prevStatus": "Questionable"
   }
 ]
