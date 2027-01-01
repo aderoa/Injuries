@@ -63342,5 +63342,33 @@
     "date": "2026-12-11",
     "prevStatus": "Out",
     "eta": "6-7 months"
+  },
+  {
+    "player": "Grant Williams",
+    "status": "Available",
+    "injury": "Personal Reasons",
+    "date": "2027-01-01",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Jarrett Allen",
+    "status": "Questionable",
+    "injury": "Right Knee Injury Management",
+    "date": "2027-01-01",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Jaylon Tyson",
+    "status": "Questionable",
+    "injury": "Right Ankle Injury Management",
+    "date": "2027-01-01",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Terrence Shannon",
+    "status": "Questionable",
+    "injury": "Left Wrist Contusion",
+    "date": "2027-01-01",
+    "prevStatus": "Out"
   }
 ]
