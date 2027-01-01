@@ -63277,5 +63277,12 @@
     "injury": "Left Ankle Injury Management",
     "date": "2027-01-01",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Ryan Rollins",
+    "status": "Questionable",
+    "injury": "Lumbar Spine Spasm",
+    "date": "2027-01-01",
+    "prevStatus": "Out"
   }
 ]
