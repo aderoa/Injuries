@@ -63326,5 +63326,13 @@
     "injury": "Right Low Back Spasms",
     "date": "2027-01-01",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Karim Lopez",
+    "status": "Out",
+    "injury": "Right Hamstring Strain",
+    "date": "2026-12-11",
+    "prevStatus": "Out",
+    "eta": "6-9 months"
   }
 ]
