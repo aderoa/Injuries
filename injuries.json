@@ -63454,5 +63454,19 @@
     "injury": "Right Finger Sprain",
     "date": "2027-01-01",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Kentavious Caldwell-Pope",
+    "status": "Out",
+    "injury": "Left Toe Sprain",
+    "date": "2027-01-01",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "VJ Edgecombe",
+    "status": "Out",
+    "injury": "Lumbar Spine Contusion",
+    "date": "2027-01-01",
+    "prevStatus": "Questionable"
   }
 ]
