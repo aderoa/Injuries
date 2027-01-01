@@ -63172,5 +63172,47 @@
     "injury": "Left IT Band Strain",
     "date": "2026-12-31",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Devin Carter",
+    "status": "Doubtful",
+    "injury": "Right Wrist Sprain",
+    "date": "2026-12-31",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Mitchell Robinson",
+    "status": "Questionable",
+    "injury": "Rest",
+    "date": "2026-12-31",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Jayson Tatum",
+    "status": "Questionable",
+    "injury": "Rest",
+    "date": "2026-12-31",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Herb Jones",
+    "status": "Out",
+    "injury": "Right Ankle Soreness",
+    "date": "2026-12-31",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Michael Porter",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2026-12-31",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Dejounte Murray",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2026-12-31",
+    "prevStatus": "Available"
   }
 ]
