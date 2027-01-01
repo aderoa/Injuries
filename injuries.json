@@ -63235,5 +63235,12 @@
     "injury": "Right Plantar Fasciitis",
     "date": "2026-12-31",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Jordan Clarkson",
+    "status": "Left Game",
+    "injury": "Right Foot Injury",
+    "date": "2026-12-31",
+    "prevStatus": "Available"
   }
 ]
