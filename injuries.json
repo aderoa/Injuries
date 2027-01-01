@@ -63263,5 +63263,19 @@
     "injury": "Rest",
     "date": "2027-01-01",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Marcus Smart",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2027-01-01",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Darius Garland",
+    "status": "Out",
+    "injury": "Left Ankle Injury Management",
+    "date": "2027-01-01",
+    "prevStatus": "Available"
   }
 ]
