@@ -63609,5 +63609,19 @@
     "injury": "Illness",
     "date": "2027-01-02",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Corey Kispert",
+    "status": "Out",
+    "injury": "Personal Reasons",
+    "date": "2027-01-02",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Ryan Kalkbrenner",
+    "status": "Out",
+    "injury": "Left Thigh Soreness",
+    "date": "2027-01-02",
+    "prevStatus": "Available"
   }
 ]
