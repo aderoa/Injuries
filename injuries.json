@@ -63581,5 +63581,12 @@
     "date": "2026-12-31",
     "prevStatus": "Out",
     "eta": "2-3 weeks"
+  },
+  {
+    "player": "Paul Reed",
+    "status": "Left Game",
+    "injury": "Head Injury",
+    "date": "2027-01-01",
+    "prevStatus": "Available"
   }
 ]
