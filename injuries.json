@@ -63686,5 +63686,33 @@
     "injury": "Left Ankle Sprain",
     "date": "2027-01-02",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Cooper Flagg",
+    "status": "Questionable",
+    "injury": "Right Arm Contusion",
+    "date": "2027-01-02",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Daniel Gafford",
+    "status": "Probable",
+    "injury": "Left Knee Sprain",
+    "date": "2027-01-02",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Kyrie Irving",
+    "status": "Doubtful",
+    "injury": "Left Knee Injury Management",
+    "date": "2027-01-02",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Caleb Martin",
+    "status": "Probable",
+    "injury": "Left Ankle Contusion / Bone Bruise",
+    "date": "2027-01-02",
+    "prevStatus": "Out"
   }
 ]
