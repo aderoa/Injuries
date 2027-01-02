@@ -63552,5 +63552,34 @@
     "injury": "Right Hip Soreness / Tightness",
     "date": "2027-01-01",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Stephen Curry",
+    "status": "Probable",
+    "injury": "Right Knee Contusion / Bone Bruise",
+    "date": "2027-01-01",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Ja Morant",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2027-01-01",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Gary Payton II",
+    "status": "Out",
+    "injury": "Left Knee Injury Management",
+    "date": "2026-12-30",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Brandin Podziemski",
+    "status": "Out",
+    "injury": "Left Oblique Tear",
+    "date": "2026-12-31",
+    "prevStatus": "Out",
+    "eta": "2-3 weeks"
   }
 ]
