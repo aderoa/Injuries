@@ -63735,5 +63735,12 @@
     "injury": "Left Ankle Soreness",
     "date": "2027-01-02",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Walker Kessler",
+    "status": "Probable",
+    "injury": "Illness",
+    "date": "2027-01-02",
+    "prevStatus": "Questionable"
   }
 ]
