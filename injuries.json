@@ -63489,5 +63489,19 @@
     "injury": "Right Calf Injury Recovery",
     "date": "2027-01-01",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Jordan Clarkson",
+    "status": "Out",
+    "injury": "Right Foot Soreness",
+    "date": "2027-01-01",
+    "prevStatus": "Left Game"
+  },
+  {
+    "player": "Landry Shamet",
+    "status": "Doubtful",
+    "injury": "Right Shoulder Soreness",
+    "date": "2027-01-01",
+    "prevStatus": "Out"
   }
 ]
