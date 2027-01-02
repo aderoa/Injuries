@@ -63651,5 +63651,26 @@
     "injury": "Lower Back Pain",
     "date": "2027-01-02",
     "prevStatus": "Probable"
+  },
+  {
+    "player": "Jarrett Allen",
+    "status": "Out",
+    "injury": "Right Knee Injury Management",
+    "date": "2027-01-02",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Craig Porter",
+    "status": "Out",
+    "injury": "Illness",
+    "date": "2027-01-02",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Jaylon Tyson",
+    "status": "Available",
+    "injury": "Right Ankle Injury Management",
+    "date": "2027-01-02",
+    "prevStatus": "Questionable"
   }
 ]
