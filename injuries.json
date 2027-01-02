@@ -63595,5 +63595,12 @@
     "injury": "League Suspension",
     "date": "2027-01-01",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Jalen Pickett",
+    "status": "Left Game",
+    "injury": "Left Calf Contusion",
+    "date": "2027-01-01",
+    "prevStatus": "Available"
   }
 ]
