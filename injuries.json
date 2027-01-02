@@ -63468,5 +63468,26 @@
     "injury": "Lumbar Spine Contusion",
     "date": "2027-01-01",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "OG Anunoby",
+    "status": "Questionable",
+    "injury": "Left Toe Sprain",
+    "date": "2027-01-01",
+    "prevStatus": "Out"
+  },
+  {
+    "player": "Jordan Clarkson",
+    "status": "Out",
+    "injury": "Right Foot Injury",
+    "date": "2027-01-01",
+    "prevStatus": "Left Game"
+  },
+  {
+    "player": "Landry Shamet",
+    "status": "Doubtful",
+    "injury": "Right Calf Injury Recovery",
+    "date": "2027-01-01",
+    "prevStatus": "Out"
   }
 ]
