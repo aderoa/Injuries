@@ -63517,5 +63517,12 @@
     "injury": "Left Knee Sprain",
     "date": "2027-01-01",
     "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Caleb Martin",
+    "status": "Out",
+    "injury": "Left Ankle Contusion",
+    "date": "2027-01-01",
+    "prevStatus": "Doubtful"
   }
 ]
