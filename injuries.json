@@ -63714,5 +63714,26 @@
     "injury": "Left Ankle Contusion / Bone Bruise",
     "date": "2027-01-02",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Simone Fontecchio",
+    "status": "Probable",
+    "injury": "Right Toe Soreness",
+    "date": "2027-01-02",
+    "prevStatus": "Available"
+  },
+  {
+    "player": "Tim Hardaway Jr",
+    "status": "Available",
+    "injury": "Head Illness",
+    "date": "2027-01-02",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Pelle Larsson",
+    "status": "Available",
+    "injury": "Left Ankle Soreness",
+    "date": "2027-01-02",
+    "prevStatus": "Probable"
   }
 ]
