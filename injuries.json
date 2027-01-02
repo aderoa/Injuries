@@ -63672,5 +63672,19 @@
     "injury": "Right Ankle Injury Management",
     "date": "2027-01-02",
     "prevStatus": "Questionable"
+  },
+  {
+    "player": "Josh Giddey",
+    "status": "Doubtful",
+    "injury": "Right Low Back Spasms",
+    "date": "2027-01-02",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Dailyn Swain",
+    "status": "Out",
+    "injury": "Left Ankle Sprain",
+    "date": "2027-01-02",
+    "prevStatus": "Available"
   }
 ]
