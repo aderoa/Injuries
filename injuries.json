@@ -63503,5 +63503,12 @@
     "injury": "Right Shoulder Soreness",
     "date": "2027-01-01",
     "prevStatus": "Out"
+  },
+  {
+    "player": "Cooper Flagg",
+    "status": "Out",
+    "injury": "Right Arm Contusion",
+    "date": "2027-01-01",
+    "prevStatus": "Doubtful"
   }
 ]
