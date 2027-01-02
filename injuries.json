@@ -63510,5 +63510,12 @@
     "injury": "Right Arm Contusion",
     "date": "2027-01-01",
     "prevStatus": "Doubtful"
+  },
+  {
+    "player": "Daniel Gafford",
+    "status": "Out",
+    "injury": "Left Knee Sprain",
+    "date": "2027-01-01",
+    "prevStatus": "Doubtful"
   }
 ]
