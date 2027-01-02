@@ -63623,5 +63623,33 @@
     "injury": "Left Thigh Soreness",
     "date": "2027-01-02",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Saddiq Bey",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2027-01-02",
+    "prevStatus": "Probable"
+  },
+  {
+    "player": "Herb Jones",
+    "status": "Available",
+    "injury": "Right Ankle Sprain",
+    "date": "2027-01-02",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Michael Porter",
+    "status": "Available",
+    "injury": "Illness",
+    "date": "2027-01-02",
+    "prevStatus": "Questionable"
+  },
+  {
+    "player": "Zion Williamson",
+    "status": "Available",
+    "injury": "Lower Back Pain",
+    "date": "2027-01-02",
+    "prevStatus": "Probable"
   }
 ]
