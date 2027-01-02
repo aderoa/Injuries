@@ -63602,5 +63602,12 @@
     "injury": "Left Calf Contusion",
     "date": "2027-01-01",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Craig Porter",
+    "status": "Questionable",
+    "injury": "Illness",
+    "date": "2027-01-02",
+    "prevStatus": "Available"
   }
 ]
