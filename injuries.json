@@ -63588,5 +63588,12 @@
     "injury": "Head Injury",
     "date": "2027-01-01",
     "prevStatus": "Available"
+  },
+  {
+    "player": "Kris Dunn",
+    "status": "Out",
+    "injury": "League Suspension",
+    "date": "2027-01-01",
+    "prevStatus": "Available"
   }
 ]
